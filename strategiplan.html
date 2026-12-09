@@ -1,0 +1,539 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<title>Innholdsstrategi for Mufano sin julekalender</title>
+<style>
+@font-face{font-family:"Inter";font-weight:100 900;src:url(assets/fonts/inter-latin-wght-normal.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter";font-weight:100 900;src:url(assets/fonts/inter-latin-ext-wght-normal.woff2) format("woff2-variations");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Inter Tight";font-style:italic;font-weight:100 900;src:url(assets/fonts/inter-tight-latin-wght-italic.woff2) format("woff2-variations");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Inter Tight";font-style:italic;font-weight:100 900;src:url(assets/fonts/inter-tight-latin-ext-wght-italic.woff2) format("woff2-variations");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@page{size:A4;margin:0}
+:root{--pink:#ec0018;--pink-lt:#fde6e8;--pink-line:#f5a3ab;--ink:#111;--soft:#444;--muted:#8a8a8a;--line:#e6e6e6;--paper:#fff;--tint:#faf7f9}
+*{box-sizing:border-box}
+html,body{margin:0;background:#888}
+body{font-family:"Inter",sans-serif;color:var(--ink);font-size:9.2pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.page{width:210mm;height:297mm;position:relative;overflow:hidden;background:var(--paper);padding:18mm 16mm 18mm;margin:0 auto 10mm;page-break-after:always;break-after:page}
+@media print{html,body{background:none}.page{margin:0}}
+.page:last-child{page-break-after:auto;break-after:auto}
+.ph{position:absolute;top:8mm;left:16mm;right:16mm;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--muted);letter-spacing:.04em}
+.ph b{color:var(--ink);font-weight:700}
+.pf{position:absolute;bottom:8mm;left:16mm;right:16mm;display:flex;justify-content:space-between;font-size:7.5pt;color:var(--muted)}
+.pf .n{color:var(--pink);font-weight:800}
+h1,h2,.disp{font-family:"Inter Tight","Inter",sans-serif;font-style:italic;font-weight:800;letter-spacing:-.03em;line-height:1}
+.chap{display:flex;align-items:baseline;gap:5mm;margin:0 0 3mm}
+.chap .no{font-family:"Inter Tight";font-style:italic;font-weight:800;color:var(--pink);font-size:15pt}
+.chap .lbl{font-size:7.5pt;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--pink)}
+h2{font-size:25pt;margin:0 0 3.5mm}
+.intro{font-size:10.5pt;line-height:1.45;color:var(--soft);max-width:160mm;margin:0 0 5mm}
+h3{font-size:11pt;font-weight:800;margin:5mm 0 2mm;letter-spacing:-.01em;display:flex;align-items:center;gap:2.5mm}
+h3::before{content:"";width:2.2mm;height:2.2mm;border-radius:50%;background:var(--pink);flex:none}
+h4{font-size:10pt;font-weight:700;margin:0 0 1.2mm;letter-spacing:-.005em}
+p{margin:0 0 2mm}
+.k{display:block;font-size:6.8pt;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);margin-bottom:1.5mm}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:4mm}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:3.5mm}
+.g5{display:grid;grid-template-columns:repeat(5,1fr);gap:3mm}
+.box{border:1px solid var(--line);border-radius:4mm;padding:3.2mm 3.6mm;background:#fff}
+.box p{color:var(--soft);font-size:8.6pt;margin:0}
+.box.t{background:var(--tint)}
+.box.p{background:var(--pink-lt);border-color:var(--pink-line)}
+.box.dark{background:#0a0a0a;border-color:#0a0a0a;color:#fff}
+.box.dark p{color:#d6d6d6}
+ul.d{list-style:none;margin:0;padding:0;display:grid;gap:1.6mm}
+ul.d li{position:relative;padding-left:4mm;color:var(--soft);font-size:8.6pt}
+ul.d li::before{content:"";position:absolute;left:0;top:1.9mm;width:1.5mm;height:1.5mm;border-radius:50%;background:var(--pink)}
+ul.d li b{color:var(--ink)}
+ul.x li::before{background:#bbb}
+.big{font-family:"Inter Tight";font-style:italic;font-weight:800;font-size:20pt;letter-spacing:-.03em;color:var(--pink);line-height:1;display:block;margin-bottom:2mm}
+.big small{font-family:Inter;font-style:normal;font-weight:600;font-size:7.5pt;color:var(--muted);letter-spacing:0;margin-left:1mm}
+.quote{border-left:1.2mm solid var(--pink);padding:1mm 0 1mm 5mm;font-family:"Inter Tight";font-style:italic;font-weight:700;font-size:14pt;line-height:1.25;letter-spacing:-.02em;margin:6mm 0}
+table{width:100%;border-collapse:collapse;font-size:8.6pt}
+th{text-align:left;font-size:6.8pt;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:800;padding:0 2mm 2mm 0;border-bottom:1.2px solid var(--ink)}
+td{padding:1.8mm 2mm 1.8mm 0;border-bottom:1px solid var(--line);vertical-align:top;color:var(--soft)}
+td:first-child{color:var(--ink);font-weight:700}
+.pill{display:inline-block;font-size:7pt;font-weight:700;padding:.6mm 2.4mm;border-radius:9mm;background:var(--pink-lt);color:#b10012;border:1px solid var(--pink-line)}
+.pill.w{background:#fff;color:var(--soft);border-color:var(--line)}
+.pill.s{background:var(--pink);color:#fff;border-color:var(--pink)}
+.num{display:inline-grid;place-items:center;width:6.5mm;height:6.5mm;border-radius:50%;background:var(--pink);color:#fff;font-weight:800;font-size:8.5pt;flex:none}
+.row{display:flex;gap:3mm;align-items:flex-start}
+.hook{font-weight:700;color:#b10012;font-size:9pt;margin:0 0 1.2mm}
+.cap{font-size:7.6pt;color:var(--soft);background:var(--tint);border:1px dashed #ddd;border-radius:2.5mm;padding:1.6mm 2.4mm;margin-top:1.5mm}
+.dl dt{font-size:6.6pt;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:1.6mm}
+.dl dd{margin:0;font-size:8.2pt;color:var(--soft)}
+.idea{border:1px solid var(--line);border-radius:3.5mm;padding:2.8mm 3.2mm;break-inside:avoid}
+.idea .top{display:flex;align-items:center;gap:2mm;margin-bottom:1.5mm}
+.idea .top .ib{font-size:7pt;font-weight:800;background:#111;color:#fff;border-radius:9mm;padding:.5mm 2.2mm}
+.idea .top .pl{font-size:6.8pt;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--pink)}
+.idea .top .pill{margin-left:auto}
+.idea h4{font-size:9.6pt}
+.phone{aspect-ratio:9/16;border-radius:4mm;overflow:hidden;position:relative;border:1.2mm solid #0a0a0a;background:#222}
+.phone img{width:100%;height:100%;object-fit:cover;display:block}
+.phone span{position:absolute;left:2mm;right:2mm;top:14%;background:var(--pink);color:#fff;font-weight:800;font-size:6.8pt;line-height:1.2;text-align:center;padding:1.2mm 1.4mm;border-radius:2mm}
+.phone i{position:absolute;left:2mm;right:2mm;bottom:2mm;background:#fe2c55;color:#fff;font-style:normal;font-size:6.5pt;font-weight:800;text-align:center;border-radius:9mm;padding:1mm}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-radius:3.5mm;overflow:hidden}
+.steps div{padding:3mm 3.2mm;border-left:1px solid var(--line)}
+.steps div:first-child{border-left:0}
+.steps div:last-child{background:var(--pink);color:#fff}
+.steps div:last-child .k,.steps div:last-child p{color:#fff}
+.steps b{display:block;font-size:9pt;margin-bottom:.8mm}
+.steps p{margin:0;font-size:8pt;color:var(--soft)}
+.tm{display:grid;grid-template-columns:34mm 1fr;gap:3mm 5mm;align-items:center;padding:3.2mm 0;border-bottom:1px solid var(--line)}
+.bars{display:flex;gap:1.2mm}
+.bars span{flex:1;text-align:center;font-size:7.4pt;font-weight:700;padding:2.4mm 1mm;border-radius:2mm;background:#eee;color:var(--soft)}
+.bars span.w{background:var(--pink);color:#fff}
+.bars.r2 span:not(.w){background:var(--pink-lt);color:#b10012}
+.months{display:grid;grid-template-columns:repeat(12,1fr);gap:1.4mm;align-items:end;height:20mm}
+.months div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:1mm;text-align:center;font-size:6.8pt;color:var(--muted);font-weight:700}
+.months i{display:block;border-radius:2mm 2mm 1mm 1mm;background:#e9e9e9}
+.months .h i{background:var(--pink)}
+.months .h{color:var(--ink)}
+.toc{list-style:none;margin:0;padding:0}
+.toc li{display:flex;align-items:baseline;gap:4mm;padding:2.6mm 0;border-bottom:1px solid var(--line);font-size:10.5pt}
+.toc li span{font-family:"Inter Tight";font-style:italic;font-weight:800;color:var(--pink);width:9mm}
+.toc li em{margin-left:auto;font-style:normal;color:var(--muted);font-size:8.5pt}
+.plan{display:grid;grid-template-columns:22mm 1fr 1fr 1fr 1.3fr;gap:1.6mm;font-size:8pt}
+.plan .h{font-size:6.6pt;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:0 1mm}
+.plan .wk{background:var(--pink);color:#fff;border-radius:2.5mm;padding:2.2mm;line-height:1.3}
+.plan .wk b{display:block;font-size:9pt}
+.plan .c{border:1px solid var(--line);border-radius:2.5mm;padding:2.2mm;line-height:1.3}
+.plan .c b{display:block;font-size:6.8pt;color:var(--pink);letter-spacing:.03em}
+.plan .a{background:var(--pink-lt);border:1px solid var(--pink-line);border-radius:2.5mm;padding:2.2mm;color:var(--soft);line-height:1.35}
+.lvl{display:inline-flex;gap:.7mm;vertical-align:middle;margin-right:1.5mm}
+.lvl i{width:3.5mm;height:1.3mm;border-radius:1mm;background:#ddd}
+.lvl i.on{background:var(--pink)}
+/* Forside */
+.cover{background:#0a0a0a;color:#fff;padding:0}
+.cover .in{position:absolute;inset:0;padding:22mm 18mm}
+.cover .orb{position:absolute;right:-30mm;top:40mm;width:150mm;height:150mm;border-radius:50%;background:radial-gradient(circle at 34% 29%,#ffd6da 0%,#ff9fa9 11%,#ff4f61 28%,#f0162c 50%,#d40015 68%,#a80011 86%,#6b000b 100%);box-shadow:0 0 120px 20px rgba(236,0,24,.35)}
+.cover .logo{display:flex;align-items:center;gap:3mm;font-weight:700;font-size:10pt;position:relative}
+.cover .logo i{width:4mm;height:4mm;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffc2c8,#ec0018 55%,#8a000e)}
+.cover .type{position:relative;margin-top:62mm;font-size:8pt;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#ff7c89}
+.cover h1{position:relative;font-size:52pt;margin:5mm 0 0;max-width:150mm}
+.cover h1 em{color:var(--pink);font-style:italic}
+.cover .lead{position:relative;max-width:120mm;margin-top:8mm;font-size:12pt;line-height:1.5;color:#d6d6d6}
+.cover .meta{position:absolute;left:18mm;right:18mm;bottom:20mm;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.2);padding-top:5mm;font-size:9pt;color:#bbb}
+.cover .meta b{display:block;color:#fff;font-size:7pt;letter-spacing:.14em;text-transform:uppercase;margin-bottom:1.5mm;color:#ff7c89}
+.back{background:#0a0a0a;color:#fff}
+.back h2{color:#fff;font-size:40pt}
+.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm;margin:2mm 0 3mm}
+.thumbs img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:2.5mm;display:block}
+.pins{display:grid;grid-template-columns:repeat(3,1fr);gap:2mm;margin:2mm 0 3mm}
+.pins div{position:relative;aspect-ratio:3/4;border-radius:2.5mm;overflow:hidden}
+.pins img{width:100%;height:100%;object-fit:cover;display:block}
+.pins span{position:absolute;left:1.5mm;right:1.5mm;bottom:2mm;background:var(--pink);color:#fff;font-size:6.6pt;font-weight:800;text-align:center;border-radius:1.5mm;padding:1mm;line-height:1.2}
+.miss{font-size:8.4pt;color:#c0392b;font-weight:600;margin:0 0 1mm}
+.miss::before{content:"✕  "}
+.hero-img{width:100%;height:58mm;object-fit:cover;border-radius:4mm;display:block;margin:0 0 6mm}
+</style>
+</head>
+<body>
+
+<!-- 1 FORSIDE -->
+<section class="page cover">
+  <div class="orb"></div>
+  <div class="in">
+    <div class="logo"><i></i>Mufano × Daniel Ramslien</div>
+    <div class="type">Strategiplan · TikTok</div>
+    <h1>Fra doomscroller til <em>promotør.</em></h1>
+    <p class="lead">En strategi for rekrutteringsannonser og organisk innhold på TikTok, med en god brukerreise og minst mulig friksjon for å søke. Målet er å finne de mest motiverte, de som virkelig trenger og vil ha en jobb.</p>
+  </div>
+  <div class="meta"><div><b>Til</b>Mufano</div><div><b>Fra</b>Daniel Ramslien</div><div><b>Dato</b>9. desember 2026</div></div>
+</section>
+
+<!-- 2 INNHOLD + SAMMENDRAG -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Innhold</span></div>
+  <h2>Innhold</h2>
+  <ol class="toc">
+    <li><span>01</span>Sammendrag, mål og målgruppe<em>2</em></li>
+    <li><span>02</span>Merkevaren: Budskap, tone og stil<em>3</em></li>
+    <li><span>03</span>Profilen<em>4</em></li>
+    <li><span>04</span>Innholdet i dag, og hva målgruppen lurer på<em>5</em></li>
+    <li><span>05</span>Konkurrenter, USP-er, struktur og innholdspilarer<em>6</em></li>
+    <li><span>06</span>Idébank og innholdskalender<em>8</em></li>
+    <li><span>07</span>Annonser og testmodell<em>11</em></li>
+    <li><span>08</span>Budsjett, Instant Forms og brukerreisen<em>12</em></li>
+    <li><span>09</span>Prioritering og måling<em>13</em></li>
+    <li><span>10</span>Plan for de første fire ukene<em>14</em></li>
+    <li><span>11</span>Risiko og hvorfor tiltakene funker<em>15</em></li>
+    <li><span>12</span>Hvem står bak<em>16</em></li>
+  </ol>
+  <div class="chap" style="margin-top:9mm"><span class="no">01</span><span class="lbl">Sammendrag</span></div>
+  <div class="g3">
+    <div class="box t"><span class="k">Situasjon</span><p>Mufano trenger stadig nye promotører, og i dag koster hver ansettelse 4 000 til 5 000 kr. TikTok-kontoen har 80 videoer, men bare 3 av dem oppfordrer til å søke.</p></div>
+    <div class="box t"><span class="k">Problem</span><p>Innholdet er kontorhumor rettet mot bedriftskunder, ikke mot unge som trenger en jobb. Profilen har ingen lenke for å søke, og annonsene har ingen fast testmetode.</p></div>
+    <div class="box p"><span class="k">Løsning</span><p>Ekte promotører som viser jobben på gata i Oslo, en CTA i hver video og annonser som testes fra fem ideer til én vinner, med søknad rett i TikTok. Målet er lavere cost per hire.</p></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">2</span></div>
+</section>
+
+<!-- 3 MÅL, MÅLGRUPPE, MERKEVARE -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Mål, målgruppe og merkevare</span></div>
+  <div class="chap"><span class="no">01</span><span class="lbl">Mål og målgruppe</span></div>
+  <h2>To mål</h2>
+  <div class="g2">
+    <div class="box dark"><span class="pill s">Ads</span><h4 style="margin-top:3mm;font-size:12pt">Effektive rekrutteringsannonser</h4><p>Utvikle og legge ut betalte annonser som gir søkere, ikke bare visninger.</p></div>
+    <div class="box p"><span class="pill w">Content</span><h4 style="margin-top:3mm;font-size:12pt">Relevant og engasjerende innhold</h4><p>En kanal med jevnlig publisering som viser jobben, og som folk på 18 til 24 år vil følge.</p></div>
+  </div>
+  <h3>Målgruppe</h3>
+  <div class="box t row" style="align-items:center;gap:6mm"><div class="disp" style="font-size:34pt;color:var(--pink);white-space:nowrap">18–24</div><div><h4 style="font-size:11pt">Unge som trenger en jobb</h4><p>18 til 24 år i Oslo, der kontoret ligger. Studenter og de som er ferdige med skolen, på jakt etter jobb på heltid eller deltid.</p></div></div>
+
+  <div class="chap" style="margin-top:9mm"><span class="no">02</span><span class="lbl">Merkevaren</span></div>
+  <h3>Det vi bygger innholdet på</h3>
+  <p style="color:var(--soft)">Fire budskap fra Mufano sin egen karriereside, som hver hører til en innholdspilar.</p>
+  <div class="g4">
+    <div class="box"><span class="k">Fellesskap</span><h4>«Ung, gnistrende arbeidsplass»</h4><p>De ansatte beskriver Mufano som en stor familie.</p><p style="margin-top:2mm"><span class="pill">Pilar 2: Vår hverdag</span></p></div>
+    <div class="box"><span class="k">Læring</span><h4>«Bransjens mest solide opplæring»</h4><p>Teori, ti dager praksis med egen teamleder og videre utvikling i Mufano Campus.</p><p style="margin-top:2mm"><span class="pill">Pilar 1</span></p></div>
+    <div class="box"><span class="k">Belønning</span><h4>«Tjen gode penger fordi du gjør en god jobb»</h4><p>Garantilønn og provisjon. Tallene tas i samtalen med rekrutterer.</p><p style="margin-top:2mm"><span class="pill">Pilar 3</span></p></div>
+    <div class="box"><span class="k">Muligheter</span><h4>Fra promotør til leder</h4><p>De fleste salgsdirektørene hos Mufano startet selv som promotører.</p><p style="margin-top:2mm"><span class="pill">Pilar 3</span></p></div>
+  </div>
+  <h3>Tone og stil i videoene</h3>
+  <div class="g2">
+    <div class="box"><span class="k">Tone of voice</span><h4>Positiv og motiverende</h4><p style="margin-bottom:2.5mm">For dem som vil jobbe og tjene penger. Samme energi som karrieresiden, men sagt av promotørene selv.</p>
+      <div class="g2" style="gap:3mm"><div><span class="pill s">Slik</span><ul class="d" style="margin-top:1.5mm"><li>Snakk som en kollega, i du-form og på norsk</li><li>Ærlig og energisk, med ekte eksempler</li><li>«Du trenger ikke kunne noe fra før»</li></ul></div><div><span class="pill w">Ikke slik</span><ul class="d x" style="margin-top:1.5mm"><li>Overselge eller love tall</li><li>Kontorsjargong og engelske hashtagger</li><li>Snakke ned til seeren</li></ul></div></div></div>
+    <div class="box"><span class="k">Visuell stil</span><h4>Gjenkjennelig i hver video</h4><ul class="d" style="margin-top:2mm"><li>Hooken i rosa tekstboks med hvit tekst, i Mufano sin rosa farge</li><li>Samme font og norske undertekster i alle videoene</li><li>Filmet på mobil i 9:16, med ekte promotører på gata</li><li>Logo og CTA først på slutten, så det ikke føles som reklame</li></ul></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">3</span></div>
+</section>
+
+<!-- 4 PROFIL -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Profilen</span></div>
+  <div class="chap"><span class="no">03</span><span class="lbl">Profil</span></div>
+  <h2>En profil for jobbsøkere</h2>
+  <div class="g2">
+    <div class="box t"><span class="pill w">I dag</span><h4 style="margin-top:3mm">mufano</h4><p style="font-size:8pt;color:var(--muted)">Bedriftsprofil</p><p style="margin:2mm 0;color:var(--muted)">«Blending Strategy, Creativity, Tech and Brand Experience since 1999.»</p>
+      <div class="thumbs"><img src="assets/img/mufano-tt-1.webp" alt=""><img src="assets/img/mufano-tt-2.webp" alt=""><img src="assets/img/mufano-tt-3.webp" alt=""></div>
+      <p class="miss">Rettet mot bedriftskunder</p><p class="miss">Snakker ikke til de som trenger en jobb</p><p class="miss">Ingen lenke til å søke</p><p class="miss">Ingen festede videoer</p><p class="miss">Ingen spillelister</p></div>
+    <div class="box p"><span class="pill s">Forslag</span><h4 style="margin-top:3mm">Mufano</h4><p style="font-size:8pt;color:var(--muted)">@mufano</p><p style="margin:2mm 0;color:var(--ink)">Field marketing i Norge. Bli promotør. Garantilønn + provisjon. Søk på 1 min 👇</p><p style="color:#b10012;font-weight:700">🔗 Søk jobb her</p>
+      <div class="pins"><div><img src="assets/img/mufano-klipp-3.jpg" alt=""><span>Hvem er vi?</span></div><div><img src="assets/img/mufano-klipp-14.jpg" alt=""><span>Hva lærer du som promotør?</span></div><div><img src="assets/img/mufano-klipp-8.jpg" alt=""><span>Bli en del av teamet vårt!</span></div></div>
+      <p><span class="pill w">▶ Hvordan bli en god promotør</span> <span class="pill w">▶ Vår hverdag</span> <span class="pill w">▶ Jobbmuligheter</span></p></div>
+  </div>
+  <h3>To forslag til bio</h3>
+  <p style="color:var(--soft)">Begge holder seg under TikToks grense på 80 tegn.</p>
+  <div class="g2"><div class="box t"><h4>«Field marketing i Norge. Bli promotør. Garantilønn + provisjon. Søk på 1 min 👇»</h4></div><div class="box t"><h4>«Field marketing i Oslo og resten av Norge 🫶 Bli promotør hos oss 👇»</h4></div></div>
+  <h3>Tre festede videoer</h3>
+  <p style="color:var(--soft)">De bygger tillit på første besøk og gjør det lett for nye å bli kjent med Mufano. Alle tre ender med en CTA som ber seeren ta kontakt hvis hen er interessert i salg og promotering.</p>
+  <div class="g3">
+    <div class="box"><span class="k">Festet 1</span><h4>«Hvem er vi?»</h4><p>Kort om Mufano, hva promotørene gjør og hvorfor det er en god første jobb.</p></div>
+    <div class="box"><span class="k">Festet 2</span><h4>«Hva lærer du som promotør?»</h4><p>Salg, kommunikasjon og selvtillit, med veiledning og hjelp underveis. Svarer på spørsmålene folk stiller i kommentarfeltet.</p></div>
+    <div class="box"><span class="k">Festet 3</span><h4>«Bli en del av teamet vårt!»</h4><p>En kort invitasjon fra teamet, med et tydelig neste steg: Ta kontakt via lenken i bio.</p></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">4</span></div>
+</section>
+
+<!-- 5 INNHOLD I DAG -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Innholdet</span></div>
+  <div class="chap"><span class="no">04</span><span class="lbl">Innhold</span></div>
+  <h2>Fra kontorhumor til jobben</h2>
+  <p class="intro">Mange videoer faller i «relatable»-fella: Humor fra kontoret som er gøy for de ansatte, men ikke for dem som leter etter jobb. Folk scroller forbi.</p>
+  <div class="g4">
+    <div class="box t"><span class="big">3<small>av 80</small></span><p>videoer oppfordrer til å søke jobb</p></div>
+    <div class="box t"><span class="big">Ingen</span><p>lenke til søknadsskjemaet i profilen</p></div>
+    <div class="box t"><span class="big">77</span><p>videoer uten et neste steg</p></div>
+    <div class="box p"><span class="big">Alle</span><p>videoer skal oppfordre til å søke</p></div>
+  </div>
+  <div class="g2" style="margin-top:5mm">
+    <div class="box"><span class="k">✓ Det som funker</span><ul class="d"><li><b>Unge ansatte i bildet.</b> Mange ser ut til å være rundt 20 til 25 år. Målgruppen kan kjenne seg igjen i dem.</li><li><b>Faste ansikter.</b> De samme personene går igjen, og det bygger gjenkjennelse.</li></ul></div>
+    <div class="box"><span class="k" style="color:#555">✕ Det som ikke funker</span><ul class="d x"><li><b>Videoene viser feil jobb.</b> Nesten alt er filmet på hovedkontoret. Den som søker, skal jobbe på gata i Oslo.</li><li><b>Humor uten et neste steg.</b> 77 av 80 videoer gir ingen grunn til å søke.</li><li><b>Engelske tekster og hashtagger.</b> #corporatelife passer kontorarbeidere, ikke en 19-åring som vil ha jobb i Norge.</li></ul></div>
+  </div>
+  <h3>Innvendinger, besvart positivt</h3>
+  <div class="box t row" style="align-items:center;gap:5mm"><span style="text-decoration:line-through;color:var(--muted);font-weight:700;white-space:nowrap">«Sales myths»</span><span class="num">→</span><b>Svar på innvendingene som gir lyst til å søke, med en CTA til slutt</b></div>
+  <p style="color:var(--soft);margin-top:2.5mm">Dette er den største feilen i innholdet i dag, og derfor kommer det først. Hvert svar ender med det positive: Ferdigheten, kollegaene, veiledningen og belønningen.</p>
+  <h3>Det målgruppen lurer på</h3>
+  <p style="color:var(--soft)">Dette er spørsmålene og bekymringene unge har før de søker. Innholdet svarer på dem.</p>
+  <table><thead><tr><th style="width:38%">Spørsmålet</th><th>Svaret i innholdet</th></tr></thead><tbody>
+    <tr><td>«Jeg har aldri solgt noe før»</td><td>Du trenger ikke kunne noe fra før. Opplæringen starter fra bunnen.</td></tr>
+    <tr><td>«Jeg er redd for å få nei»</td><td>Hvert nei er et steg nærmere et ja.</td></tr>
+    <tr><td>«Jeg trenger penger nå»</td><td>Garantilønn og provisjon, så innsatsen lønner seg.</td></tr>
+    <tr><td>«Er dette en ordentlig jobb?»</td><td>Ekte promotører, kjente merkevarer og egen teamleder.</td></tr>
+    <tr><td>«Jeg kjenner ingen der»</td><td>Du blir en del av et team fra første dag.</td></tr>
+  </tbody></table>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">5</span></div>
+</section>
+
+<!-- 6 KONKURRENTER, USP, PILARER -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Innholdet</span></div>
+  <div class="chap"><span class="no">05</span><span class="lbl">Konkurrenter, USP-er og pilarer</span></div>
+  <h3 style="margin-top:0">Konkurrentanalyse: Stjel som en kunstner</h3>
+  <p style="color:var(--soft)">Markedsførere lærer av dem som allerede lager innhold for den samme målgruppen. Ikke for å kopiere, men for å finne ut hva som fungerer, og hvorfor. Dette fant jeg da jeg søkte på TikTok etter promotørjobber.</p>
+  <div class="g3">
+    <div class="box"><span class="k">Norske field marketing-byråer</span><h4>Nesten ikke på TikTok</h4><p>Byråer som AB Marketing og Brand Impact rekrutterer promotører via Finn, Karrierestart og egne sider. Jeg fant ingen aktive TikTok-kontoer der de rekrutterer.</p><p style="margin-top:2mm;color:var(--ink)"><b style="color:#b10012">Mulighet:</b> Mufano kan bli det første byrået unge i Oslo ser på TikTok.</p></div>
+    <div class="box"><span class="k">Selgere i USA</span><h4>Selfie fra hverdagen</h4><p>Selgere filmer seg selv og deler hverdagen og salgstipsene sine. Shelby Haas (@diaryofasalesgirl) har 1,1 millioner følgere og egne spillelister for opplæring.</p><p style="margin-top:2mm;color:var(--ink)"><b style="color:#b10012">Lær:</b> Selfie-format og ekte hverdag, slik som idé 1, og spillelister som samler tipsene.</p></div>
+    <div class="box"><span class="k">Norske jobbskapere</span><h4>Rett i kamera, på norsk</h4><p>Unge nordmenn som snakker om deltidsjobber og å tjene penger ved siden av studiene, når målgruppen med ærlige og personlige videoer.</p><p style="margin-top:2mm;color:var(--ink)"><b style="color:#b10012">Lær:</b> Personlige historier rett i kamera, slik som idé 6.</p></div>
+  </div>
+  <h3>USP-er: Det beste med å være promotør</h3>
+  <div class="g3">
+    <div class="box p"><h4>Lær salg</h4><p>Den mest verdifulle ferdigheten du kan ha i business og arbeidslivet. Den tar du med deg videre, uansett hva du gjør senere.</p></div>
+    <div class="box p"><h4>Veiledning og hjelp</h4><p>Du får veiledning fra første dag og hjelp underveis når du trenger det. Du står aldri alene.</p></div>
+    <div class="box p"><h4>Garantilønn og provisjon</h4><p>Du er sikret en garantilønn, og provisjonen gjør at innsatsen lønner seg. Jo mer du gir, jo mer tjener du.</p></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">6</span></div>
+</section>
+
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Innholdet</span></div>
+  <div class="chap"><span class="no">05</span><span class="lbl">Slik blir innholdet</span></div>
+  <h2>Struktur og pilarer</h2>
+  <h3 style="margin-top:2mm">Slik blir innholdet</h3>
+  <div class="g2">
+    <div class="box"><span class="k">Rotasjon</span><h4>Promotørene bytter på</h4><p>Promotørene bytter på å dele tips og erfaring foran kamera. Jeg filmer og klipper.</p></div>
+    <div class="box"><span class="k">CTA</span><h4>CTA på slutten av hver video</h4><p>Hver video ender med et tydelig neste steg: «Søk på 1 minutt».</p></div>
+    <div class="box"><span class="k">Pitchen</span><h4>Promotører deler oppskriften</h4><p>De ansatte deler pitchen sin rett i kamera og forklarer hvorfor den virker. Ekte salgssamtaler filmes bare med promotører som er komfortable med det, og kunden blir alltid anonymisert.</p></div>
+    <div class="box"><span class="k">Spillelister</span><h4>Én spilleliste per pilar</h4><p>«Hvordan bli en god promotør», «Vår hverdag» og «Jobbmuligheter» samler svarene folk leter etter.</p></div>
+  </div>
+  <h3>Tre innholdspilarer</h3>
+  <p style="color:var(--soft)">Pilarene er de samme som spillelistene i profilen. Hver uke publiseres én video fra hver pilar.</p>
+  <div class="g3">
+    <div class="box t"><span class="num">1</span><h4 style="margin-top:2mm">Hvordan bli en god promotør</h4><p>Vise at du lærer en verdifull ferdighet, og bygge tillit til at du får hjelp underveis.</p><p style="margin-top:1.5mm;font-size:8pt;color:var(--muted)">Idé 9, 10, 11, 12, 16</p></div>
+    <div class="box t"><span class="num">2</span><h4 style="margin-top:2mm">Vår hverdag</h4><p>Vise et ekte og godt arbeidsmiljø, så seeren får lyst til å bli en del av gjengen.</p><p style="margin-top:1.5mm;font-size:8pt;color:var(--muted)">Idé 2, 3, 5, 13, 14, 15</p></div>
+    <div class="box t"><span class="num">3</span><h4 style="margin-top:2mm">Jobbmuligheter</h4><p>Svare på innvendingene og gjøre seere til søkere. Her er CTA-en tydeligst.</p><p style="margin-top:1.5mm;font-size:8pt;color:var(--muted)">Idé 1, 4, 6, 7, 8</p></div>
+  </div>
+  <h3>Humor med et budskap</h3>
+  <p style="color:var(--soft)">Humoren skal handle om jobben og budskapet, ikke være relaterbar humor fra arbeidslivet. Alle videoene er bygget opp på samme måte.</p>
+  <div class="g3">
+    <div class="box t"><span class="num">1</span><h4 style="margin-top:2mm">Hook</h4><p>Noe visuelt eller noe du sier, som stopper seeren de første 2 sekundene. Innen 3 til 5 sekunder er det tydelig at det handler om en jobb hos Mufano.</p></div>
+    <div class="box t"><span class="num">2</span><h4 style="margin-top:2mm">Kjerne</h4><p>Verdi: Et tips, et svar på en innvending eller et ekte innblikk i jobben.</p></div>
+    <div class="box p"><span class="num">3</span><h4 style="margin-top:2mm">CTA</h4><p>Et enkelt neste steg: Søk på 1 minutt via lenken i bio, eller still et spørsmål i kommentarene.</p></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">7</span></div>
+</section>
+
+<!-- 7 IDÉBANK 1-6 -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Idébank</span></div>
+  <div class="chap"><span class="no">06</span><span class="lbl">Idébank</span></div>
+  <h2>Hook, opptak og caption</h2>
+  <p class="intro" style="margin-bottom:5mm">Ferdige oppskrifter promotørene kan filme rett fra. Hooken står som tekst på skjermen og er det første som blir sagt. Alle videoene ender med en CTA. Idé 1 til 5 testes som annonser.</p>
+  <div class="g2" style="gap:3.5mm">
+    <div class="idea"><div class="top"><span class="ib">Idé 1</span><span class="pl">Jobbmuligheter</span><span class="pill s">Verdi</span></div><h4>Selfie fra gata</h4><p class="hook">«Derfor jobber jeg som promotør» · «Pitchen jeg bruker når folk allerede har sagt nei i dag» · «Folk sier at promotering er svindel»</p><dl class="dl"><dt>Dette filmes</dt><dd>Promotøren holder nettbrettet i den ene hånden og mobilen i den andre, og filmer seg selv mens hen forteller fakta og det beste med jobben. Det ser ut som en vanlig video, ikke som reklame.</dd></dl><div class="cap">Sånn er det egentlig å jobbe som promotør 📲 Spør meg hva som helst i kommentarene. Søk på 1 min via lenken i bio. #promotør #jobbioslo #deltidsjobb</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 2</span><span class="pl">Vår hverdag</span><span class="pill">Humor med verdi</span></div><h4>Selg meg denne pennen</h4><p class="hook">«Selg meg denne pennen»</p><dl class="dl"><dt>Dette filmes</dt><dd>Kameramannen holder en penn eller en annen tilfeldig gjenstand foran kamera, går bort til en kollega og sier: «Pitch meg denne tingen.» Ekte reaksjoner og morsom interaksjon i teamet. Humoren handler om selve jobben.</dd></dl><div class="cap">Ti sekunder på å selge en penn 😂 Hvem i teamet skal vi teste neste gang? Bli med på laget via lenken i bio. #selgmegdennepennen #promotør #jobbioslo</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 3</span><span class="pl">Vår hverdag</span><span class="pill w">Hverdag</span></div><h4>Gjengen</h4><p class="hook">«Vi starter dagen her, spiser lunsj sammen og går ut på gata»</p><dl class="dl"><dt>Dette filmes</dt><dd>Teamet gjennom dagen: Morgenmøtet på kontoret, felles lunsj og turen ut på gata. Ekte øyeblikk, ikke regissert.</dd></dl><div class="cap">Vi starter dagen her, spiser lunsj sammen og går ut på gata ☀️ Vil du være en del av teamet? Sjekk lenken i bio. #teamet #promotør #jobbioslo</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 4</span><span class="pl">Jobbmuligheter</span><span class="pill s">Verdi</span></div><h4>Fra promotør til leder</h4><p class="hook">«Jeg startet som promotør. Nå leder jeg et team»</p><dl class="dl"><dt>Dette filmes</dt><dd>En teamleder som startet som promotør, forteller kort om veien dit, filmet på gata med teamet i bakgrunnen.</dd></dl><div class="cap">De fleste salgsdirektørene hos oss startet som promotører 🚀 Hvor vil du være om ett år? Søk via lenken i bio. #karriere #promotør #jobbioslo</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 5</span><span class="pl">Vår hverdag</span><span class="pill">Humor med verdi</span></div><h4>Første dag og tredje uke</h4><p class="hook">«POV: Første dag som promotør vs. tredje uke»</p><dl class="dl"><dt>Dette filmes</dt><dd>Samme promotør spiller begge rollene. Først nervøs med notatlapp, så rolig og trygg på torget. Avslutter med at hen fikk veiledning og hjelp underveis.</dd></dl><div class="cap">Alle starter et sted. Du får veiledning og hjelp hele veien 🙌 Søk på 1 min via lenken i bio. #førstejobb #promotør #deltidsjobb</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 6</span><span class="pl">Jobbmuligheter</span><span class="pill s">Verdi</span></div><h4>Rett i kamera</h4><p class="hook">«Jeg hadde aldri solgt noe før jeg begynte her»</p><dl class="dl"><dt>Dette filmes</dt><dd>En promotør forteller sin egen historie rett i kamera, filmet på mobil: Hvordan den første måneden var, og hvordan det er nå.</dd></dl><div class="cap">Første måned mot nå. Ærlig talt 🙌 Har du aldri solgt før? Det hadde ikke jeg heller. Søk på 1 min via lenken i bio. #promotør #førstejobb #jobbioslo</div></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">8</span></div>
+</section>
+
+<!-- 8 IDÉBANK 7-12 -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Idébank</span></div>
+  <div class="g2" style="gap:3.5mm">
+    <div class="idea"><div class="top"><span class="ib">Idé 7</span><span class="pl">Jobbmuligheter</span><span class="pill s">Verdi</span></div><h4>Spør en promotør</h4><p class="hook">Svar til @bruker: «Kan jeg gjøre dette uten å ha solgt før?» · «Hva gjør du når ingen vil stoppe?»</p><dl class="dl"><dt>Dette filmes</dt><dd>Svarvideo på en ekte kommentar. Promotøren svarer rett i kamera med ett konkret grep, og ber seerne stille neste spørsmål.</dd></dl><div class="cap">Godt spørsmål! Slik gjør jeg det 👇 Still ditt spørsmål i kommentarene, så svarer vi i neste video. #spørenpromotør #promotør #jobb</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 8</span><span class="pl">Jobbmuligheter</span><span class="pill s">Verdi</span></div><h4>Vi spurte promotørene</h4><p class="hook">«Vi spurte promotørene: Hvorfor begynte du her?»</p><dl class="dl"><dt>Dette filmes</dt><dd>Ett spørsmål og korte svar fra fem promotører, klippet etter hverandre på gata i Oslo.</dd></dl><div class="cap">Fem promotører, fem svar 💬 Hvilket svar kjenner du deg igjen i? Skriv i kommentarene. Søk via lenken i bio. #promotør #jobbioslo #deltidsjobb</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 9</span><span class="pl">God promotør</span><span class="pill s">Verdi</span></div><h4>Promotør og veileder</h4><p class="hook">«Veilederen min ga meg dette rådet etter første pitch»</p><dl class="dl"><dt>Dette filmes</dt><dd>En promotør og veilederen står sammen på gata. Promotøren pitcher, veilederen gir ett konkret tips, og så prøver promotøren igjen. Viser at du får hjelp underveis.</dd></dl><div class="cap">Første forsøk mot andre forsøk 👀 Som ny står du aldri alene. Søk på 1 min via lenken i bio. #promotør #veiledning #jobbioslo</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 10</span><span class="pl">God promotør</span><span class="pill">Humor med verdi</span></div><h4>Rangerer unnskyldningene</h4><p class="hook">«Rangerer unnskyldningene jeg hører på gata»</p><dl class="dl"><dt>Dette filmes</dt><dd>Promotøren holder opp lapper med vanlige svar som «Jeg har ikke tid», og rangerer dem med glimt i øyet. Etter hver lapp: Slik svarer jeg. Ingen forbipasserende blir vist eller gjort narr av.</dd></dl><div class="cap">Nummer 1 hører jeg hver eneste dag 😅 Men hvert nei er et steg nærmere et ja. Søk via lenken i bio. #promotør #salgstips #jobb</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 11</span><span class="pl">God promotør</span><span class="pill s">Verdi</span></div><h4>Ukens tips</h4><p class="hook">«Det viktigste rådet jeg gir nye promotører»</p><dl class="dl"><dt>Dette filmes</dt><dd>En erfaren promotør rett i kamera på torget. Ett konkret råd, et eksempel fra en ekte dag og CTA til slutt. 20 til 30 sekunder.</dd></dl><div class="cap">Ett råd som gjorde de første ukene mye lettere 💡 Spør i kommentarene, eller søk på 1 min via lenken i bio. #promotør #deltidsjobb #jobbioslo</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 12</span><span class="pl">God promotør</span><span class="pill s">Verdi</span></div><h4>Pitchen min</h4><p class="hook">«Dette er hele pitchen min. Den tar 20 sekunder»</p><dl class="dl"><dt>Dette filmes</dt><dd>Promotøren fremfører pitchen sin rett i kamera, og forklarer hvert steg med tekst på skjermen.</dd></dl><div class="cap">Åpning, spørsmål og avslutning. Slik er pitchen bygget opp 🎯 Vil du lære det selv? Lenken i bio. #salgstips #promotør #lærsalg</div></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">9</span></div>
+</section>
+
+<!-- 9 IDÉBANK 15-16 + STRUKTUR + KALENDER -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Idébank og kalender</span></div>
+  <div class="g2" style="gap:3.5mm">
+    <div class="idea"><div class="top"><span class="ib">Idé 13</span><span class="pl">Vår hverdag</span><span class="pill w">Hverdag</span></div><h4>Morgenmøtet</h4><p class="hook">«Slik starter vi hver dag»</p><dl class="dl"><dt>Dette filmes</dt><dd>Raske klipp fra morgenmøtet: Dagens mål, high fives, kaffe og teamet som går ut på gata. Trendlyd og tekst på skjermen.</dd></dl><div class="cap">Morgenmøte, mål for dagen og ut på gata ☀️ Vil du være med? Lenken i bio. #vårhverdag #promotør #jobbioslo</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 14</span><span class="pl">Vår hverdag</span><span class="pill w">Hverdag</span></div><h4>En dag på gata</h4><p class="hook">«POV: Jobben din er på gata i Oslo med teamet ditt»</p><dl class="dl"><dt>Dette filmes</dt><dd>Raske klipp fra en arbeidsdag i Oslo, fra morgenmøtet til siste salg, med tekst på skjermen.</dd></dl><div class="cap">Nye folk hver dag, samme gjeng ☀️ Bli med på teamet via lenken i bio. #oslo #promotør #vårhverdag</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 15</span><span class="pl">Vår hverdag</span><span class="pill">Humor med verdi</span></div><h4>Ting ingen sier om jobben</h4><p class="hook">«Ting ingen sier om å jobbe på gata»</p><dl class="dl"><dt>Dette filmes</dt><dd>En populær lyd med tekst på skjermen og teamet i bildet. Hvert punkt er noe positivt man ikke venter, for eksempel at du blir tryggere på deg selv.</dd></dl><div class="cap">Nummer 3 overrasket meg mest 😮 Del med en som trenger jobb. Søk via lenken i bio. #promotør #jobbioslo #deltidsjobb</div></div>
+    <div class="idea"><div class="top"><span class="ib">Idé 16</span><span class="pl">God promotør</span><span class="pill s">Verdi</span></div><h4>Promotør i action</h4><p class="hook">«Bli med meg på jobb: En ekte samtale med en kunde»</p><dl class="dl"><dt>Dette filmes</dt><dd>En promotør med mikrofon svarer kunder live på gata. Kunden sensureres, får mørkere stemme og blir anonymisert, slik som i Grensevakten. Etterpå forklarer promotøren hva hen gjorde, og hvorfor.</dd></dl><div class="cap">En ekte samtale fra gata i dag 🎤 Hva ville du sagt? Søk på 1 min via lenken i bio. #promotør #salgstips #jobbioslo</div></div>
+  </div>
+  <h3>Innholdskalender</h3>
+  <p style="color:var(--soft)">Tre videoer i uka er realistisk å holde over tid, og gir én video fra hver pilar. Tidene justeres etter når følgerne er mest aktive i TikTok Studio.</p>
+  <table><thead><tr><th style="width:16%">Dag</th><th style="width:30%">Hva</th><th>Detaljer</th></tr></thead><tbody>
+    <tr><td>Mandag</td><td>Opptaksdag</td><td>Promotørene som har tur, filmer ukens tre videoer. De klippes samme dag.</td></tr>
+    <tr><td>Tirsdag kl. 19</td><td><span class="pill s">Hvordan bli en god promotør</span></td><td>Ukens tips, Pitchen min eller Promotør og veileder.</td></tr>
+    <tr><td>Onsdag</td><td>Svar på kommentarer</td><td>Spørsmålene blir til nye videoer.</td></tr>
+    <tr><td>Torsdag kl. 19</td><td><span class="pill">Vår hverdag</span></td><td>Selg meg denne pennen, Gjengen eller Første dag og tredje uke.</td></tr>
+    <tr><td>Fredag</td><td>Tall og trender</td><td>Hva holdt på seerne denne uka? Nye trender og lyder i Insights Spotlight.</td></tr>
+    <tr><td>Lørdag</td><td>Ingen publisering</td><td>Kommentarene følges opp.</td></tr>
+    <tr><td>Søndag kl. 20</td><td><span class="pill s">Jobbmuligheter</span></td><td>Selfie fra gata, Spør en promotør eller Fra promotør til leder.</td></tr>
+  </tbody></table>
+  <p style="color:var(--muted);font-size:8.4pt;margin-top:2.5mm">Kalenderen føres i et delt regneark med dato, idé, hook, hvem, status og resultat etter 7 dager, så alle ser hva som er planlagt, og hva som fungerte.</p>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">10</span></div>
+</section>
+
+<!-- 10 ANNONSER -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Annonser</span></div>
+  <div class="chap"><span class="no">07</span><span class="lbl">Annonser</span></div>
+  <h2>Annonser som ikke ser ut som annonser</h2>
+  <p class="intro" style="margin-bottom:5mm">Fem ideer testes med likt budsjett. Vinneren flyttes til en egen skaleringskampanje, og nye varianter testes hele tiden. Alle annonsene har TikTok Instant Forms.</p>
+  <div class="g2">
+    <div class="box t"><span class="k">Organisk først</span><h4>Først organisk, så annonse</h4><p>Idé 1 til 5 publiseres først på Mufano-kontoen, og blir så annonser med Spark Ads. Da tar annonsene med seg likes og kommentarer.</p></div>
+    <div class="box t"><span class="k">Ingen tvang</span><h4>Annonser som ikke føles som annonser</h4><p>Annonsene som ikke ser ut som reklame, gjør det best. Da klikker seeren fordi de er interessert, ikke fordi de blir presset.</p></div>
+  </div>
+  <h3>Fem ideer som annonser</h3>
+  <div class="g5">
+    <div><div class="phone"><img src="assets/img/mufano-studio.jpg" alt=""><span>Derfor jobber jeg som promotør</span><i>Søk på 1 minutt</i></div><h4 style="margin-top:2mm;font-size:8.6pt">Idé 1: Selfie fra gata</h4><p style="font-size:7.6pt;color:var(--soft)">Tester om en video som ikke ser ut som reklame, gir flere søknader.</p></div>
+    <div><div class="phone"><img src="assets/img/mufano-start.jpg" alt=""><span>Selg meg denne pennen</span><i>Søk på 1 minutt</i></div><h4 style="margin-top:2mm;font-size:8.6pt">Idé 2: Selg meg denne pennen</h4><p style="font-size:7.6pt;color:var(--soft)">Tester om humor knyttet til jobben gir billigere søknader.</p></div>
+    <div><div class="phone"><img src="assets/img/mufano-klipp-11.jpg" alt=""><span>Vi starter dagen her og går ut på gata</span><i>Søk på 1 minutt</i></div><h4 style="margin-top:2mm;font-size:8.6pt">Idé 3: Gjengen</h4><p style="font-size:7.6pt;color:var(--soft)">Tester om et ekte arbeidsmiljø får flere til å søke.</p></div>
+    <div><div class="phone"><img src="assets/img/mufano-klipp-18.jpg" alt=""><span>Jeg startet som promotør. Nå leder jeg et team</span><i>Søk på 1 minutt</i></div><h4 style="margin-top:2mm;font-size:8.6pt">Idé 4: Promotør til leder</h4><p style="font-size:7.6pt;color:var(--soft)">Tester om karrieremuligheter treffer de mest motiverte.</p></div>
+    <div><div class="phone"><img src="assets/img/mufano-klipp-5.jpg" alt=""><span>POV: Første dag vs. tredje uke</span><i>Søk på 1 minutt</i></div><h4 style="margin-top:2mm;font-size:8.6pt">Idé 5: Første dag</h4><p style="font-size:7.6pt;color:var(--soft)">Tester om gjenkjennelse og humor bygger trygghet.</p></div>
+  </div>
+  <p style="color:var(--muted);font-size:7.8pt;margin-top:2mm">Bildene på idé 1 og 5 er referanser fra andre TikTok-kontoer som viser stilen. I kampanjen filmes Mufano sine egne promotører.</p>
+  <h3>Testmodellen: Fra fem ideer til én vinner</h3>
+  <div class="tm"><div><span class="pill s">Steg 1</span><h4 style="margin-top:1.5mm">Fem ideer</h4><p style="font-size:7.8pt;color:var(--muted);margin:0">Likt budsjett</p></div><div><div class="bars"><span>Idé 1</span><span class="w">Idé 2 ★</span><span>Idé 3</span><span>Idé 4</span><span>Idé 5</span></div><p style="font-size:8.2pt;color:var(--soft);margin:2mm 0 0">Bare ideen er forskjellig. Vinneren er ideen med lavest pris per søknad, ikke bare flest søknader. Idé 2 er brukt som eksempel.</p></div></div>
+  <div class="tm"><div><span class="pill s">Steg 2</span><h4 style="margin-top:1.5mm">Skaler vinneren</h4><p style="font-size:7.8pt;color:var(--muted);margin:0">80 % lik vinneren</p></div><div><div class="bars r2"><span class="w">Idé 2 ★</span><span>Ny hook 1</span><span>Ny hook 2</span><span>Ny hook 3</span><span>Ny hook 4</span></div><p style="font-size:8.2pt;color:var(--soft);margin:2mm 0 0">Vinneren flyttes til en skaleringskampanje med mer budsjett og Smart+, og får gå i fred. Fire nye varianter med ny åpning eller CTA testes i en egen testkampanje.</p></div></div>
+  <div class="tm" style="border-bottom:0"><div><span class="pill s">Steg 3</span><h4 style="margin-top:1.5mm">Test hele tiden</h4><p style="font-size:7.8pt;color:var(--muted);margin:0">10 til 20 % av budsjettet</p></div><div><div class="bars"><span>Statistikk</span><span>KPI-analyse</span><span class="w">Nye ideer</span></div><p style="font-size:8.2pt;color:var(--soft);margin:2mm 0 0">Annonser på TikTok blir fort utslitt. Derfor går 10 til 20 % alltid til å teste nye ideer, så en ny vinner er klar før den gamle mister effekt.</p></div></div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">11</span></div>
+</section>
+
+<!-- 11 BUDSJETT, FORMS, BRUKERREISE, SESONG -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Budsjett og brukerreise</span></div>
+  <div class="chap"><span class="no">08</span><span class="lbl">Budsjett og brukerreise</span></div>
+  <h2>Budsjettforslag</h2>
+  <p class="intro" style="margin-bottom:5mm">Budsjettet styres av hvor mange promotører dere trenger. Tallene er et forslag til start, og justeres når de første resultatene kommer. Innholdet krever ingen ekstra produksjon, fordi jeg filmer og klipper selv.</p>
+  <div class="g3">
+    <div class="box t"><span class="big">400 kr</span><h4>Målpris per søknad</h4><p>Målet er cost per hire under 4 000 kr. Hvis rundt 1 av 10 søkere blir ansatt, kan én søknad koste opptil 400 kr. Andelen justeres når vi vet hvor mange som faktisk blir ansatt.</p></div>
+    <div class="box t"><span class="big">14 000 kr</span><h4>Steg 1: Testen</h4><p>Fem ideer × 200 kr per dag × 14 dager. Det er på nivå med TikToks minstebudsjett per annonsegruppe, og gir hver idé rundt 2 800 kr.</p></div>
+    <div class="box p"><span class="big" style="font-size:17pt">ca. 25 000 kr<small>/ mnd</small></span><h4>Etter testen</h4><p>Rundt 85 % til skaleringskampanjen og 10 til 20 % til nye tester. Med cost per hire under 4 000 kr gir det rundt seks ansettelser i måneden.</p></div>
+  </div>
+  <h3>TikTok Instant Forms</h3>
+  <div class="g2">
+    <div class="box"><span class="k">Lite friksjon</span><h4>Søk uten å forlate TikTok</h4><p>Instant Forms er den enkleste måten å melde interesse på. Skjemaet åpnes rett i appen, med feltene ferdig utfylt der det går.</p></div>
+    <div class="box"><span class="k">Rask oppfølging</span><h4>Fra skjema til samtale</h4><p>Navn, telefon og når du kan starte. Svarene går rett til rekrutterer, som tar kontakt mens interessen er varm.</p></div>
+  </div>
+  <h3>Brukerreisen: Fra visning til ansettelse</h3>
+  <div class="steps">
+    <div><span class="k">Steg 1</span><b>Ser videoen</b><p>Åpningen stopper scrollingen.</p></div>
+    <div><span class="k">Steg 2</span><b>Søker</b><p>Kort skjema rett i TikTok.</p></div>
+    <div><span class="k">Steg 3</span><b>Blir kontaktet</b><p>En rekrutterer tar kontakt så snart som mulig.</p></div>
+    <div><span class="k">Steg 4</span><b>Intervju</b><p>Booket direkte i samtalen.</p></div>
+    <div><span class="k">Målet</span><b>Ansatt som promotør</b><p>Starter opplæringen med egen teamleder.</p></div>
+  </div>
+  <h3>Når budsjettet bør være størst</h3>
+  <div class="months" id="months"></div>
+  <div class="g4" style="margin-top:4mm">
+    <div class="box t"><span class="k">Januar</span><p>Nytt år, ny jobb</p></div>
+    <div class="box t"><span class="k">Mars til mai</span><p>Sommerjobb</p></div>
+    <div class="box t"><span class="k">August</span><p>Studiestart og friår</p></div>
+    <div class="box t"><span class="k">Oktober</span><p>Ekstrajobb ved siden av studiene</p></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">12</span></div>
+</section>
+
+<!-- 12 PRIORITERING + MÅLING -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Prioritering og måling</span></div>
+  <div class="chap"><span class="no">09</span><span class="lbl">Prioritering</span></div>
+  <h2>Grepene jeg ville prioritert</h2>
+  <p class="intro" style="margin-bottom:4mm">I denne rekkefølgen, fordi de første gir mest effekt for minst innsats.</p>
+  <div style="display:grid;gap:2.5mm">
+    <div class="box row"><span class="num">1</span><div><h4>Frisk opp profilen</h4><p>Bio rettet mot 18 til 24 år i Oslo, lenke til søknaden, tre festede videoer og én spilleliste per pilar.</p></div></div>
+    <div class="box row"><span class="num">2</span><div><h4>CTA i alle videoer</h4><p>I dag ber bare 3 av 80 videoer seeren søke. Nå ender hver video med «Søk på 1 minutt».</p></div></div>
+    <div class="box row"><span class="num">3</span><div><h4>Svar på innvendingene</h4><p>Den største feilen i innholdet i dag. Svarene ender med det positive, så seeren får lyst til å søke.</p></div></div>
+    <div class="box row"><span class="num">4</span><div><h4>Promotørene deler erfaring og tips</h4><p>Faste ansikter på rundgang foran kamera. Jeg filmer og klipper.</p></div></div>
+    <div class="box row"><span class="num">5</span><div><h4>Test fem ideer, og skaler vinneren</h4><p>Ideen med lavest pris per søknad flyttes til en egen skaleringskampanje, mens nye ideer testes hele tiden.</p></div></div>
+  </div>
+  <div class="chap" style="margin-top:8mm"><span class="no">09</span><span class="lbl">Måling</span></div>
+  <h2 style="font-size:22pt">Slik vet vi om det virker</h2>
+  <p style="color:var(--soft);margin-bottom:4mm">Tallene fra TikTok viser hva som skjer i appen. Resten måles i rekrutteringen, helt fram til ansettelse.</p>
+  <div class="g3">
+    <div class="box t"><span class="big" style="font-size:15pt">4 000–5 000 kr<small>i dag</small></span><h4>Cost per hire</h4><p>Hele annonsebudsjettet delt på antall ansatte. Målet er at det går ned.</p></div>
+    <div class="box t"><span class="big" style="font-size:15pt">1 300<small>i dag</small></span><h4>Median visninger</h4><p>Median, ikke gjennomsnitt, så én viral video ikke gir et urealistisk bilde.</p></div>
+    <div class="box t"><span class="big" style="font-size:15pt">DM og skjema</span><h4>TikTok Insights</h4><p>Hvilke annonser fikk folk til å sende melding eller fylle ut skjemaet.</p></div>
+    <div class="box t"><span class="big" style="font-size:15pt">Hele løpet</span><h4>Fra kontakt til ansatt</h4><p>Data på alle som tok kontakt, kom på intervju og ble ansatt.</p></div>
+    <div class="box p" style="grid-column:span 2"><span class="big" style="font-size:15pt">AI-analyse</span><h4>Videoanalyse med Claude Code</h4><p>Claude Code går gjennom videoene og finner hva som holder på seerne, støttet av statistikken fra TikTok Insights, som seertid og hvor folk faller av. Funnene brukes til å forbedre neste video.</p></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">13</span></div>
+</section>
+
+<!-- 13 PLAN 4 UKER -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Kom i gang</span></div>
+  <div class="chap"><span class="no">10</span><span class="lbl">Kom i gang</span></div>
+  <h2>De første fire ukene</h2>
+  <p class="intro" style="margin-bottom:4mm">Hva som publiseres hver uke, og når annonsene starter. Tre videoer i uka, én fra hver pilar.</p>
+  <div class="plan">
+    <div class="h">Uke</div><div class="h">Tirsdag</div><div class="h">Torsdag</div><div class="h">Søndag</div><div class="h">Annonser</div>
+    <div class="wk"><b>Uke 1</b>Profilen på plass</div><div class="c"><b>Festet 1</b>Hvem er vi?</div><div class="c"><b>Festet 2</b>Hva lærer du som promotør?</div><div class="c"><b>Festet 3</b>Bli en del av teamet vårt!</div><div class="a">Ny bio, lenke og spillelister. Instant Form settes opp og testes.</div>
+    <div class="wk"><b>Uke 2</b>Fast rytme</div><div class="c"><b>Idé 11</b>Ukens tips</div><div class="c"><b>Idé 2</b>Selg meg denne pennen</div><div class="c"><b>Idé 1</b>Selfie fra gata</div><div class="a">Opptaksdagen tar også idé 3 til 5, så alle fem er klare som annonser.</div>
+    <div class="wk"><b>Uke 3</b>Organisk først</div><div class="c"><b>Idé 12</b>Pitchen min</div><div class="c"><b>Idé 3</b>Gjengen</div><div class="c"><b>Idé 4</b>Fra promotør til leder</div><div class="a">Vi ser på de første tallene for idé 1 til 4 før annonsene starter.</div>
+    <div class="wk"><b>Uke 4</b>Annonsene ut</div><div class="c"><b>Idé 9</b>Promotør og veileder</div><div class="c"><b>Idé 5</b>Første dag og tredje uke</div><div class="c"><b>Idé 7</b>Spør en promotør</div><div class="a">Fredag starter steg 1: Idé 1 til 5 som Spark Ads med 200 kr per idé per dag i 10 til 14 dager.</div>
+  </div>
+  <div class="g2" style="margin-top:5mm">
+    <div class="box"><span class="k">Testregler</span><h4>Når en vinner kåres</h4><ul class="d" style="margin-top:1.5mm">
+      <li><b>Alt annet er likt:</b> Samme målgruppe, Instant Form, CTA og budsjett i alle fem.</li>
+      <li><b>10 til 14 dager</b> per testrunde, fordi det tar tid fra noen søker til de møter til intervju.</li>
+      <li><b>Ingen endringer underveis.</b> Hver idé må ha brukt minst 800 kr før den vurderes.</li>
+      <li><b>Vinneren</b> er ideen med lavest pris per søknad som møter til intervju.</li>
+      <li><b>Tidlige tegn:</b> Andel som ser de første 3 sekundene (gjerne over 25 til 30 %), seertid og klikk.</li>
+      <li><b>Manuelt budsjett i steg 1.</b> Smart+ slås først på i steg 2.</li></ul></div>
+    <div class="box"><span class="k">Annonseoppsett</span><h4>Slik settes kampanjen opp</h4><ul class="d" style="margin-top:1.5mm">
+      <li><b>Kampanjemål:</b> Leadgenerering med Instant Form.</li>
+      <li><b>Målretting:</b> Alle over 18 år i Oslo og omegn. Innholdet er laget for 18 til 24 år, så det er dem annonsene treffer best.</li>
+      <li><b>Spark Ads:</b> Idé 1 til 5 publiseres på Mufano-kontoen og brukes som annonser, så de beholder likes og kommentarer.</li>
+      <li><b>Musikk:</b> Bare lyder fra Commercial Music Library.</li></ul></div>
+  </div>
+  <h3>Måltall etter 90 dager</h3>
+  <div class="g4">
+    <div class="box p"><span class="k">Cost per hire</span><span class="big" style="font-size:14pt">Under 4 000 kr</span><p style="font-size:7.8pt">i dag 4 000 til 5 000 kr</p></div>
+    <div class="box p"><span class="k">Median visninger</span><span class="big" style="font-size:14pt">Over 2 000</span><p style="font-size:7.8pt">i dag rundt 1 300</p></div>
+    <div class="box p"><span class="k">Videoer med CTA</span><span class="big" style="font-size:14pt">Alle</span><p style="font-size:7.8pt">i dag 3 av 80</p></div>
+    <div class="box p"><span class="k">Møter til intervju</span><span class="big" style="font-size:14pt">Etter 30 dager</span><p style="font-size:7.8pt">settes når vi har tall</p></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">14</span></div>
+</section>
+
+<!-- 14 RISIKO + HVORFOR -->
+<section class="page">
+  <div class="ph"><span><b>Mufano</b> · TikTok-strategi</span><span>Risiko og argumenter</span></div>
+  <div class="chap"><span class="no">11</span><span class="lbl">Risiko og retningslinjer</span></div>
+  <h2 style="font-size:22pt">Hva kan gå galt</h2>
+  <table><thead><tr><th style="width:30%">Risiko</th><th style="width:16%">Nivå</th><th>Slik håndteres det</th></tr></thead><tbody>
+    <tr><td>Negative kommentarer om salg på gata</td><td><span class="lvl"><i class="on"></i><i class="on"></i><i class="on"></i></span>Høy</td><td>Besvares med en Stitch-video som svarer på innvendingen og viser hverdagen for en god promotør. Utfordringen vekker nysgjerrigheten hos dem som tror de har det som skal til.</td></tr>
+    <tr><td>Promotørene vil ikke være med i videoene</td><td><span class="lvl"><i class="on"></i><i class="on"></i><i></i></span>Middels</td><td>Jeg filmer, klipper og lager innholdet, så promotørene bare trenger å være med foran kamera. Det går på rundgang, og bare de som har lyst, blir med.</td></tr>
+    <tr><td>Annonsetretthet</td><td><span class="lvl"><i class="on"></i><i class="on"></i><i></i></span>Middels</td><td>10 til 20 % av budsjettet tester alltid nye ideer, så en ny vinner er klar før den gamle mister effekt.</td></tr>
+  </tbody></table>
+  <div class="chap" style="margin-top:7mm"><span class="no">11</span><span class="lbl">Argumentene</span></div>
+  <h2 style="font-size:22pt">Hvorfor tiltakene funker</h2>
+  <div class="quote">Verdi per sekund er mer verdifullt enn <span style="color:var(--pink)">sekunder per verdi.</span></div>
+  <div class="g3" style="gap:3mm">
+    <div class="box row"><span class="num">1</span><div><h4>Konvertering er viktigere enn likes</h4><p>Målet er ansettelser, ikke visninger. Cost per hire måles hele veien, og hver video ender med en CTA.</p></div></div>
+    <div class="box row"><span class="num">2</span><div><h4>Verdi per sekund</h4><p>Videoer med fakta og verdi blir delt, lagret og kommentert. Det er signalene algoritmen ser etter.</p></div></div>
+    <div class="box row"><span class="num">3</span><div><h4>Engasjement sprer innholdet</h4><p>Svar i kommentarfeltet og Stitch-videoer på kritiske kommentarer vekker nysgjerrigheten hos dem som tviler.</p></div></div>
+    <div class="box row"><span class="num">4</span><div><h4>En smal målgruppe treffer bedre</h4><p>Jo mer spesifikk målgruppen er, desto lettere er det å lage målrettet innhold.</p></div></div>
+    <div class="box row"><span class="num">5</span><div><h4>Lite friksjon gir motiverte søkere</h4><p>Med ett trykk og et ferdig utfylt skjema søker de som virkelig vil ha jobben. Det gir lavere cost per hire.</p></div></div>
+    <div class="box row"><span class="num">6</span><div><h4>Ekte folk bygger tillit</h4><p>Promotører som deler egne erfaringer virker ikke fake. Folk vil jobbe med folk de liker å følge.</p></div></div>
+    <div class="box row"><span class="num">7</span><div><h4>Skaler det som virker</h4><p>If it ain't broke, don't fix it. Vinneren får gå i fred, mens nye ideer testes ved siden av.</p></div></div>
+    <div class="box row"><span class="num">8</span><div><h4>Riktige tall, riktige beslutninger</h4><p>Median for visninger og gjennomsnitt for cost per hire. Videoanalysen støttes av statistikk.</p></div></div>
+    <div class="box p row"><span class="num">9</span><div><h4>Det har fungert for meg</h4><p>Over 863 000 organiske visninger på fire TikTok-videoer og 9,1 % engasjement, over dobbelt så høyt som snittet.</p></div></div>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano</span><span class="n">15</span></div>
+</section>
+
+<!-- 15 OM MEG + KONTAKT -->
+<section class="page back">
+  <div class="ph" style="color:#888"><span><b style="color:#fff">Mufano</b> · TikTok-strategi</span><span>Hvem står bak</span></div>
+  <div class="g2" style="align-items:center;gap:10mm;margin-top:10mm">
+    <div><div class="chap"><span class="lbl" style="color:#ff7c89">Hvem står bak</span></div><h2>Daniel Ramslien</h2>
+      <p style="color:#d6d6d6;font-size:11pt;line-height:1.5">Digital markedsfører. Strategien bygger på det som har fungert for meg på TikTok: Ekte folk, en sterk åpning og tett oppfølging av tallene.</p>
+      <div style="display:grid;gap:4mm;margin-top:8mm">
+        <div><span class="big">863 000+</span><p style="color:#bbb">organiske visninger på fire TikTok-videoer</p></div>
+        <div><span class="big">9,1 %</span><p style="color:#bbb">engasjement, over dobbelt så høyt som snittet</p></div>
+        <div><span class="big">0 → 20</span><p style="color:#bbb">faste kunder for et musikkstudio via sosiale medier</p></div>
+      </div></div>
+    <div style="position:relative"><div style="position:absolute;inset:10% -10% -5%;border-radius:50%;background:radial-gradient(circle,rgba(236,0,24,.6),rgba(236,0,24,0) 65%)"></div><img src="assets/img/daniel.webp" alt="Daniel Ramslien" style="position:relative;width:100%;display:block;-webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent);mask-image:linear-gradient(to bottom,#000 80%,transparent)"></div>
+  </div>
+  <div style="position:absolute;left:18mm;right:18mm;bottom:24mm;border-top:1px solid rgba(255,255,255,.2);padding-top:8mm">
+    <h2 style="font-size:30pt">Klar til å sette i gang</h2>
+    <p style="color:#d6d6d6;font-size:11pt;max-width:140mm">Takk for caset. Jeg går gjerne gjennom strategien sammen med dere, og har dere spørsmål, er det bare å spørre meg.</p>
+    <p style="margin-top:5mm;font-size:12pt"><b style="color:var(--pink)">danielramslien@gmail.com</b> &nbsp;·&nbsp; +47 911 68 076 &nbsp;·&nbsp; portofolio-8jx.pages.dev</p>
+  </div>
+  <div class="pf"><span>Innholdsstrategi for Mufano · 9. desember 2026</span><span class="n">16</span></div>
+</section>
+
+<script>
+const heat=[.95,.3,.75,.85,.9,.35,.2,1,.45,.75,.35,.15],mn=['jan','feb','mar','apr','mai','jun','jul','aug','sep','okt','nov','des'];
+document.getElementById('months').innerHTML=mn.map((m,i)=>`<div class="${heat[i]>.6?'h':''}"><i style="height:${Math.round(heat[i]*15)}mm"></i>${m}</div>`).join('');
+</script>
+</body>
+</html>
