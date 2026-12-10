@@ -1,6 +1,6 @@
 # Mufano julekalender
 
-Innholdsstrategi for Mufano sin julekalender-giveaway (12. til 22. desember). Bygget på samme oppsett som Face2Face-caset.
+Gjennomføringsplan for Mufano sin julekalender-giveaway (12. til 22. desember), laget av Mufano og Daniel Ramslien.
 
 - `index.html`: Nettsiden
 - `strategiplan.html` og `content-strategy.html`: Utskriftsversjoner (A4/PDF)
