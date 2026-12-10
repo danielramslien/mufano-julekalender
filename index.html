@@ -112,6 +112,9 @@ ul.dots li b{color:var(--text);font-weight:600}
 .orb{position:absolute;inset:0;border-radius:50%;isolation:isolate;background:radial-gradient(circle at 34% 29%,#ffd6da 0%,#ff9fa9 11%,#ff4f61 28%,#f0162c 50%,#d40015 68%,#a80011 86%,#6b000b 100%);box-shadow:0 0 80px 8px rgba(236,0,24,.32),inset -26px -34px 70px rgba(70,0,7,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.06em;font-family:var(--font-display);font-weight:600;color:#fff;font-size:clamp(26px,4.2vw,50px);line-height:.9;letter-spacing:-.01em}
 .orb::before{content:"";position:absolute;inset:-42%;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgba(236,0,24,.22) 0%,rgba(236,0,24,.08) 38%,rgba(236,0,24,0) 66%);pointer-events:none}
 .orb span:last-child{transform:rotate(180deg)}
+.orb-face{position:absolute;inset:8%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px rgba(255,214,218,.55),inset 0 0 30px rgba(70,0,7,.5)}
+.orb-face img{width:100%;height:100%;object-fit:cover;display:block}
+.orb-face::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse 38% 26% at 32% 22%,rgba(255,255,255,.55),rgba(255,255,255,0) 70%),radial-gradient(circle at 50% 50%,rgba(0,0,0,0) 58%,rgba(70,0,7,.45) 100%);pointer-events:none}
 .float-chip{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:24px;background:rgba(18,18,18,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line-strong);box-shadow:0 14px 40px rgba(0,0,0,.5);font-size:13px;line-height:1.25;white-space:nowrap;animation:chip 6s ease-in-out infinite}
 .float-chip b{display:block;font-family:var(--font-display);font-size:17px;color:var(--pink-lt)}
 .float-chip .ico{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#000;flex:none}
@@ -1048,7 +1051,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <a href="#malgruppe">Målgruppe</a>
       <a href="#profil">Profil</a>
       <a href="#innhold">Innhold</a>
-      <a href="#annonser">Annonser</a>
+      <a href="#giveaway">Giveaway</a>
       <a href="#grep">Prioritering</a>
       <a href="#maling">Måling</a>
       <a href="#start">Kom i gang</a>
@@ -1076,42 +1079,42 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         </div>
       </div>
       <div class="hero-visual pop" style="--d:.3s" aria-hidden="true">
-        <div class="orb"><span>MUFANO</span><span>JUL 2026</span></div>
+        <div class="orb"><div class="orb-face"><img src="assets/img/mufano-ansikt.webp" width="600" height="600" alt=""></div></div>
       </div>
     </div>
   </div>
   <a class="hero-scroll" href="#mal" aria-label="Bla ned til målene"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
 </section>
 
-<!-- UTGANGSPUNKT OG MERKEVARE -->
+<!-- UTGANGSPUNKT -->
 <section class="section" id="utgangspunkt" aria-labelledby="utg-tittel">
   <div class="wrap">
     <div class="eyebrow reveal"><span class="dot"></span><span class="label">Utgangspunkt</span></div>
     <h2 class="display h-xl reveal" id="utg-tittel">Kort fortalt</h2>
     <div class="scs">
-      <article class="scs-card reveal"><span class="k">Situasjon</span><p>Mufano trenger stadig nye promotører, og i dag koster hver ansettelse 4 000 til 5 000 kr. TikTok-kontoen har 80 videoer, men bare 3 av dem oppfordrer til å søke.</p></article>
-      <article class="scs-card bad reveal" style="--d:.06s"><span class="k">Problem</span><p>Innholdet er kontorhumor rettet mot bedriftskunder, ikke mot unge som trenger en jobb. Profilen har ingen lenke for å søke, og annonsene har ingen fast testmetode.</p></article>
-      <article class="scs-card good reveal" style="--d:.12s"><span class="k">Løsning</span><p>Ekte promotører som viser jobben på gata i Oslo, en CTA i hver video og annonser som testes fra fem ideer til én vinner, med søknad rett i TikTok. Målet er lavere cost per hire.</p></article>
+      <article class="scs-card reveal"><span class="k">Situasjon</span><p>Mufano har over 100 000 følgere på TikTok. Der er publikummet allerede, men Snapchat-kontoen er mindre og trenger flere følgere for å bli verifisert, tjene penger og få sponsoravtaler.</p></article>
+      <article class="scs-card bad reveal" style="--d:.06s"><span class="k">Problem</span><p>Følgerne har ingen grunn til å legge ham til på Snapchat. Det de liker, får de allerede på TikTok, så det er lett å scrolle videre.</p></article>
+      <article class="scs-card good reveal" style="--d:.12s"><span class="k">Løsning</span><p>En julekalender som bare finnes på Snapchat: Ny luke hver dag fra 12. til 22. desember, med en Soundboks-høyttaler som premie. TikTok-videoene minner folk på den hver dag.</p></article>
     </div>
 
-    <div class="sub reveal"><h3>Det vi bygger innholdet på</h3></div>
-    <p class="pins-lead reveal">Fire budskap fra Mufano sin egen karriereside, som hver hører til en innholdspilar.</p>
+    <div class="sub reveal"><h3>Hvorfor Snapchat</h3></div>
+    <p class="pins-lead reveal">Fire grunner til at det lønner seg å flytte følgere fra TikTok til Snapchat. Hver av dem er et av målene med kalenderen.</p>
     <div class="values">
-      <article class="value reveal"><span class="k">Fellesskap</span><h3 class="h-md">«Ung, gnistrende arbeidsplass»</h3><p>De ansatte beskriver Mufano som en stor familie.</p><small>Pilar 2: Vår hverdag</small></article>
-      <article class="value reveal" style="--d:.05s"><span class="k">Læring</span><h3 class="h-md">«Bransjens mest solide opplæring»</h3><p>Teori, ti dager praksis med egen teamleder og videre utvikling i Mufano Campus.</p><small>Pilar 1: Hvordan bli en god promotør</small></article>
-      <article class="value reveal" style="--d:.1s"><span class="k">Belønning</span><h3 class="h-md">«Tjen gode penger fordi du gjør en god jobb»</h3><p>Garantilønn og provisjon. Tallene tas i samtalen med rekrutterer.</p><small>Pilar 3: Jobbmuligheter</small></article>
-      <article class="value reveal" style="--d:.15s"><span class="k">Muligheter</span><h3 class="h-md">Fra promotør til leder</h3><p>De fleste salgsdirektørene hos Mufano startet selv som promotører.</p><small>Pilar 3: Jobbmuligheter</small></article>
+      <article class="value reveal"><span class="k">Verifisering</span><h3 class="h-md">Gullstjerne som Snap Star</h3><p>Snap Star søkes det om, og Snapchat ser på engasjement og hvor kjent kontoen er. Det finnes ingen fast grense for antall følgere.</p><small>Krever en offentlig profil</small></article>
+      <article class="value reveal" style="--d:.05s"><span class="k">Inntekt</span><h3 class="h-md">Snapchat sitt inntektsprogram</h3><p>Programmet er bare for inviterte, og krever rundt 50 000 følgere og minst 25 innlegg i måneden i Stories eller Spotlight.</p><small>Kalenderen gir over 25 innlegg i desember</small></article>
+      <article class="value reveal" style="--d:.1s"><span class="k">Sponsorer</span><h3 class="h-md">Tall merkevarer ser etter</h3><p>Verifisert konto, mange som ser hver story og følgere som svarer. Det er det sponsorene spør om.</p><small>Story-visninger måles fra første luke</small></article>
+      <article class="value reveal" style="--d:.15s"><span class="k">Nærhet</span><h3 class="h-md">Direkte kontakt med følgerne</h3><p>På Snapchat svarer følgerne rett på storyen, og Mufano kan svare tilbake. Det knytter dem tettere til ham enn en kommentar på TikTok gjør.</p><small>Svar på storyen er måten å være med på</small></article>
     </div>
 
-    <div class="sub reveal"><h3>Tone og stil i videoene</h3></div>
+    <div class="sub reveal"><h3>Tone og stil</h3></div>
     <div class="voice-grid">
-      <article class="card voice reveal"><span class="k">Tone of voice</span><h3 class="h-md">Positiv og motiverende</h3><p>For dem som vil jobbe og tjene penger. Samme energi som karrieresiden, men sagt av promotørene selv.</p>
-        <div class="dodont"><div><b class="do">Slik</b><ul><li>Snakk som en kollega, i du-form og på norsk</li><li>Ærlig og energisk, med ekte eksempler</li><li>«Du trenger ikke kunne noe fra før»</li></ul></div><div><b class="dont">Ikke slik</b><ul><li>Overselge eller love tall</li><li>Kontorsjargong og engelske hashtagger</li><li>Snakke ned til seeren</li></ul></div></div></article>
-      <article class="card voice reveal" style="--d:.06s"><span class="k">Visuell stil</span><h3 class="h-md">Gjenkjennelig i hver video</h3><ul class="dots">
-        <li>Hooken i rosa tekstboks med hvit tekst, i Mufano sin rosa farge</li>
-        <li>Samme font og norske undertekster i alle videoene</li>
-        <li>Filmet på mobil i 9:16, med ekte promotører på gata</li>
-        <li>Logo og CTA først på slutten, så det ikke føles som reklame</li></ul></article>
+      <article class="card voice reveal"><span class="k">Tone of voice</span><h3 class="h-md">Mufano, bare med julestemning</h3><p>Samme humor og energi som på TikTok, så følgerne kjenner ham igjen. Kalenderen skal føles som en gave fra ham, ikke som en konkurranse fra et firma.</p>
+        <div class="dodont"><div><b class="do">Slik</b><ul><li>Rett i kamera, på norsk og i du-form</li><li>Kort og morsomt, med ett tydelig kodeord</li><li>«Svar meg med kodeordet, så er du med»</li></ul></div><div><b class="dont">Ikke slik</b><ul><li>Lange regler i selve storyen</li><li>Masete «del, tagg og følg»-krav</li><li>Love mer enn det som deles ut</li></ul></div></div></article>
+      <article class="card voice reveal" style="--d:.06s"><span class="k">Visuell stil</span><h3 class="h-md">Gjenkjennelig hver dag</h3><ul class="dots">
+        <li>Samme åpning hver dag: «Luke 4 er åpen!» med lukenummeret stort på skjermen</li>
+        <li>Kodeordet i samme gule tekstboks, så det er lett å finne</li>
+        <li>Filmet på mobil i 9:16, som resten av innholdet hans</li>
+        <li>Soundboksen i bildet i hver luke, så alle husker hva de kan vinne</li></ul></article>
     </div>
   </div>
 </section>
@@ -1123,8 +1126,8 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <div class="eyebrow reveal"><span class="dot"></span><span class="label">Mål</span></div>
       <h2 class="display h-xl reveal" id="mal-tittel">To mål</h2>
       <div class="mm-goals">
-        <article class="goal2 ads reveal"><span class="tag2">Ads</span><h3>Effektive rekrutteringsannonser</h3><p>Utvikle og legge ut betalte annonser som gir søkere, ikke bare visninger.</p></article>
-        <article class="goal2 content reveal" style="--d:.08s"><span class="tag2">Content</span><h3>Relevant og engasjerende innhold</h3><p>En kanal med jevnlig publisering som viser jobben, og som folk på 18 til 24 år vil følge.</p></article>
+        <article class="goal2 ads reveal"><span class="tag2">Flytt</span><h3>Fra TikTok til Snapchat</h3><p>Få så mange som mulig av de 100 000+ følgerne på TikTok til å legge til Mufano på Snapchat.</p></article>
+        <article class="goal2 content reveal" style="--d:.08s"><span class="tag2">Behold</span><h3>En vane som varer etter jul</h3><p>Elleve dager på rad med en grunn til å åpne Snapchat. Etter trekningen fortsetter Mufano å poste jevnlig, så følgerne blir værende.</p></article>
       </div>
     </div>
     <div class="mm-col" id="malgruppe">
@@ -1132,7 +1135,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <div class="mg-top">
       <div class="aud2 mm-aud reveal">
         <span class="aud2-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg></span>
-        <div><b>Unge som<br><span class="accent" style="white-space:nowrap">trenger en jobb</span></b><p>18 til 24 år i Oslo, der kontoret ligger. Studenter og de som er ferdige med skolen, på jakt etter jobb på heltid eller deltid.</p></div>
+        <div><b>Følgerne<br><span class="accent" style="white-space:nowrap">på TikTok</span></b><p>De som allerede liker Mufano og innholdet hans, og som bruker Snapchat til vanlig. De trenger bare en grunn til å legge ham til.</p></div>
       </div>
       </div>
     </div>
@@ -1145,49 +1148,46 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <div class="sec-head">
       <div>
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Profil</span></div>
-        <h2 class="display h-xl reveal" id="profil-tittel">En profil for jobbsøkere</h2>
+        <h2 class="display h-xl reveal" id="profil-tittel">To profiler som peker samme vei</h2>
       </div>
-
     </div>
     <div class="profiles">
       <article class="prof old reveal">
-        <span class="prof-label">I dag</span>
-        <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">mufano</div><div class="prof-stats">Bedriftsprofil</div></div></div>
-        <p class="prof-bio">Blending Strategy, Creativity, Tech and Brand Experience since 1999.</p>
-        <div class="prof-thumbs"><img src="assets/img/mufano-tt-1.webp" alt="Miniatyrbilde fra Mufano sin TikTok: Kontorhumor" loading="lazy"><img src="assets/img/mufano-tt-2.webp" alt="Miniatyrbilde fra Mufano sin TikTok: Kontorhumor" loading="lazy"><img src="assets/img/mufano-tt-3.webp" alt="Miniatyrbilde fra Mufano sin TikTok: Kontorhumor" loading="lazy"></div>
-        <p class="prof-miss">Rettet mot bedriftskunder</p><br>
-        <p class="prof-miss">Snakker ikke til de som trenger en jobb</p><br>
-        <p class="prof-miss">Ingen lenke til å søke</p><br>
-        <p class="prof-miss">Ingen festede videoer</p><br>
-        <p class="prof-miss">Ingen spillelister</p>
+        <span class="prof-label">TikTok</span>
+        <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">Mufano</div><div class="prof-stats">100 000+ følgere</div></div></div>
+        <p class="prof-bio">Julekalender på Snapchat 12.–22.12 🎁 Vinn en Soundboks 👇</p>
+        <span class="prof-link">👻 Legg meg til på Snapchat</span>
+        <div class="prof-thumbs"><img src="assets/img/mufano-tt-1.webp" alt="Miniatyrbilde fra Mufano sin TikTok: I studio" loading="lazy"><img src="assets/img/mufano-tt-2.webp" alt="Miniatyrbilde fra Mufano sin TikTok" loading="lazy"><img src="assets/img/mufano-tt-3.webp" alt="Miniatyrbilde fra Mufano sin TikTok" loading="lazy"></div>
+        <p class="prof-miss">Lenken i bio går rett til Snapchat</p><br>
+        <p class="prof-miss">Festet video forklarer kalenderen</p>
       </article>
       <article class="prof new reveal" style="--d:.08s">
-        <span class="prof-label">Forslag</span>
-        <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">Mufano</div><div class="prof-stats">@mufano</div></div></div>
-        <p class="prof-bio">Field marketing i Norge. Bli promotør. Garantilønn + provisjon. Søk på 1 min 👇</p>
-        <span class="prof-link">🔗 Søk jobb her</span>
+        <span class="prof-label">Snapchat</span>
+        <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">Mufano</div><div class="prof-stats">Offentlig profil</div></div></div>
+        <p class="prof-bio">Ny luke hver dag kl. 18 fra 12. til 22. desember 🎄 Svar med kodeordet, så er du med.</p>
+        <span class="prof-link">➕ Legg til</span>
         <div class="prof-pins">
-          <div class="pin pin-raw" style="--img:url(assets/img/mufano-klipp-3.jpg)"><span class="pin-t" style="top:7%">Hvem er vi?</span></div>
-          <div class="pin pin-raw" style="--img:url(assets/img/mufano-klipp-14.jpg)"><span class="pin-t" style="bottom:10%">Hva lærer du som promotør?</span></div>
-          <div class="pin pin-raw" style="--img:url(assets/img/mufano-klipp-8.jpg)"><span class="pin-t" style="top:67%">Bli en del av teamet vårt!</span></div>
+          <div class="pin pin-raw" style="--img:url(assets/img/mufano-studio.jpg)"><span class="pin-t" style="top:7%">Slik er du med</span></div>
+          <div class="pin pin-raw" style="--img:url(assets/img/mufano-start.jpg)"><span class="pin-t" style="bottom:10%">Premien</span></div>
+          <div class="pin pin-raw" style="--img:url(assets/img/mufano-klipp-3.jpg)"><span class="pin-t" style="top:67%">Reglene</span></div>
         </div>
-        <div class="prof-lists"><span>Hvordan bli en god promotør</span><span>Vår hverdag</span><span>Jobbmuligheter</span></div>
+        <div class="prof-lists"><span>Julekalender</span><span>Bak kulissene</span><span>Med følgerne</span></div>
       </article>
     </div>
 
-    <div class="sub reveal"><h3>To forslag til bio</h3></div>
-    <p class="pins-lead reveal">Begge holder seg under TikToks grense på 80 tegn.</p>
+    <div class="sub reveal"><h3>To forslag til bio på TikTok</h3></div>
+    <p class="pins-lead reveal">Begge holder seg under TikToks grense på 80 tegn, og lenken går rett til Snapchat-profilen.</p>
     <div class="bios">
-      <div class="bio-opt reveal">«Field marketing i Norge. Bli promotør. Garantilønn + provisjon. Søk på 1 min 👇»</div>
-      <div class="bio-opt reveal" style="--d:.06s">«Field marketing i Oslo og resten av Norge 🫶 Bli promotør hos oss 👇»</div>
+      <div class="bio-opt reveal">«Julekalender på Snapchat 12.–22.12 🎁 Vinn en Soundboks 👇»</div>
+      <div class="bio-opt reveal" style="--d:.06s">«Ny luke hver dag på Snap fram til jul 🎄 Legg meg til 👇»</div>
     </div>
 
-    <div class="sub reveal"><h3>Tre festede videoer</h3></div>
-    <p class="pins-lead reveal">De bygger tillit på første besøk og gjør det lett for nye å bli kjent med Mufano. Alle tre ender med en CTA som ber seeren ta kontakt hvis hen er interessert i salg og promotering.</p>
+    <div class="sub reveal"><h3>Tre fremhevede stories på Snapchat</h3></div>
+    <p class="pins-lead reveal">De lagres på profilen, så de som legger til Mufano midt i kalenderen, skjønner alt på første besøk.</p>
     <div class="principles">
-      <article class="card reveal"><span class="k">Festet 1</span><h3 class="h-md">«Hvem er vi?»</h3><p>Kort om Mufano, hva promotørene gjør og hvorfor det er en god første jobb.</p></article>
-      <article class="card reveal" style="--d:.06s"><span class="k">Festet 2</span><h3 class="h-md">«Hva lærer du som promotør?»</h3><p>Salg, kommunikasjon og selvtillit, med veiledning og hjelp underveis. Svarer på spørsmålene folk stiller i kommentarfeltet.</p></article>
-      <article class="card reveal" style="--d:.12s"><span class="k">Festet 3</span><h3 class="h-md">«Bli en del av teamet vårt!»</h3><p>En kort invitasjon fra teamet, med et tydelig neste steg: Ta kontakt via lenken i bio.</p></article>
+      <article class="card reveal"><span class="k">Fremhevet 1</span><h3 class="h-md">«Slik er du med»</h3><p>Svar på dagens luke med kodeordet før midnatt. Hver dag du svarer, gir ett lodd. Flere dager gir flere lodd.</p></article>
+      <article class="card reveal" style="--d:.06s"><span class="k">Fremhevet 2</span><h3 class="h-md">«Premien»</h3><p>Mufano viser fram Soundboksen og tester den. Den skal være i bildet i alle lukene.</p></article>
+      <article class="card reveal" style="--d:.12s"><span class="k">Fremhevet 3</span><h3 class="h-md">«Reglene»</h3><p>Kort og tydelig: Periode, premie, hvem som kan være med, når trekningen er og hvordan vinneren kontaktes.</p></article>
     </div>
   </div>
 </section>
@@ -1198,341 +1198,235 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <div class="sec-head">
       <div>
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Innhold</span></div>
-        <h2 class="display h-xl reveal" id="innhold-tittel">Fra kontorhumor til jobben</h2>
+        <h2 class="display h-xl reveal" id="innhold-tittel">Elleve luker, én grunn til å åpne Snapchat hver dag</h2>
       </div>
-      <p class="lead reveal">Mange videoer faller i «relatable»-fella: Humor fra kontoret som er gøy for de ansatte, men ikke for dem som leter etter jobb. Folk scroller forbi.</p>
+      <p class="lead reveal">Lukene skal være gøy å se, også for dem som ikke vinner. Kodeordet er bare med i Snapchat-storyen, så TikTok sender folk dit for å finne det.</p>
     </div>
     <div class="stats reveal">
-      <div class="stat"><span class="stat-num"><span data-count="3">3</span><small> av 80</small></span><span class="stat-label">videoer oppfordrer til å søke jobb</span></div>
-      <div class="stat"><span class="stat-num">Ingen</span><span class="stat-label">lenke til søknadsskjemaet i profilen</span></div>
-      <div class="stat"><span class="stat-num" data-count="77">77</span><span class="stat-label">videoer uten et neste steg</span></div>
-      <div class="stat"><span class="stat-num">Alle</span><span class="stat-label">videoer skal oppfordre til å søke</span></div>
+      <div class="stat"><span class="stat-num" data-count="11">11</span><span class="stat-label">luker fra 12. til 22. desember</span></div>
+      <div class="stat"><span class="stat-num">Kl. 18</span><span class="stat-label">åpnes hver luke på Snapchat</span></div>
+      <div class="stat"><span class="stat-num" data-count="1">1</span><span class="stat-label">Soundboks-høyttaler i premie</span></div>
+      <div class="stat"><span class="stat-num">23.12</span><span class="stat-label">trekning live på Snapchat</span></div>
     </div>
 
-    <div class="verdict" style="margin-top:clamp(18px,2vw,26px)">
-      <article class="vcard reveal"><h3><i>✓</i>Det som funker</h3><ul>
-        <li><b>Unge ansatte i bildet</b>Mange ser ut til å være rundt 20 til 25 år. Målgruppen kan kjenne seg igjen i dem.</li>
-        <li><b>Faste ansikter</b>De samme personene går igjen, og det bygger gjenkjennelse.</li>
-      </ul></article>
-      <article class="vcard bad reveal" style="--d:.08s"><h3><i>✕</i>Det som ikke funker</h3><ul>
-        <li><b>Videoene viser feil jobb</b>Nesten alt er filmet på hovedkontoret. Den som søker, skal jobbe på gata i Oslo.</li>
-        <li><b>Humor uten et neste steg</b>77 av 80 videoer gir ingen grunn til å søke.</li>
-        <li><b>Engelske tekster og hashtagger</b>#corporatelife passer kontorarbeidere, ikke en 19-åring som vil ha jobb i Norge.</li>
-      </ul></article>
-    </div>
-
-    <div class="sub reveal"><h3>Innvendinger, besvart positivt</h3></div>
-    <div class="swap reveal">
-      <span class="old">«Sales myths»</span>
-      <span class="arr" aria-hidden="true">→</span>
-      <span class="new">Svar på innvendingene som gir lyst til å søke, med en CTA til slutt</span>
-    </div>
-    <p class="obj-note reveal">Dette er den største feilen i innholdet i dag, og derfor kommer det først. Hvert svar ender med det positive: Ferdigheten, kollegaene, veiledningen og belønningen.</p>
-
-    <div class="sub reveal"><h3>Det målgruppen lurer på</h3></div>
-    <p class="pins-lead reveal">Dette er spørsmålene og bekymringene unge har før de søker. Innholdet svarer på dem.</p>
-    <div class="pains reveal">
-      <ul>
-        <li><b>«Jeg har aldri solgt noe før»</b>Du trenger ikke kunne noe fra før. Opplæringen starter fra bunnen.</li>
-        <li><b>«Jeg er redd for å få nei»</b>Hvert nei er et steg nærmere et ja.</li>
-        <li><b>«Jeg trenger penger nå»</b>Garantilønn og provisjon, så innsatsen lønner seg.</li>
-        <li><b>«Er dette en ordentlig jobb?»</b>Ekte promotører, kjente merkevarer og egen teamleder.</li>
-        <li><b>«Jeg kjenner ingen der»</b>Du blir en del av et team fra første dag.</li>
-      </ul>
-    </div>
-
-    <div class="sub reveal"><h3>Konkurrentanalyse: Stjel som en kunstner</h3></div>
-    <p class="pins-lead reveal">Markedsførere lærer av dem som allerede lager innhold for den samme målgruppen. Ikke for å kopiere, men for å finne ut hva som fungerer, og hvorfor. Dette fant jeg da jeg søkte på TikTok etter promotørjobber.</p>
-    <div class="comp">
-      <article class="card comp-card reveal"><span class="k">Norske field marketing-byråer</span><h3 class="h-md">Nesten ikke på TikTok</h3><p>Byråer som AB Marketing og Brand Impact rekrutterer promotører via Finn, Karrierestart og egne sider. Jeg fant ingen aktive TikTok-kontoer der de rekrutterer.</p><p class="comp-take"><b>Mulighet:</b> Mufano kan bli det første byrået unge i Oslo ser på TikTok.</p></article>
-      <article class="card comp-card reveal" style="--d:.06s"><span class="k">Selgere i USA</span><h3 class="h-md">Selfie fra hverdagen</h3><p>I USA filmer selgere seg selv i selfie-format og deler hverdagen og salgstipsene sine. Det bygger tillit, fordi seeren møter et ekte menneske og ikke en reklame. Shelby Haas har 1,1 millioner følgere, og egne spillelister for opplæring og salgstips. <a class="comp-link" href="https://www.tiktok.com/@diaryofasalesgirl" target="_blank" rel="noopener">Se @diaryofasalesgirl ↗</a></p><p class="comp-take"><b>Lær:</b> Selfie-format og ekte hverdag, slik som idé 1, og spillelister som samler tipsene.</p></article>
-      <article class="card comp-card reveal" style="--d:.12s"><span class="k">Norske jobbskapere</span><h3 class="h-md">Rett i kamera, på norsk</h3><p>Unge nordmenn som snakker om deltidsjobber og å tjene penger ved siden av studiene, når målgruppen med ærlige og personlige videoer.</p><p class="comp-take"><b>Lær:</b> Personlige historier rett i kamera, slik som idé 6.</p></article>
-    </div>
-
-    <div class="sub reveal"><h3>USP-er: Det beste med å være promotør</h3></div>
-    <p class="pins-lead reveal">Unique selling points, de sterkeste grunnene til å bli promotør. Disse brukes i innholdet.</p>
-    <div class="usps">
-      <article class="usp reveal"><span class="usp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><h3 class="h-md">Lær salg</h3><p>Den mest verdifulle ferdigheten du kan ha i business og arbeidslivet. Den tar du med deg videre, uansett hva du gjør senere.</p></article>
-      <article class="usp reveal" style="--d:.08s"><span class="usp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="9" r="2.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15.5 14.2c3 .2 5.5 2.6 5.5 5.8"/></svg></span><h3 class="h-md">Veiledning og hjelp</h3><p>Du får veiledning fra første dag og hjelp underveis når du trenger det. Du står aldri alene.</p></article>
-      <article class="usp reveal" style="--d:.16s"><span class="usp-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><circle cx="12" cy="12" r="2.6"/><path d="M6 9.5v5M18 9.5v5"/></svg></span><h3 class="h-md">Garantilønn og provisjon</h3><p>Du er sikret en garantilønn, og provisjonen gjør at innsatsen lønner seg. Jo mer du gir, jo mer tjener du.</p></article>
-    </div>
-
-    <div class="sub reveal"><h3>Slik blir innholdet</h3></div>
-    <div class="principles p4">
-      <article class="card reveal"><span class="k">Rotasjon</span><h3 class="h-md">Promotørene bytter på</h3><p>Promotørene bytter på å dele tips og erfaring foran kamera. Jeg filmer og klipper.</p></article>
-      <article class="card reveal" style="--d:.06s"><span class="k">CTA</span><h3 class="h-md">CTA på slutten av hver video</h3><p>Hver video ender med et tydelig neste steg: «Søk på 1 minutt».</p></article>
-      <article class="card reveal" style="--d:.06s"><span class="k">Pitchen</span><h3 class="h-md">Promotører deler oppskriften</h3><p>De ansatte deler pitchen sin rett i kamera og forklarer hvorfor den virker. Ekte salgssamtaler filmes bare med promotører som er komfortable med det, og kunden blir alltid anonymisert.</p></article>
-      <article class="card reveal" style="--d:.12s"><span class="k">Spillelister</span><h3 class="h-md">Én spilleliste per pilar</h3><p>«Hvordan bli en god promotør», «Vår hverdag» og «Jobbmuligheter» samler svarene folk leter etter.</p></article>
-    </div>
-
-    <div class="sub reveal"><h3>Tre innholdspilarer</h3></div>
-    <p class="pins-lead reveal">Alt innholdet hører til én av tre pilarer, og hver pilar har ett formål. Pilarene er de samme som spillelistene i profilen, så seeren finner raskt det hen leter etter. Hver uke publiseres én video fra hver pilar.</p>
-    <div class="pillars">
-      <article class="pillar reveal"><span class="pl-n">1</span><h3 class="h-md">Hvordan bli en god promotør</h3><dl>
-        <dt>Formål</dt><dd>Vise at du lærer en verdifull ferdighet, og bygge tillit til at du får hjelp underveis.</dd>
-        <dt>Ideer</dt><dd class="pl-ideas"><a href="#ide-9">Idé 9</a><a href="#ide-10">Idé 10</a><a href="#ide-11">Idé 11</a><a href="#ide-12">Idé 12</a><a href="#ide-16">Idé 16</a></dd></dl></article>
-      <article class="pillar reveal" style="--d:.06s"><span class="pl-n">2</span><h3 class="h-md">Vår hverdag</h3><dl>
-        <dt>Formål</dt><dd>Vise et ekte og godt arbeidsmiljø, så seeren får lyst til å bli en del av gjengen.</dd>
-        <dt>Ideer</dt><dd class="pl-ideas"><a href="#ide-2">Idé 2</a><a href="#ide-3">Idé 3</a><a href="#ide-5">Idé 5</a><a href="#ide-13">Idé 13</a><a href="#ide-14">Idé 14</a><a href="#ide-15">Idé 15</a></dd></dl></article>
-      <article class="pillar reveal" style="--d:.12s"><span class="pl-n">3</span><h3 class="h-md">Jobbmuligheter</h3><dl>
-        <dt>Formål</dt><dd>Svare på innvendingene og gjøre seere til søkere. Her er CTA-en tydeligst.</dd>
-        <dt>Ideer</dt><dd class="pl-ideas"><a href="#ide-1">Idé 1</a><a href="#ide-4">Idé 4</a><a href="#ide-6">Idé 6</a><a href="#ide-7">Idé 7</a><a href="#ide-8">Idé 8</a></dd></dl></article>
-    </div>
-
-    <div class="sub reveal"><h3>Idébank: Hook, opptak og caption</h3></div>
-    <p class="pins-lead reveal">Ferdige oppskrifter promotørene kan filme rett fra. Hooken står som tekst på skjermen og er det første som blir sagt. Alle videoene ender med en CTA. Idé 1 til 5 testes som annonser, og alle ideene kan byttes inn.</p>
-    <div class="ib-grid collapsed" id="ib-grid">
-      <article class="ib reveal" id="ide-1"><div class="ib-top"><span class="ib-n">Idé 1</span><span class="k">Jobbmuligheter</span><span class="ib-tag v">Verdi</span></div><h3 class="h-md">Selfie fra gata</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Derfor jobber jeg som promotør»</dd><dd class="ib-hook">«Pitchen jeg bruker når folk allerede har sagt nei i dag»</dd><dd class="ib-hook">«Folk sier at promotering er svindel»</dd>
-        <dt>Dette filmes</dt><dd>Promotøren holder nettbrettet i den ene hånden og mobilen i den andre, og filmer seg selv mens hen forteller fakta og det beste med jobben. Det ser ut som en helt vanlig video fra en person, ikke som reklame.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Sånn er det egentlig å jobbe som promotør 📲 Spør meg hva som helst i kommentarene. Søk på 1 min via lenken i bio. #promotør #jobbioslo #deltidsjobb</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-2"><div class="ib-top"><span class="ib-n">Idé 2</span><span class="k">Vår hverdag</span><span class="ib-tag h">Humor med verdi</span></div><h3 class="h-md">Selg meg denne pennen</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Selg meg denne pennen»</dd>
-        <dt>Dette filmes</dt><dd>Kameramannen holder en penn eller en annen tilfeldig gjenstand foran kamera, går bort til en kollega og sier: «Pitch meg denne tingen, og selg den til meg.» Ekte reaksjoner og morsom interaksjon i teamet, ikke en iscenesatt video. Humoren handler om selve jobben.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Ti sekunder på å selge en penn 😂 Hvem i teamet skal vi teste neste gang? Bli med på laget via lenken i bio. #selgmegdennepennen #promotør #jobbioslo</dd></dl></article>
-      <article class="ib reveal" id="ide-3"><div class="ib-top"><span class="ib-n">Idé 3</span><span class="k">Vår hverdag</span><span class="ib-tag d">Hverdag</span></div><h3 class="h-md">Gjengen</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Vi starter dagen her, spiser lunsj sammen og går ut på gata»</dd>
-        <dt>Dette filmes</dt><dd>Teamet gjennom dagen: Morgenmøtet på kontoret, felles lunsj og turen ut på gata. Ekte øyeblikk, ikke regissert, som viser hvordan det er å være promotør i et team.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Vi starter dagen her, spiser lunsj sammen og går ut på gata ☀️ Vil du være en del av teamet? Sjekk lenken i bio. #teamet #promotør #jobbioslo</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-4"><div class="ib-top"><span class="ib-n">Idé 4</span><span class="k">Jobbmuligheter</span><span class="ib-tag v">Verdi</span></div><h3 class="h-md">Fra promotør til leder</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Jeg startet som promotør. Nå leder jeg et team»</dd>
-        <dt>Dette filmes</dt><dd>En teamleder som startet som promotør, forteller kort om veien dit, filmet på gata med teamet i bakgrunnen.</dd>
-        <dt>Caption</dt><dd class="ib-cap">De fleste salgsdirektørene hos oss startet som promotører 🚀 Hvor vil du være om ett år? Søk via lenken i bio. #karriere #promotør #jobbioslo</dd></dl></article>
-      <article class="ib reveal" id="ide-5"><div class="ib-top"><span class="ib-n">Idé 5</span><span class="k">Vår hverdag</span><span class="ib-tag h">Humor med verdi</span></div><h3 class="h-md">Første dag og tredje uke</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«POV: Første dag som promotør vs. tredje uke»</dd>
-        <dt>Dette filmes</dt><dd>Samme promotør spiller begge rollene. Først nervøs med notatlapp, så rolig og trygg på torget. Avslutter med at hen fikk veiledning og hjelp underveis.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Alle starter et sted. Du får veiledning og hjelp hele veien 🙌 Søk på 1 min via lenken i bio. #førstejobb #promotør #deltidsjobb</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-6"><div class="ib-top"><span class="ib-n">Idé 6</span><span class="k">Jobbmuligheter</span><span class="ib-tag v">Verdi</span></div><h3 class="h-md">Rett i kamera</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Jeg hadde aldri solgt noe før jeg begynte her»</dd>
-        <dt>Dette filmes</dt><dd>En promotør forteller sin egen historie rett i kamera, filmet på mobil: Hvordan den første måneden var, og hvordan det er nå.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Første måned mot nå. Ærlig talt 🙌 Har du aldri solgt før? Det hadde ikke jeg heller. Søk på 1 min via lenken i bio. #promotør #førstejobb #jobbioslo</dd></dl></article>
-      <article class="ib reveal" id="ide-7"><div class="ib-top"><span class="ib-n">Idé 7</span><span class="k">Jobbmuligheter</span><span class="ib-tag v">Verdi</span></div><h3 class="h-md">Spør en promotør</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">Svar til @bruker: «Kan jeg gjøre dette uten å ha solgt før?»</dd><dd class="ib-hook">Svar til @bruker: «Hva gjør du når ingen vil stoppe?»</dd>
-        <dt>Dette filmes</dt><dd>Svarvideo på en ekte kommentar. Promotøren svarer rett i kamera med ett konkret grep, og ber seerne stille neste spørsmål.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Godt spørsmål! Slik gjør jeg det 👇 Still ditt spørsmål i kommentarene, så svarer vi i neste video. #spørenpromotør #promotør #jobb</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-8"><div class="ib-top"><span class="ib-n">Idé 8</span><span class="k">Jobbmuligheter</span><span class="ib-tag v">Verdi</span></div><h3 class="h-md">Vi spurte promotørene</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Vi spurte promotørene: Hvorfor begynte du her?»</dd>
-        <dt>Dette filmes</dt><dd>Ett spørsmål og korte svar fra fem promotører, klippet etter hverandre på gata i Oslo.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Fem promotører, fem svar 💬 Hvilket svar kjenner du deg igjen i? Skriv i kommentarene. Søk via lenken i bio. #promotør #jobbioslo #deltidsjobb</dd></dl></article>
-      <article class="ib reveal" id="ide-9"><div class="ib-top"><span class="ib-n">Idé 9</span><span class="k">Hvordan bli en god promotør</span><span class="ib-tag v">Verdi</span></div><h3 class="h-md">Promotør og veileder</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Veilederen min ga meg dette rådet etter første pitch»</dd>
-        <dt>Dette filmes</dt><dd>En promotør og veilederen står sammen på gata. Promotøren pitcher, veilederen gir ett konkret tips, og så prøver promotøren igjen. Viser at du får hjelp underveis.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Første forsøk mot andre forsøk 👀 Som ny står du aldri alene. Søk på 1 min via lenken i bio. #promotør #veiledning #jobbioslo</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-10"><div class="ib-top"><span class="ib-n">Idé 10</span><span class="k">Hvordan bli en god promotør</span><span class="ib-tag h">Humor med verdi</span></div><h3 class="h-md">Rangerer unnskyldningene</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Rangerer unnskyldningene jeg hører på gata»</dd>
-        <dt>Dette filmes</dt><dd>Promotøren holder opp lapper med vanlige svar som «Jeg har ikke tid» og «Jeg har allerede», og rangerer dem med glimt i øyet. Etter hver lapp: Slik svarer jeg. Ingen forbipasserende blir vist eller gjort narr av.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Nummer 1 hører jeg hver eneste dag 😅 Men hvert nei er et steg nærmere et ja. Søk via lenken i bio. #promotør #salgstips #jobb</dd></dl></article>
-      <article class="ib reveal" id="ide-11"><div class="ib-top"><span class="ib-n">Idé 11</span><span class="k">Hvordan bli en god promotør</span><span class="ib-tag v">Verdi</span></div><h3 class="h-md">Ukens tips</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Det viktigste rådet jeg gir nye promotører»</dd>
-        <dt>Dette filmes</dt><dd>En erfaren promotør rett i kamera på torget. Ett konkret råd, et eksempel fra en ekte dag og CTA til slutt. 20 til 30 sekunder.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Ett råd som gjorde de første ukene mye lettere 💡 Lurer du på noe om jobben? Spør i kommentarene, eller søk på 1 min via lenken i bio. #promotør #deltidsjobb #jobbioslo</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-12"><div class="ib-top"><span class="ib-n">Idé 12</span><span class="k">Hvordan bli en god promotør</span><span class="ib-tag v">Verdi</span></div><h3 class="h-md">Pitchen min</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Dette er hele pitchen min. Den tar 20 sekunder»</dd>
-        <dt>Dette filmes</dt><dd>Promotøren fremfører pitchen sin rett i kamera, og forklarer hvert steg med tekst på skjermen.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Åpning, spørsmål og avslutning. Slik er pitchen bygget opp 🎯 Vil du lære det selv? Lenken i bio. #salgstips #promotør #lærsalg</dd></dl></article>
-      <article class="ib reveal" id="ide-13"><div class="ib-top"><span class="ib-n">Idé 13</span><span class="k">Vår hverdag</span><span class="ib-tag d">Hverdag</span></div><h3 class="h-md">Morgenmøtet</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Slik starter vi hver dag»</dd>
-        <dt>Dette filmes</dt><dd>Raske klipp fra morgenmøtet: Dagens mål, high fives, kaffe og teamet som går ut på gata. Trendlyd og tekst på skjermen.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Morgenmøte, mål for dagen og ut på gata ☀️ Vil du være med? Lenken i bio. #vårhverdag #promotør #jobbioslo</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-14"><div class="ib-top"><span class="ib-n">Idé 14</span><span class="k">Vår hverdag</span><span class="ib-tag d">Hverdag</span></div><h3 class="h-md">En dag på gata</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«POV: Jobben din er på gata i Oslo med teamet ditt»</dd>
-        <dt>Dette filmes</dt><dd>Raske klipp fra en arbeidsdag i Oslo, fra morgenmøtet til siste salg, med tekst på skjermen.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Nye folk hver dag, samme gjeng ☀️ Bli med på teamet via lenken i bio. #oslo #promotør #vårhverdag</dd></dl></article>
-      <article class="ib reveal" id="ide-15"><div class="ib-top"><span class="ib-n">Idé 15</span><span class="k">Vår hverdag</span><span class="ib-tag h">Humor med verdi</span></div><h3 class="h-md">Ting ingen sier om jobben</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Ting ingen sier om å jobbe på gata»</dd>
-        <dt>Dette filmes</dt><dd>En populær lyd med tekst på skjermen og teamet i bildet. Hvert punkt er noe positivt man ikke venter, for eksempel at du blir tryggere på deg selv.</dd>
-        <dt>Caption</dt><dd class="ib-cap">Nummer 3 overrasket meg mest 😮 Del med en som trenger jobb. Søk via lenken i bio. #promotør #jobbioslo #deltidsjobb</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-16"><div class="ib-top"><span class="ib-n">Idé 16</span><span class="k">Hvordan bli en god promotør</span><span class="ib-tag v">Verdi</span></div><h3 class="h-md">Promotør i action</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Bli med meg på jobb: En ekte samtale med en kunde»</dd>
-        <dt>Dette filmes</dt><dd>En promotør som er komfortabel med å bli filmet, har mikrofon på og svarer kunder live på gata. Kunden sensureres, får mørkere stemme og blir anonymisert, slik som i TV-programmer som Grensevakten. Da trenger vi ikke spørre kunden om tillatelse. Etterpå forklarer promotøren hva hen gjorde, og hvorfor.</dd>
-        <dt>Caption</dt><dd class="ib-cap">En ekte samtale fra gata i dag 🎤 Hva ville du sagt? Skriv i kommentarene. Søk på 1 min via lenken i bio. #promotør #salgstips #jobbioslo</dd></dl></article>
-    </div>
-    <div class="ib-more-wrap"><button type="button" class="ib-more" id="ib-more" aria-expanded="false" aria-controls="ib-grid">Se 12 til</button></div>
-
-
-    <div class="sub reveal"><h3>Humor med et budskap</h3></div>
-    <p class="pins-lead reveal">Humoren skal handle om jobben og budskapet, ikke være relaterbar humor fra arbeidslivet. Alle videoene er bygget opp på samme måte.</p>
+    <div class="sub reveal"><h3>Slik er man med</h3></div>
     <div class="hv reveal">
-      <div class="hv-step"><span>1</span><b>Hook</b><p>Noe visuelt du gjør eller noe du sier, som stopper seeren de første 2 sekundene. Innen 3 til 5 sekunder er det tydelig at det handler om en jobb hos Mufano, så de som klikker, er de som faktisk er interessert.</p></div>
-      <div class="hv-step"><span>2</span><b>Kjerne</b><p>Verdi: Et tips, et svar på en innvending eller et ekte innblikk i jobben.</p></div>
-      <div class="hv-step"><span>3</span><b>CTA</b><p>Et enkelt neste steg: Søk på 1 minutt via lenken i bio, eller still et spørsmål i kommentarene.</p></div>
+      <div class="hv-step"><span>1</span><b>Legg til Mufano</b><p>Fra lenken i TikTok-bioen eller Snapcoden i TikTok-videoene.</p></div>
+      <div class="hv-step"><span>2</span><b>Se dagens luke</b><p>Ny story hver dag kl. 18. Kodeordet står i den gule tekstboksen.</p></div>
+      <div class="hv-step"><span>3</span><b>Svar med kodeordet</b><p>Før midnatt samme dag. Hvert svar gir ett lodd, og den som er med alle elleve dagene, har elleve lodd.</p></div>
+    </div>
+    <p class="obj-note reveal">Det er gratis å være med, og ingen må kjøpe noe, dele eller tagge venner. Ett svar er nok. Jo mindre det krever, jo flere blir med.</p>
+
+    <div class="sub reveal"><h3>Tre typer luker</h3></div>
+    <p class="pins-lead reveal">Alle lukene hører til én av tre typer, og de samme typene blir fremhevede stories etter jul. Da har profilen allerede innhold når kalenderen er over.</p>
+    <div class="pillars">
+      <article class="pillar reveal"><span class="pl-n">1</span><h3 class="h-md">Julekalender</h3><dl>
+        <dt>Formål</dt><dd>Forklare giveawayen, vise premien og minne om trekningen.</dd>
+        <dt>Luker</dt><dd class="pl-ideas"><a href="#ide-1">Luke 1</a><a href="#ide-6">Luke 6</a><a href="#ide-11">Luke 11</a></dd></dl></article>
+      <article class="pillar reveal" style="--d:.06s"><span class="pl-n">2</span><h3 class="h-md">Bak kulissene</h3><dl>
+        <dt>Formål</dt><dd>Vise det som ikke kommer på TikTok, så Snapchat føles som et eget sted å følge ham.</dd>
+        <dt>Luker</dt><dd class="pl-ideas"><a href="#ide-2">Luke 2</a><a href="#ide-5">Luke 5</a><a href="#ide-8">Luke 8</a><a href="#ide-10">Luke 10</a></dd></dl></article>
+      <article class="pillar reveal" style="--d:.12s"><span class="pl-n">3</span><h3 class="h-md">Med følgerne</h3><dl>
+        <dt>Formål</dt><dd>La følgerne være med å bestemme, så de svarer på storyen og kommer tilbake.</dd>
+        <dt>Luker</dt><dd class="pl-ideas"><a href="#ide-3">Luke 3</a><a href="#ide-4">Luke 4</a><a href="#ide-7">Luke 7</a><a href="#ide-9">Luke 9</a></dd></dl></article>
     </div>
 
-    <div class="sub reveal"><h3>Innholdskalender</h3></div>
-    <p class="pins-lead reveal">Tre videoer i uka er realistisk å holde over tid, og gir én video fra hver pilar. En fast uke gjør det enkelt for promotørene å vite når de skal filme, og for seerne å vite når det kommer noe nytt. Tidene justeres etter når følgerne er mest aktive i TikTok Studio.</p>
-    <div class="cal reveal">
-      <div class="cal-day rec"><span class="cal-d">Mandag</span><b>Opptaksdag</b><p>Promotørene som har tur, filmer ukens tre videoer. De klippes samme dag.</p></div>
-      <div class="cal-day v"><span class="cal-d">Tirsdag</span><span class="cal-t">kl. 19</span><b>Hvordan bli en god promotør</b><p>Ukens tips, Pitchen min eller Promotør og veileder.</p></div>
-      <div class="cal-day off"><span class="cal-d">Onsdag</span><b>Svar på kommentarer</b><p>Spørsmålene blir til nye videoer.</p></div>
-      <div class="cal-day h"><span class="cal-d">Torsdag</span><span class="cal-t">kl. 19</span><b>Vår hverdag</b><p>Selg meg denne pennen, Gjengen eller Første dag og tredje uke.</p></div>
-      <div class="cal-day off"><span class="cal-d">Fredag</span><b>Tall og trender</b><p>Hva holdt på seerne denne uka? Nye trender og lyder i Insights Spotlight.</p></div>
-      <div class="cal-day off"><span class="cal-d">Lørdag</span><b>Ingen publisering</b><p>Kommentarene følges opp.</p></div>
-      <div class="cal-day v"><span class="cal-d">Søndag</span><span class="cal-t">kl. 20</span><b>Jobbmuligheter</b><p>Selfie fra gata, Spør en promotør eller Fra promotør til leder.</p></div>
+    <div class="sub reveal"><h3>Lukene: Snapchat-storyen og TikTok-videoen</h3></div>
+    <p class="pins-lead reveal">Ferdige oppskrifter Mufano kan filme rett fra. Hver luke har en story på Snapchat med kodeordet, og en kort video på TikTok som sier at luken er åpen. Rekkefølgen kan byttes om.</p>
+    <div class="ib-grid collapsed" id="ib-grid">
+      <article class="ib reveal" id="ide-1"><div class="ib-top"><span class="ib-n">Luke 1</span><span class="k">Julekalender</span><span class="ib-tag v">12. des.</span></div><h3 class="h-md">Kalenderen er åpnet</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Jeg gir bort en Soundboks. Men bare på Snapchat»</dd>
+        <dt>Snapchat</dt><dd>Mufano viser fram Soundboksen, forklarer hvordan man er med og gir det første kodeordet.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Julekalender på Snap fra i dag til 22. desember 🎁 Ny luke hver dag kl. 18. Legg meg til via lenken i bio.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-2"><div class="ib-top"><span class="ib-n">Luke 2</span><span class="k">Bak kulissene</span><span class="ib-tag d">13. des.</span></div><h3 class="h-md">I studio</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Dette får dere aldri se på TikTok»</dd>
+        <dt>Snapchat</dt><dd>En økt i studio, filmet underveis. Kodeordet er et ord fra teksten han spiller inn.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Luke 2 er åpen på Snap 🎙️ Kodeordet står bare der.</dd></dl></article>
+      <article class="ib reveal" id="ide-3"><div class="ib-top"><span class="ib-n">Luke 3</span><span class="k">Med følgerne</span><span class="ib-tag h">14. des.</span></div><h3 class="h-md">Gjett julesangen</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Hvis du gjetter denne, er du med i trekningen»</dd>
+        <dt>Snapchat</dt><dd>Mufano synger en kjent julesang på sin egen måte. Navnet på sangen er dagens kodeord.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Klarer du å gjette sangen? 🎄 Svaret sender du meg på Snap.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-4"><div class="ib-top"><span class="ib-n">Luke 4</span><span class="k">Med følgerne</span><span class="ib-tag h">15. des.</span></div><h3 class="h-md">Dere spør, jeg svarer</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Jeg svarer på alt dere har sendt meg på Snap»</dd>
+        <dt>Snapchat</dt><dd>Svar på spørsmål følgerne har sendt de første dagene. Viser at det faktisk er Mufano som leser svarene.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Dere sendte over 1 000 spørsmål 😅 Svarene ligger på Snap.</dd></dl></article>
+      <article class="ib reveal" id="ide-5"><div class="ib-top"><span class="ib-n">Luke 5</span><span class="k">Bak kulissene</span><span class="ib-tag d">16. des.</span></div><h3 class="h-md">En dag med Mufano</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Bli med meg en hel dag i desember»</dd>
+        <dt>Snapchat</dt><dd>Raske klipp gjennom dagen, fra morgen til kveld. Kodeordet dukker opp et sted underveis.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Hele dagen min ligger på Snap i dag ☃️ Finn kodeordet.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-6"><div class="ib-top"><span class="ib-n">Luke 6</span><span class="k">Julekalender</span><span class="ib-tag v">17. des.</span></div><h3 class="h-md">Halvveis</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Seks luker igjen. Har du alle lodd så langt?»</dd>
+        <dt>Snapchat</dt><dd>Mufano tester Soundboksen høyt et sted folk ikke venter det, og minner om at det ikke er for sent å bli med.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Det er ikke for sent å bli med 🔊 Fem luker igjen på Snap.</dd></dl></article>
+      <article class="ib reveal" id="ide-7"><div class="ib-top"><span class="ib-n">Luke 7</span><span class="k">Med følgerne</span><span class="ib-tag h">18. des.</span></div><h3 class="h-md">Dere bestemmer</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Det dere stemmer på, gjør jeg i morgen»</dd>
+        <dt>Snapchat</dt><dd>En avstemning i storyen med tre ting han kan gjøre. Vinneren blir neste dags luke.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Dere bestemmer hva jeg gjør i morgen 😬 Stem på Snap.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-8"><div class="ib-top"><span class="ib-n">Luke 8</span><span class="k">Bak kulissene</span><span class="ib-tag d">19. des.</span></div><h3 class="h-md">Det ble ikke med</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Klippene som aldri kom ut på TikTok»</dd>
+        <dt>Snapchat</dt><dd>Bloopers og mislykkede opptak fra året. Morsomt, og bare her.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Det jeg aldri turte å legge ut 😂 Bare på Snap i dag.</dd></dl></article>
+      <article class="ib reveal" id="ide-9"><div class="ib-top"><span class="ib-n">Luke 9</span><span class="k">Med følgerne</span><span class="ib-tag h">20. des.</span></div><h3 class="h-md">Følgerne vant</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Dere stemte, så nå må jeg gjøre det»</dd>
+        <dt>Snapchat</dt><dd>Mufano gjør det følgerne stemte på i luke 7.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Jeg angrer allerede 💀 Se resultatet på Snap.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-10"><div class="ib-top"><span class="ib-n">Luke 10</span><span class="k">Bak kulissene</span><span class="ib-tag d">21. des.</span></div><h3 class="h-md">Noe nytt, først her</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Dere er de første som får høre dette»</dd>
+        <dt>Snapchat</dt><dd>En kort snutt av noe han jobber med, om det finnes. Hvis ikke: Årets beste øyeblikk, valgt av ham selv.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Snapchat får det først 👀 Luke 10 er åpen.</dd></dl></article>
+      <article class="ib reveal" id="ide-11"><div class="ib-top"><span class="ib-n">Luke 11</span><span class="k">Julekalender</span><span class="ib-tag v">22. des.</span></div><h3 class="h-md">Siste luke</h3><dl>
+        <dt>Hook</dt><dd class="ib-hook">«Siste sjanse. I morgen trekker jeg vinneren»</dd>
+        <dt>Snapchat</dt><dd>Siste kodeord, takk til alle som var med og tidspunktet for trekningen. Neste dag trekkes vinneren live på Snapchat.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Siste luke er åpen 🎁 Vinneren trekkes live på Snap i morgen.</dd></dl></article>
     </div>
+    <div class="ib-more-wrap"><button type="button" class="ib-more" id="ib-more" aria-expanded="false" aria-controls="ib-grid">Se 7 til</button></div>
+
+    <div class="sub reveal"><h3>Kalenderen i regnearket</h3></div>
     <div class="cal-sheet reveal">
-      <p class="cal-sheet-t">Kalenderen føres i et delt regneark, så alle ser hva som er planlagt, og hva som fungerte.</p>
-      <div class="cal-table" role="table" aria-label="Eksempel på innholdskalender">
-        <div class="cal-row cal-head" role="row"><span role="columnheader">Dato</span><span role="columnheader">Innholdsidé</span><span role="columnheader">Hook</span><span role="columnheader">Hvem</span><span role="columnheader">Status</span><span role="columnheader">Etter 7 dager</span></div>
-        <div class="cal-row" role="row"><span role="cell">Tir 1.12</span><span role="cell">Idé 11: Ukens tips</span><span role="cell">«Det viktigste rådet jeg gir nye promotører»</span><span role="cell">Promotør A</span><span role="cell"><i class="st pub">Publisert</i></span><span role="cell">Visninger og søknader</span></div>
-        <div class="cal-row" role="row"><span role="cell">Tor 3.12</span><span role="cell">Idé 2: Selg meg denne pennen</span><span role="cell">«Selg meg denne pennen»</span><span role="cell">Promotør B og C</span><span role="cell"><i class="st cut">Klippet</i></span><span role="cell">Fylles inn</span></div>
-        <div class="cal-row" role="row"><span role="cell">Søn 6.12</span><span role="cell">Idé 1: Selfie fra gata</span><span role="cell">«Derfor jobber jeg som promotør»</span><span role="cell">Promotør D</span><span role="cell"><i class="st idea">Idé</i></span><span role="cell">Fylles inn</span></div>
+      <p class="cal-sheet-t">Kalenderen føres i et delt regneark, så det er lett å se hva som er filmet, og hvordan hver luke gikk.</p>
+      <div class="cal-table" role="table" aria-label="Eksempel på kalenderen i regnearket">
+        <div class="cal-row cal-head" role="row"><span role="columnheader">Dato</span><span role="columnheader">Luke</span><span role="columnheader">Kodeord</span><span role="columnheader">TikTok-video</span><span role="columnheader">Status</span><span role="columnheader">Neste dag</span></div>
+        <div class="cal-row" role="row"><span role="cell">Lør 12.12</span><span role="cell">Luke 1: Kalenderen er åpnet</span><span role="cell">Holdes hemmelig</span><span role="cell">«Jeg gir bort en Soundboks»</span><span role="cell"><i class="st pub">Publisert</i></span><span role="cell">Visninger, svar og nye følgere</span></div>
+        <div class="cal-row" role="row"><span role="cell">Søn 13.12</span><span role="cell">Luke 2: I studio</span><span role="cell">Holdes hemmelig</span><span role="cell">«Dette får dere aldri se»</span><span role="cell"><i class="st cut">Klippet</i></span><span role="cell">Fylles inn</span></div>
+        <div class="cal-row" role="row"><span role="cell">Man 14.12</span><span role="cell">Luke 3: Gjett julesangen</span><span role="cell">Holdes hemmelig</span><span role="cell">«Hvis du gjetter denne»</span><span role="cell"><i class="st idea">Idé</i></span><span role="cell">Fylles inn</span></div>
       </div>
     </div>
-
-
   </div>
 </section>
 
-<!-- ANNONSER -->
-<section class="section" id="annonser" aria-labelledby="annonser-tittel">
+<!-- GIVEAWAY -->
+<section class="section" id="giveaway" aria-labelledby="giveaway-tittel">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="eyebrow reveal"><span class="dot"></span><span class="label">Ads</span></div>
-        <h2 class="display h-xl reveal" id="annonser-tittel">Annonser som ikke ser ut som annonser</h2>
+        <div class="eyebrow reveal"><span class="dot"></span><span class="label">Giveaway</span></div>
+        <h2 class="display h-xl reveal" id="giveaway-tittel">TikTok viser veien, Snapchat har luken</h2>
       </div>
-      <p class="lead reveal">Fem ideer testes med likt budsjett. Vinneren flyttes til en egen skaleringskampanje, og nye varianter testes hele tiden. Alle annonsene har TikTok Instant Forms.</p>
+      <p class="lead reveal">Hver dag kommer det en kort TikTok-video som sier at dagens luke er åpen. Selve luken og kodeordet finnes bare på Snapchat.</p>
     </div>
 
     <div class="setup" style="margin-bottom:clamp(8px,1vw,14px)">
-      <article class="card reveal"><span class="k">Organisk først</span><h3 class="h-md">Først organisk, så annonse</h3><p>Idé 1 til 5 publiseres først på Mufano-kontoen, og blir så annonser med Spark Ads. Da tar annonsene med seg likes og kommentarer.</p></article>
-      <article class="card reveal" style="--d:.08s"><span class="k">Ingen tvang</span><h3 class="h-md">Annonser som ikke føles som annonser</h3><p>Annonsene som ikke ser ut eller føles som reklame, gjør det best. Da klikker seeren fordi de er interessert, ikke fordi de blir presset.</p></article>
+      <article class="card reveal"><span class="k">TikTok</span><h3 class="h-md">Motoren</h3><p>Det er der de 100 000+ følgerne er. Hver video gir en smakebit og en grunn til å åpne Snapchat, med Snapcode på skjermen og lenke i bio.</p></article>
+      <article class="card reveal" style="--d:.08s"><span class="k">Snapchat</span><h3 class="h-md">Målet</h3><p>Lukene publiseres i storyen og lagres på profilen. De beste klippene legges også på Spotlight, så kalenderen når folk som ikke følger ham fra før.</p></article>
     </div>
 
-    <div class="sub reveal"><h3>Fem ideer som annonser</h3></div>
-    <p class="pins-lead reveal">Idé 1 til 5 fra idébanken, laget som annonser. Alle fem får likt budsjett i testen.</p>
+    <div class="sub reveal"><h3>Slik ser TikTok-videoene ut</h3></div>
+    <p class="pins-lead reveal">Fem eksempler på korte videoer som sender folk til Snapchat. Hver av dem skal være gøy å se, også uten å bli med.</p>
     <div class="phones">
       <article class="ad ad-1 reveal">
-        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-studio.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Idé 1</span>
-          <p class="hook" style="top:18%;--h:4.6em"><span>Derfor jobber jeg som promotør</span></p>
+        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-studio.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 1</span>
+          <p class="hook" style="top:18%;--h:4.6em"><span>Jeg gir bort en Soundboks. Men bare på Snapchat</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Sånn er det egentlig.<br><span class="sp">Sponset</span></div>
-          <div class="cta">Søk på 1 minutt</div></div>
-        <h3 class="h-md">Selfie fra gata</h3>
-        <ul class="script"><li><b>Slik</b>Promotøren filmer seg selv på gata med nettbrettet i hånden.</li><li><b>Tester</b>Om en video som ikke ser ut som reklame, gir flere søknader.</li></ul>
+          <div class="meta"><b>@mufano</b>Julekalender på Snap 🎁</div>
+          <div class="cta">Legg meg til på Snap</div></div>
+        <h3 class="h-md">Kalenderen er åpnet</h3>
+        <ul class="script"><li><b>Slik</b>Mufano viser fram Soundboksen rett i kamera.</li><li><b>Målet</b>At flest mulig legger ham til den første dagen.</li></ul>
       </article>
       <article class="ad ad-2 reveal" style="--d:.06s">
-        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-start.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Idé 2</span>
-          <p class="hook" style="top:22%"><span>Selg meg denne pennen</span></p>
+        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-3.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 2</span>
+          <p class="hook" style="top:22%"><span>Dette får dere aldri se på TikTok</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Ti sekunder på å selge en penn 😂<br><span class="sp">Sponset</span></div>
-          <div class="cta">Søk på 1 minutt</div></div>
-        <h3 class="h-md">Selg meg denne pennen</h3>
-        <ul class="script"><li><b>Slik</b>Kameramannen ber en kollega selge en tilfeldig gjenstand.</li><li><b>Tester</b>Om humor knyttet til jobben gir billigere søknader.</li></ul>
+          <div class="meta"><b>@mufano</b>Luke 2 er åpen 🎙️</div>
+          <div class="cta">Legg meg til på Snap</div></div>
+        <h3 class="h-md">I studio</h3>
+        <ul class="script"><li><b>Slik</b>Noen sekunder fra studio, resten ligger på Snapchat.</li><li><b>Målet</b>Vise at Snapchat har noe TikTok ikke har.</li></ul>
       </article>
       <article class="ad ad-3 reveal" style="--d:.12s">
-        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-11.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Idé 3</span>
-          <p class="hook" style="top:22%"><span>Vi starter dagen her, spiser lunsj sammen og går ut på gata</span></p>
+        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-11.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 3</span>
+          <p class="hook" style="top:22%"><span>Hvis du gjetter denne, er du med i trekningen</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Vil du være en del av teamet?<br><span class="sp">Sponset</span></div>
-          <div class="cta">Søk på 1 minutt</div></div>
-        <h3 class="h-md">Gjengen</h3>
-        <ul class="script"><li><b>Slik</b>Teamet gjennom dagen: Morgenmøte, felles lunsj og ut på gata.</li><li><b>Tester</b>Om et ekte arbeidsmiljø får flere til å søke.</li></ul>
+          <div class="meta"><b>@mufano</b>Svaret sender du på Snap 🎄</div>
+          <div class="cta">Legg meg til på Snap</div></div>
+        <h3 class="h-md">Gjett julesangen</h3>
+        <ul class="script"><li><b>Slik</b>Første linje av sangen på TikTok, hele på Snapchat.</li><li><b>Målet</b>Få folk til å svare, ikke bare se.</li></ul>
       </article>
       <article class="ad ad-4 reveal" style="--d:.18s">
-        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-18.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Idé 4</span>
-          <p class="hook" style="top:22%"><span>Jeg startet som promotør. Nå leder jeg et team</span></p>
+        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-18.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 6</span>
+          <p class="hook" style="top:22%"><span>Det er ikke for sent å bli med</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Hvor vil du være om ett år?<br><span class="sp">Sponset</span></div>
-          <div class="cta">Søk på 1 minutt</div></div>
-        <h3 class="h-md">Fra promotør til leder</h3>
-        <ul class="script"><li><b>Slik</b>En teamleder forteller kort om veien fra promotør.</li><li><b>Tester</b>Om karrieremuligheter treffer de mest motiverte.</li></ul>
+          <div class="meta"><b>@mufano</b>Fem luker igjen 🔊</div>
+          <div class="cta">Legg meg til på Snap</div></div>
+        <h3 class="h-md">Halvveis</h3>
+        <ul class="script"><li><b>Slik</b>Soundboksen testes høyt et sted folk ikke venter det.</li><li><b>Målet</b>Hente inn dem som ikke ble med de første dagene.</li></ul>
       </article>
       <article class="ad ad-5 reveal" style="--d:.24s">
-        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-5.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Idé 5</span>
-          <p class="hook" style="top:17%;--h:5.2em"><span>POV: Første dag som promotør vs. tredje uke</span></p>
+        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-5.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 11</span>
+          <p class="hook" style="top:17%;--h:5.2em"><span>Siste sjanse. I morgen trekker jeg vinneren</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Alle starter et sted.<br><span class="sp">Sponset</span></div>
-          <div class="cta">Søk på 1 minutt</div></div>
-        <h3 class="h-md">Første dag og tredje uke</h3>
-        <ul class="script"><li><b>Slik</b>Samme promotør spiller nervøs nybegynner og trygg promotør.</li><li><b>Tester</b>Om gjenkjennelse og humor bygger trygghet.</li></ul>
+          <div class="meta"><b>@mufano</b>Trekning live på Snap 🎁</div>
+          <div class="cta">Legg meg til på Snap</div></div>
+        <h3 class="h-md">Siste luke</h3>
+        <ul class="script"><li><b>Slik</b>Kort påminnelse med tidspunktet for trekningen.</li><li><b>Målet</b>Siste dytt før kalenderen er over.</li></ul>
       </article>
     </div>
 
-    <p class="obj-note reveal">Bildene på idé 1 og 5 er referanser fra andre TikTok-kontoer som viser stilen. I kampanjen filmes Mufano sine egne promotører.</p>
-
-    <div class="sub reveal"><h3>Testmodellen</h3></div>
-    <p class="pins-lead reveal">Testen går fra fem ideer til én vinner.</p>
+    <div class="sub reveal"><h3>Fra TikTok til fast følger</h3></div>
+    <p class="pins-lead reveal">Kalenderen skal ikke bare gi følgere i elleve dager. Den skal gjøre Snapchat til et sted folk fortsetter å se.</p>
     <div class="tm" id="testmodel">
       <div class="tm-row">
-        <div class="tm-head"><span class="tm-step">Steg 1</span><b>Fem ideer</b><small>Likt budsjett</small></div>
+        <div class="tm-head"><span class="tm-step">Steg 1</span><b>Legger til Mufano</b><small>Fra TikTok</small></div>
         <div class="tm-bar">
-          <span style="--i:0">Idé 1</span><span style="--i:1" class="win">Idé 2</span><span style="--i:2">Idé 3</span><span style="--i:3">Idé 4</span><span style="--i:4">Idé 5</span>
+          <span style="--i:0">Bio</span><span style="--i:1" class="win">Snapcode</span><span style="--i:2">Festet video</span><span style="--i:3">Spotlight</span><span style="--i:4">Venner</span>
         </div>
-        <p class="tm-note">Alle fem får likt budsjett, og bare ideen er forskjellig. Vinneren er ideen med lavest pris per søknad, ikke bare flest søknader. Her er idé 2 brukt som eksempel.</p>
+        <p class="tm-note">Folk kommer fra flere steder, men de fleste fra TikTok. Snapcoden på skjermen gjør det til ett trykk.</p>
       </div>
       <div class="tm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></div>
       <div class="tm-row">
-        <div class="tm-head"><span class="tm-step">Steg 2</span><b>Skaler vinneren, test fire nye åpninger</b><small>80 % lik vinneren</small></div>
+        <div class="tm-head"><span class="tm-step">Steg 2</span><b>Åpner hver dag</b><small>12. til 22. desember</small></div>
         <div class="tm-bar r2">
-          <span style="--i:0" class="win">Idé 2</span><span style="--i:1">Ny hook 1</span><span style="--i:2">Ny hook 2</span><span style="--i:3">Ny hook 3</span><span style="--i:4">Ny hook 4</span>
+          <span style="--i:0" class="win">Kl. 18</span><span style="--i:1">Kodeord</span><span style="--i:2">Svar</span><span style="--i:3">Lodd</span><span style="--i:4">Igjen i morgen</span>
         </div>
-        <p class="tm-note">Vinneren flyttes til en egen skaleringskampanje med mer budsjett og Smart+, og får gå i fred. Fire nye varianter testes i en egen testkampanje. De beholder 80 % av vinnervideoen, og bare åpningen eller CTA-en er ny. Bare nye vinnere flyttes inn i skaleringskampanjen.</p>
+        <p class="tm-note">Samme tid hver dag gjør det til en vane. Flere dager gir flere lodd, så det lønner seg å komme tilbake.</p>
       </div>
       <div class="tm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></div>
       <div class="tm-row">
-        <div class="tm-head"><span class="tm-step">Steg 3</span><b>Analyser og test hele tiden</b><small>10 til 20 % av budsjettet</small></div>
-        <div class="tm-bar r3"><span style="--i:0">Statistikk</span><span style="--i:1">KPI-analyse</span><span style="--i:2" class="win">Nye ideer</span></div>
-        <p class="tm-note">Annonser på TikTok blir fort utslitt. Derfor går 10 til 20 % av budsjettet alltid til å teste nye ideer fra idébanken, så en ny vinner er klar før den gamle mister effekt.</p>
+        <div class="tm-head"><span class="tm-step">Steg 3</span><b>Blir værende</b><small>Etter 23. desember</small></div>
+        <div class="tm-bar r3"><span style="--i:0">Trekning</span><span style="--i:1">Fast rytme</span><span style="--i:2" class="win">25+ innlegg i mnd.</span></div>
+        <p class="tm-note">Etter trekningen fortsetter Mufano med stories og Spotlight jevnlig. Det holder på følgerne og er samme krav som Snapchat stiller for inntektsprogrammet.</p>
       </div>
     </div>
 
-    <div class="sub reveal"><h3>Budsjettforslag</h3></div>
-    <p class="pins-lead reveal">Budsjettet styres av hvor mange promotører dere trenger. Tallene er et forslag til start, og justeres når de første resultatene kommer. Innholdet krever ingen ekstra produksjon, fordi jeg filmer og klipper selv.</p>
+    <div class="sub reveal"><h3>Hva det koster</h3></div>
+    <p class="pins-lead reveal">Kalenderen drives av følgerne Mufano allerede har på TikTok, så den trenger ingen annonser.</p>
     <div class="measure budget">
-      <article class="card mcard reveal"><span class="big">400 kr</span><h3 class="h-md">Målpris per søknad</h3><p>Målet er cost per hire under 4 000 kr. Hvis rundt 1 av 10 søkere blir ansatt, kan én søknad koste opptil 400 kr. Andelen justeres når vi vet hvor mange søkere som faktisk blir ansatt.</p></article>
-      <article class="card mcard reveal" style="--d:.06s"><span class="big">14 000 kr</span><h3 class="h-md">Steg 1: Testen</h3><p>Fem ideer × 200 kr per dag × 14 dager. 200 kr per dag er på nivå med TikToks minstebudsjett per annonsegruppe, og gir hver idé rundt 2 800 kr, nok til å vurdere den mot målprisen.</p></article>
-      <article class="card mcard reveal" style="--d:.12s"><span class="big">ca. 25 000 kr<small> / mnd</small></span><h3 class="h-md">Etter testen</h3><p>Rundt 85 % går til skaleringskampanjen med vinneren, og 10 til 20 % til nye tester. Med cost per hire under 4 000 kr gir det rundt seks ansettelser i måneden. Budsjettet økes i månedene da flest søker jobb.</p></article>
+      <article class="card mcard reveal"><span class="big">1 Soundboks</span><h3 class="h-md">Premien</h3><p>Én premie som passer følgerne: Musikk, fest og noe alle har lyst på. Vinneren får den sendt etter trekningen.</p></article>
+      <article class="card mcard reveal" style="--d:.06s"><span class="big">0 kr</span><h3 class="h-md">Annonser</h3><p>Alt er organisk. Hvis en TikTok-video tar av, kan den gjerne få litt budsjett, men det trengs ikke for å lykkes.</p></article>
+      <article class="card mcard reveal" style="--d:.12s"><span class="big">11 + 11</span><h3 class="h-md">Innhold</h3><p>Elleve stories på Snapchat og elleve korte videoer på TikTok. De kan filmes to til tre om gangen, så det holder med fire opptaksdager.</p></article>
     </div>
 
     <div class="forms">
-      <div class="ifm reveal" role="img" aria-label="Skisse av et TikTok Instant Form fra Mufano: Navn og telefon er ferdig utfylt, og knappen heter Send søknad.">
+      <div class="ifm reveal" role="img" aria-label="Skisse av hvordan man er med: Svar på Mufano sin story med dagens kodeord, og få ett lodd.">
         <div class="ifm-screen">
           <div class="ifm-hero" style="background-image:url(assets/img/mufano-start.jpg)"></div>
           <div class="ifm-logo"><span>MUFANO</span><span>JUL 2026</span></div>
           <div class="ifm-name">Mufano</div>
-          <div class="ifm-sub">Bli promotør hos oss</div>
+          <div class="ifm-sub">Luke 4 er åpen 🎄</div>
           <div class="ifm-body">
-            <div class="ifm-q">Søk på 1 minutt. Vi tar kontakt så snart vi kan.</div>
-            <div class="ifm-field" id="ifm-f1"><label>Navn</label><span class="filled" data-val="Ola Nordmann">Ola Nordmann</span></div>
-            <div class="ifm-field" id="ifm-f2"><label>Telefon</label><span class="filled" data-val="912 34 567">912 34 567</span></div>
-            <div class="ifm-field" id="ifm-f3"><label>Når kan du starte?</label><span data-val="Neste uke">Velg</span></div>
-            <div class="ifm-priv">Personvern</div>
+            <div class="ifm-q">Svar med dagens kodeord før midnatt, så er du med i trekningen.</div>
+            <div class="ifm-field" id="ifm-f1"><label>Til</label><span class="filled" data-val="Mufano">Mufano</span></div>
+            <div class="ifm-field" id="ifm-f2"><label>Melding</label><span class="filled" data-val="Soundboks">Soundboks</span></div>
+            <div class="ifm-field" id="ifm-f3"><label>Lodd så langt</label><span data-val="4 av 4">Velg</span></div>
+            <div class="ifm-priv">Reglene</div>
           </div>
-          <div class="ifm-btn" id="ifm-btn">Send søknad</div>
-          <div class="ifm-done" id="ifm-done" aria-hidden="true"><span class="ifm-check">✓</span><b>Takk, Ola!</b><p>Vi tar kontakt så snart vi kan.</p></div>
+          <div class="ifm-btn" id="ifm-btn">Send svar</div>
+          <div class="ifm-done" id="ifm-done" aria-hidden="true"><span class="ifm-check">✓</span><b>Du er med!</b><p>Ny luke i morgen kl. 18.</p></div>
           <span class="ifm-tap" id="ifm-tap" aria-hidden="true"></span>
         </div>
       </div>
       <div class="forms-cards">
-        <div class="sub reveal" style="margin:0"><h3>TikTok Instant Forms</h3></div>
-      <article class="card reveal"><span class="k">Lite friksjon</span><h3 class="h-md">Søk uten å forlate TikTok</h3><p>Instant Forms er den enkleste måten å melde interesse på. Skjemaet åpnes rett i appen, med feltene ferdig utfylt der det går.</p></article>
-      <article class="card reveal" style="--d:.08s"><span class="k">Rask oppfølging</span><h3 class="h-md">Fra skjema til samtale</h3><p>Navn, telefon og når du kan starte. Svarene går rett til rekrutterer, som tar kontakt mens interessen er varm.</p></article>
+        <div class="sub reveal" style="margin:0"><h3>Reglene</h3></div>
+      <article class="card reveal"><span class="k">Enkelt å være med</span><h3 class="h-md">Ett svar, ett lodd</h3><p>Gratis, uten kjøp, og uten krav om å dele eller tagge. Man kan være med fra hvilken som helst dag. Hvis premien er sponset, merkes alt innholdet som reklame.</p></article>
+      <article class="card reveal" style="--d:.08s"><span class="k">Trygt for alle</span><h3 class="h-md">Vinneren kontaktes bare fra Mufano</h3><p>Trekningen skjer live 23. desember. Vinneren får melding fra Mufano sin egen konto og må svare innen 48 timer, ellers trekkes en ny. Er vinneren under 18, må en foresatt godkjenne.</p></article>
       </div>
     </div>
 
-    <div class="sub reveal"><h3>Brukerreisen: Fra visning til ansettelse</h3></div>
+    <div class="sub reveal"><h3>Brukerreisen: Fra TikTok til fast følger</h3></div>
     <div class="funnel reveal">
-      <div class="fstep"><span class="k">Steg 1</span><b>Ser videoen</b><p>Åpningen stopper scrollingen.</p></div>
-      <div class="fstep"><span class="k">Steg 2</span><b>Søker</b><p>Kort skjema rett i TikTok.</p></div>
-      <div class="fstep"><span class="k">Steg 3</span><b>Blir kontaktet</b><p>En rekrutterer tar kontakt så snart som mulig.</p></div>
-      <div class="fstep"><span class="k">Steg 4</span><b>Intervju</b><p>Booket direkte i samtalen.</p></div>
-      <div class="fstep"><span class="k">Målet</span><b>Ansatt som promotør</b><p>Starter opplæringen med egen teamleder.</p></div>
-    </div>
-
-    <div class="sub reveal"><h3>Når budsjettet bør være størst</h3></div>
-    <div class="months" id="months" role="img" aria-label="Søknadstopper i januar, mars til mai, august og oktober"></div>
-    <div class="season-labels reveal" aria-hidden="true">
-      <span style="grid-column:1/2">Nytt år, ny jobb</span>
-      <span style="grid-column:3/6">Sommerjobb</span>
-      <span style="grid-column:8/9">Studiestart og friår</span>
-      <span style="grid-column:10/11">Ekstrajobb ved siden av studiene</span>
-    </div>
-    <div class="season-notes reveal">
-      <span class="pill">Januar: Nytt år, ny jobb</span>
-      <span class="pill">Mars til mai: Sommerjobb</span>
-      <span class="pill">August: Studiestart og friår</span>
-      <span class="pill">Oktober: Ekstrajobb ved siden av studiene</span>
+      <div class="fstep"><span class="k">Steg 1</span><b>Ser TikTok-videoen</b><p>Får vite at luken er åpen.</p></div>
+      <div class="fstep"><span class="k">Steg 2</span><b>Legger til Mufano</b><p>Ett trykk på Snapcoden eller lenken.</p></div>
+      <div class="fstep"><span class="k">Steg 3</span><b>Svarer med kodeordet</b><p>Og får ett lodd.</p></div>
+      <div class="fstep"><span class="k">Steg 4</span><b>Kommer tilbake</b><p>Hver dag kl. 18, til og med 22. desember.</p></div>
+      <div class="fstep"><span class="k">Målet</span><b>Fast følger på Snapchat</b><p>Ser storyen også etter jul.</p></div>
     </div>
   </div>
 </section>
@@ -1545,14 +1439,14 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Prioritering</span></div>
         <h2 class="display h-xl reveal" id="grep-tittel">Grepene jeg ville prioritert</h2>
       </div>
-      <p class="lead reveal">I denne rekkefølgen, fordi de første gir mest effekt for minst innsats.</p>
+      <p class="lead reveal">I denne rekkefølgen, fordi de første må være på plass før luke 1 åpner.</p>
     </div>
     <ol class="prio5">
-      <li class="reveal"><div><b>Frisk opp profilen</b><span>Bio rettet mot 18 til 24 år i Oslo, lenke til søknaden, tre festede videoer og én spilleliste per pilar.</span></div></li>
-      <li class="reveal" style="--d:.05s"><div><b>CTA i alle videoer</b><span>I dag ber bare 3 av 80 videoer seeren søke. Nå ender hver video med «Søk på 1 minutt».</span></div></li>
-      <li class="reveal" style="--d:.1s"><div><b>Svar på innvendingene</b><span>Den største feilen i innholdet i dag. Svarene ender med det positive, så seeren får lyst til å søke.</span></div></li>
-      <li class="reveal" style="--d:.15s"><div><b>Promotørene deler erfaring og tips</b><span>Faste ansikter på rundgang foran kamera. Jeg filmer og klipper.</span></div></li>
-      <li class="reveal" style="--d:.2s"><div><b>Test fem ideer, og skaler vinneren</b><span>Ideen med lavest pris per søknad flyttes til en egen skaleringskampanje, mens nye ideer testes hele tiden.</span></div></li>
+      <li class="reveal"><div><b>Offentlig profil på Snapchat</b><span>Med bio, de tre fremhevede storiene og Snapcode klar til å vise på TikTok.</span></div></li>
+      <li class="reveal" style="--d:.05s"><div><b>Lenke og festet video på TikTok</b><span>Ny bio med lenke rett til Snapchat, og en festet video som forklarer kalenderen.</span></div></li>
+      <li class="reveal" style="--d:.1s"><div><b>Filme de første lukene på forhånd</b><span>Luke 1 til 4 ferdig klippet før 12. desember, så det aldri står på én dag.</span></div></li>
+      <li class="reveal" style="--d:.15s"><div><b>Samme tid hver dag</b><span>Kl. 18 på Snapchat, og TikTok-videoen rett etterpå. Det gjør kalenderen til en vane.</span></div></li>
+      <li class="reveal" style="--d:.2s"><div><b>En plan for tiden etter jul</b><span>Fast rytme med stories og Spotlight, så følgerne blir værende og kontoen nærmer seg kravene for inntekt.</span></div></li>
     </ol>
   </div>
 </section>
@@ -1565,14 +1459,14 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Måling</span></div>
         <h2 class="display h-xl reveal" id="maling-tittel">Slik vet vi om det virker</h2>
       </div>
-      <p class="lead reveal">Tallene fra TikTok viser hva som skjer i appen. Resten måles i rekrutteringen, helt fram til ansettelse.</p>
+      <p class="lead reveal">Tallene hentes fra Snapchat Insights og TikTok Analytics hver dag, så neste luke kan justeres etter hva som fungerte.</p>
     </div>
     <div class="measure">
-      <article class="card mcard reveal"><span class="big">4 000 til 5 000 kr<small>i dag</small></span><h3 class="h-md">Cost per hire</h3><p>Hele annonsebudsjettet delt på antall ansatte. Dagens tall sammenlignes med kampanjens, og målet er at det går ned.</p></article>
-      <article class="card mcard reveal" style="--d:.06s"><span class="big">1 300<small>i dag</small></span><h3 class="h-md">Median visninger</h3><p>Median, ikke gjennomsnitt, så én viral video ikke gir et urealistisk bilde. Den skal opp når innholdet viser jobben.</p></article>
-      <article class="card mcard reveal" style="--d:.12s"><span class="big">DM og skjema</span><h3 class="h-md">TikTok Insights</h3><p>Hvilke annonser fikk folk til å sende melding eller fylle ut skjemaet.</p></article>
-      <article class="card mcard reveal"><span class="big">Hele løpet</span><h3 class="h-md">Fra kontakt til ansatt</h3><p>Data på alle som tok kontakt, kom på intervju og ble ansatt. Viser hvor godt det konverterer utenfor TikTok.</p></article>
-      <article class="card mcard reveal" style="--d:.06s"><span class="big">AI-analyse</span><h3 class="h-md">Videoanalyse med Claude Code</h3><p>Claude Code går gjennom videoene og finner hva som holder på seerne, støttet av statistikken fra TikTok Insights, som seertid og hvor folk faller av. Claude er koblet til andre AI-verktøy som samler data og innsikt, for eksempel om trender og konkurrenter. Funnene brukes til å forbedre neste video.</p></article>
+      <article class="card mcard reveal"><span class="big">Følgere</span><h3 class="h-md">Nye følgere på Snapchat</h3><p>Antall følgere 11. desember, sammenlignet med 23. desember. Det viktigste tallet i kampanjen.</p></article>
+      <article class="card mcard reveal" style="--d:.06s"><span class="big">Visninger</span><h3 class="h-md">Story-visninger per luke</h3><p>Hvor mange som åpner hver luke, og om tallet stiger eller faller utover i kalenderen.</p></article>
+      <article class="card mcard reveal" style="--d:.12s"><span class="big">Svar</span><h3 class="h-md">Svar med kodeordet</h3><p>Hvor mange som faktisk er med hver dag. Viser hvilke luker som fikk folk til å svare.</p></article>
+      <article class="card mcard reveal"><span class="big">Klikk</span><h3 class="h-md">Fra TikTok til Snapchat</h3><p>Profilbesøk og klikk på lenken i TikTok-bioen. Viser hvilke TikTok-videoer som sendte flest videre.</p></article>
+      <article class="card mcard reveal" style="--d:.06s"><span class="big">15. januar</span><h3 class="h-md">Hvor mange ble værende</h3><p>Følgere og story-visninger tre uker etter trekningen. Det viser om kalenderen ga faste følgere, eller bare deltakere.</p></article>
     </div>
   </div>
 </section>
@@ -1583,58 +1477,54 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <div class="sec-head">
       <div>
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Kom i gang</span></div>
-        <h2 class="display h-xl reveal" id="start-tittel">Innholdsplan for de første fire ukene</h2>
+        <h2 class="display h-xl reveal" id="start-tittel">Planen fra i dag til etter jul</h2>
       </div>
-      <p class="lead reveal">Hva som publiseres hver uke, og når annonsene starter. Tre videoer i uka, én fra hver pilar. Klikk på en idé for å se oppskriften.</p>
+      <p class="lead reveal">Hva som skjer på Snapchat og TikTok i hver fase. Klikk på en luke for å se oppskriften.</p>
     </div>
 
-    <div class="plan reveal" role="table" aria-label="Innholdsplan for de fire første ukene">
-      <div class="plan-row plan-head" role="row"><span role="columnheader">Uke</span><span role="columnheader">Tirsdag</span><span role="columnheader">Torsdag</span><span role="columnheader">Søndag</span><span role="columnheader">Annonser</span></div>
-      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>Uke 1</b>Profilen på plass</span>
-        <span role="cell" data-d="Tirsdag"><span class="pl-c pin-c"><b>Festet 1</b>Hvem er vi?</span></span>
-        <span role="cell" data-d="Torsdag"><span class="pl-c pin-c"><b>Festet 2</b>Hva lærer du som promotør?</span></span>
-        <span role="cell" data-d="Søndag"><span class="pl-c pin-c"><b>Festet 3</b>Bli en del av teamet vårt!</span></span>
-        <span class="pl-ad" role="cell" data-d="Annonser">Ny bio, lenke og spillelister. Instant Form settes opp og testes.</span></div>
-      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>Uke 2</b>Fast rytme</span>
-        <span role="cell" data-d="Tirsdag"><a class="pl-c" href="#ide-11"><b>Idé 11</b>Ukens tips</a></span>
-        <span role="cell" data-d="Torsdag"><a class="pl-c" href="#ide-2"><b>Idé 2</b>Selg meg denne pennen</a></span>
-        <span role="cell" data-d="Søndag"><a class="pl-c" href="#ide-1"><b>Idé 1</b>Selfie fra gata</a></span>
-        <span class="pl-ad" role="cell" data-d="Annonser">Opptaksdagen tar også idé 3 til 5, så alle fem er klare som annonser. De publiseres organisk først.</span></div>
-      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>Uke 3</b>Organisk først</span>
-        <span role="cell" data-d="Tirsdag"><a class="pl-c" href="#ide-12"><b>Idé 12</b>Pitchen min</a></span>
-        <span role="cell" data-d="Torsdag"><a class="pl-c" href="#ide-3"><b>Idé 3</b>Gjengen</a></span>
-        <span role="cell" data-d="Søndag"><a class="pl-c" href="#ide-4"><b>Idé 4</b>Fra promotør til leder</a></span>
-        <span class="pl-ad" role="cell" data-d="Annonser">Vi ser på de første tallene for idé 1 til 4 før annonsene starter.</span></div>
-      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>Uke 4</b>Annonsene ut</span>
-        <span role="cell" data-d="Tirsdag"><a class="pl-c" href="#ide-9"><b>Idé 9</b>Promotør og veileder</a></span>
-        <span role="cell" data-d="Torsdag"><a class="pl-c" href="#ide-5"><b>Idé 5</b>Første dag og tredje uke</a></span>
-        <span role="cell" data-d="Søndag"><a class="pl-c" href="#ide-7"><b>Idé 7</b>Spør en promotør</a></span>
-        <span class="pl-ad" role="cell" data-d="Annonser">Fredag, når alle fem er publisert, starter steg 1: Idé 1 til 5 som Spark Ads med 200 kr per idé per dag i 10 til 14 dager.</span></div>
+    <div class="plan reveal" role="table" aria-label="Plan for julekalenderen">
+      <div class="plan-row plan-head" role="row"><span role="columnheader">Fase</span><span role="columnheader">Snapchat</span><span role="columnheader">TikTok</span><span role="columnheader">Opptak</span><span role="columnheader">Følges opp</span></div>
+      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>10.–11.12</b>Klar til start</span>
+        <span role="cell" data-d="Snapchat"><span class="pl-c pin-c"><b>Profilen</b>Bio og tre fremhevede stories</span></span>
+        <span role="cell" data-d="TikTok"><span class="pl-c pin-c"><b>Bio og lenke</b>Festet video om kalenderen</span></span>
+        <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 1</b>Luke 1 til 4</span></span>
+        <span class="pl-ad" role="cell" data-d="Følges opp">Antall følgere på Snapchat noteres, så vi har et startpunkt.</span></div>
+      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>12.–15.12</b>Kalenderen åpner</span>
+        <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-1"><b>Luke 1</b>Kalenderen er åpnet</a></span>
+        <span role="cell" data-d="TikTok"><a class="pl-c" href="#ide-3"><b>Luke 3</b>Gjett julesangen</a></span>
+        <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 2</b>Luke 5 til 8</span></span>
+        <span class="pl-ad" role="cell" data-d="Følges opp">Hvilke TikTok-videoer sendte flest til Snapchat? Mer av det de neste dagene.</span></div>
+      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>16.–19.12</b>Halvveis</span>
+        <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-6"><b>Luke 6</b>Halvveis</a></span>
+        <span role="cell" data-d="TikTok"><a class="pl-c" href="#ide-7"><b>Luke 7</b>Dere bestemmer</a></span>
+        <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 3</b>Luke 9 til 11</span></span>
+        <span class="pl-ad" role="cell" data-d="Følges opp">Luke 6 henter inn dem som ikke har blitt med ennå.</span></div>
+      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>20.–23.12</b>Innspurt</span>
+        <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-11"><b>Luke 11</b>Siste luke</a></span>
+        <span role="cell" data-d="TikTok"><a class="pl-c" href="#ide-11"><b>23.12</b>Trekning live på Snap</a></span>
+        <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 4</b>Trekningen</span></span>
+        <span class="pl-ad" role="cell" data-d="Følges opp">Vinneren kontaktes fra Mufano sin konto. Antall følgere noteres igjen.</span></div>
     </div>
 
     <div class="start-grid">
-      <article class="card reveal"><span class="k">Publisering</span><h3 class="h-md">Tre videoer i uka</h3><ul class="dots">
-        <li><b>Faste dager,</b> så både seerne og algoritmen vet når det kommer noe nytt.</li>
-        <li><b>Én opptaksdag i uka</b> med promotørene som har tur. Klipp og publisering samme uke.</li>
-        <li><b>Alle videoer</b> ender med en CTA til søknadsskjemaet.</li></ul></article>
-      <article class="card reveal" style="--d:.06s"><span class="k">Testregler</span><h3 class="h-md">Når en vinner kåres</h3><ul class="dots">
-        <li><b>Alt annet er likt:</b> Samme målgruppe, Instant Form, CTA og budsjett i alle fem. Da er det ideen som testes.</li>
-        <li><b>10 til 14 dager</b> per testrunde, fordi det tar tid fra noen søker til de møter til intervju.</li>
-        <li><b>Ingen endringer underveis:</b> Budsjettet endres ikke, og vinneren kåres ikke før testen er ferdig. Hver idé må ha brukt minst det dobbelte av målprisen per søknad, altså 800 kr, før den vurderes.</li>
-        <li><b>Vinneren</b> er ideen med lavest pris per søknad som møter til intervju. Mange søkere til for høy pris er ingen vinner.</li>
-        <li><b>Tidlige tegn:</b> Hvor mange som ser de første 3 sekundene (gjerne over 25 til 30 %), hvor lenge de ser og hvor mange som klikker. Det forklarer hvorfor en idé vant eller tapte.</li>
-        <li><b>Manuelt budsjett i steg 1,</b> så testen blir rettferdig. Smart+ slås først på i steg 2, når vinneren er kåret.</li></ul></article>
-      <article class="card reveal"><span class="k">Annonseoppsett</span><h3 class="h-md">Slik settes kampanjen opp</h3><ul class="dots">
-        <li><b>Kampanjemål:</b> Leadgenerering med Instant Form.</li>
-        <li><b>Målretting:</b> Alle over 18 år i Oslo og omegn, der kontoret ligger. Innholdet er laget for 18 til 24 år, så det er dem annonsene treffer best.</li>
-        <li><b>Spark Ads:</b> Idé 1 til 5, og senere nye vinnere, publiseres på Mufano-kontoen og brukes som annonser, så de beholder likes og kommentarer. Promotørene er med og filmer, men trenger ikke egne kontoer.</li>
-        <li><b>Musikk:</b> Annonsene bruker bare lyder fra Commercial Music Library. Trendlyder fra vanlige videoer kan ikke alltid brukes i betalte annonser.</li></ul></article>
-      <article class="card reveal" style="--d:.06s"><span class="k">Måltall etter 90 dager</span><h3 class="h-md">Slik vet vi at det lykkes</h3>
+      <article class="card reveal"><span class="k">Publisering</span><h3 class="h-md">Hver dag i elleve dager</h3><ul class="dots">
+        <li><b>Kl. 18 på Snapchat,</b> med TikTok-videoen rett etterpå.</li>
+        <li><b>Fire opptaksdager,</b> med to til fire luker hver gang. Da står det aldri på én dag.</li>
+        <li><b>De beste klippene</b> legges også på Spotlight og lagres på profilen.</li></ul></article>
+      <article class="card reveal" style="--d:.06s"><span class="k">Kodeordene</span><h3 class="h-md">Slik holdes trekningen rettferdig</h3><ul class="dots">
+        <li><b>Ett nytt kodeord hver dag,</b> og bare svar samme dag teller.</li>
+        <li><b>Svarene telles</b> i regnearket hver kveld, med brukernavn og lukenummer.</li>
+        <li><b>Trekningen</b> gjøres med en tilfeldig trekning av alle lodd, filmet live.</li></ul></article>
+      <article class="card reveal"><span class="k">Etter jul</span><h3 class="h-md">Slik blir følgerne værende</h3><ul class="dots">
+        <li><b>Fast rytme:</b> Stories flere ganger i uka og Spotlight jevnlig.</li>
+        <li><b>Minst 25 innlegg i måneden,</b> som er samme krav som Snapchat stiller for inntektsprogrammet.</li>
+        <li><b>Søk om Snap Star</b> når følgertallet og engasjementet har vokst.</li></ul></article>
+      <article class="card reveal" style="--d:.06s"><span class="k">Måltall</span><h3 class="h-md">Slik vet vi at det lykkes</h3>
         <div class="targets">
-          <div><span>Cost per hire</span><b>Under 4 000 kr</b><small>i dag 4 000 til 5 000 kr</small></div>
-          <div><span>Median visninger</span><b>Over 2 000</b><small>i dag rundt 1 300</small></div>
-          <div><span>Videoer med CTA</span><b>Alle</b><small>i dag 3 av 80</small></div>
-          <div><span>Møter til intervju</span><b>Settes etter 30 dager</b><small>når vi har tall</small></div>
+          <div><span>Nye følgere på Snapchat</span><b>Settes 11.12</b><small>når startpunktet er kjent</small></div>
+          <div><span>Luker publisert i tide</span><b>11 av 11</b><small>kl. 18 hver dag</small></div>
+          <div><span>Innlegg i desember</span><b>Over 25</b><small>krav for inntektsprogrammet</small></div>
+          <div><span>Følgere 15. januar</span><b>Minst like mange</b><small>som 23. desember</small></div>
         </div></article>
     </div>
 
@@ -1663,9 +1553,9 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <div>
       <div class="eyebrow reveal"><span class="dot"></span><span class="label">Hvem står bak</span></div>
       <h2 class="display h-xl reveal" id="meg-tittel"><span class="t-desk">Daniel Ramslien</span><span class="t-mob">Hvem står bak</span></h2>
-      <p class="lead reveal" style="margin-top:20px">Digital markedsfører. Strategien bygger på det som har fungert for meg på TikTok: Ekte folk, en sterk åpning og tett oppfølging av tallene.</p>
+      <p class="lead reveal" style="margin-top:20px">Digital markedsfører. Jeg har jobbet med Mufano før, og strategien bygger på det som fungerte da: Ekte innhold, en sterk åpning og tett oppfølging av tallene.</p>
       <div class="creds reveal" style="--d:.1s;margin-top:32px">
-        <div><b data-count="863000" data-suffix="+">863 000+</b><span>organiske visninger på fire TikTok-videoer</span></div>
+        <div><b data-count="863000" data-suffix="+">863 000+</b><span>organiske visninger på fire TikTok-videoer for Mufano sin låtlansering</span></div>
         <div><b>9,1 %</b><span>engasjement, over dobbelt så høyt som snittet</span></div>
         <div><b>0 → 20</b><span>faste kunder for et musikkstudio via sosiale medier</span></div>
       </div>
@@ -1683,17 +1573,17 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       </div>
       <p class="lead reveal">Begrunnelsen for tiltakene, samlet på ett sted. Hvert tiltak i strategien bygger på et av disse prinsippene.</p>
     </div>
-    <p class="oneliner vps reveal" style="margin:0 auto clamp(24px,3vw,40px)">Verdi per sekund er mer verdifullt enn <span class="accent">sekunder per verdi.</span></p>
+    <p class="oneliner vps reveal" style="margin:0 auto clamp(24px,3vw,40px)">Gi folk en grunn til å komme, og <span class="accent">en grunn til å bli.</span></p>
     <ol class="why">
-      <li class="reveal"><span>1</span><div><b>Konvertering er viktigere enn likes</b><p>Målet er ansettelser, ikke visninger. Derfor måles cost per hire hele veien til ansettelse, og hver video ender med en CTA.</p></div></li>
-      <li class="reveal" style="--d:.05s"><span>2</span><div><b>Verdi per sekund er mer verdifullt enn sekunder per verdi</b><p>Videoer med fakta og verdi blir delt, lagret og kommentert. Det er signalene algoritmen ser etter, så de når lenger og gir flere søknader enn videoer som bare er morsomme.</p></div></li>
-      <li class="reveal" style="--d:.1s"><span>3</span><div><b>Engasjement sprer innholdet</b><p>Svar i kommentarfeltet og Stitch-videoer på kritiske kommentarer gir mer engasjement, og vekker nysgjerrigheten hos dem som tviler.</p></div></li>
-      <li class="reveal"><span>4</span><div><b>En smal målgruppe treffer bedre</b><p>Jo smalere og mer spesifikk målgruppen er, desto lettere er det å lage målrettet innhold og finne de kandidatene vi ønsker.</p></div></li>
-      <li class="reveal" style="--d:.05s"><span>5</span><div><b>Lite friksjon gir de mest motiverte søkerne</b><p>Jo mer det krever å søke, jo mindre motivasjon blir det igjen. Med ett trykk og et ferdig utfylt skjema søker de som virkelig vil ha jobben. Det gir færre intervjuer som ikke fører fram, lavere cost per hire, og promotører som selger mer og tjener mer provisjon.</p></div></li>
-      <li class="reveal" style="--d:.1s"><span>6</span><div><b>Ekte folk bygger tillit</b><p>Promotører som deler egne erfaringer og et ekte arbeidsmiljø virker ikke fake. Folk vil jobbe med folk de liker å følge, og annonser som ikke føles som reklame får bedre respons.</p></div></li>
-      <li class="reveal"><span>7</span><div><b>Skaler det som virker</b><p>If it ain't broke, don't fix it. Vinneren får gå i fred i en egen skaleringskampanje, mens nye ideer testes ved siden av, hele tiden.</p></div></li>
-      <li class="reveal" style="--d:.05s"><span>8</span><div><b>Riktige tall gir riktige beslutninger</b><p>Median for visninger, fordi én viral video trekker snittet opp. Gjennomsnitt for cost per hire, fordi hver krone skal fordeles på hver ansettelse. Videoanalysen støttes av statistikk.</p></div></li>
-      <li class="reveal" style="--d:.1s"><span>9</span><div><b>Det har fungert for meg</b><p>Med de samme prinsippene har jeg fått over 863 000 organiske visninger på fire TikTok-videoer og 9,1 % engasjement, over dobbelt så høyt som snittet.</p></div></li>
+      <li class="reveal"><span>1</span><div><b>Følgere er viktigere enn deltakere</b><p>Målet er følgere som blir værende, ikke flest mulig svar. Derfor måles følgertallet også tre uker etter trekningen.</p></div></li>
+      <li class="reveal" style="--d:.05s"><span>2</span><div><b>En daglig grunn gir en vane</b><p>Ny luke til samme tid hver dag i elleve dager. Flere dager gir flere lodd, så det lønner seg å komme tilbake.</p></div></li>
+      <li class="reveal" style="--d:.1s"><span>3</span><div><b>Det må finnes noe bare der</b><p>Kodeordet og hele luken er bare på Snapchat. Har TikTok alt, har ingen grunn til å bytte app.</p></div></li>
+      <li class="reveal"><span>4</span><div><b>Lite friksjon gir flere med</b><p>Ett svar er nok. Ingen kjøp, deling eller tagging. Jo mindre det krever, jo flere blir med.</p></div></li>
+      <li class="reveal" style="--d:.05s"><span>5</span><div><b>Premien må passe følgerne</b><p>En Soundboks handler om musikk og fest, som Mufano selv. Den tiltrekker folk som liker ham, ikke bare folk som jakter premier.</p></div></li>
+      <li class="reveal" style="--d:.1s"><span>6</span><div><b>Ekte Mufano bygger tillit</b><p>Lukene er filmet av ham, med samme humor som på TikTok. Følgerne kjenner ham igjen, og svarer fordi de liker å følge ham.</p></div></li>
+      <li class="reveal"><span>7</span><div><b>Bruk publikummet du har</b><p>100 000+ følgere på TikTok er en motor som ikke koster noe. Kalenderen trenger ingen annonser for å nå folk.</p></div></li>
+      <li class="reveal" style="--d:.05s"><span>8</span><div><b>Riktige tall gir riktige beslutninger</b><p>Hver luke måles dagen etter, så neste luke kan justeres. Følgere, visninger og svar sammenlignes med startpunktet.</p></div></li>
+      <li class="reveal" style="--d:.1s"><span>9</span><div><b>Det har fungert før</b><p>Da vi lanserte låten til Mufano, fikk fire TikTok-videoer over 863 000 organiske visninger og 9,1 % engasjement, over dobbelt så høyt som snittet.</p></div></li>
     </ol>
   </div>
 </section>
@@ -1716,16 +1606,13 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
 <button class="to-top" id="to-top" type="button" aria-label="Til toppen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg>Til toppen</button>
 
 <script>
-/* Sesong */
-const heat = [.95,.3,.75,.85,.9,.35,.2,1,.45,.75,.35,.15];
-const mn = ['jan','feb','mar','apr','mai','jun','jul','aug','sep','okt','nov','des'];
-document.getElementById('months').innerHTML = mn.map((m,i) => `<div class="mo${heat[i]>.6?' hot':''}" style="--i:${i}"><i style="height:${Math.round(heat[i]*115)}px"></i><span>${m}</span></div>`).join('');
 
 /* Risiko */
 const RISKS = [
-  ['Negative kommentarer om salg på gata',3,'Høy','Besvares med en Stitch-video som svarer på innvendingen og viser hvordan hverdagen er for en god promotør. Utfordringen vekker nysgjerrigheten hos dem som tror de har det som skal til.'],
-  ['Promotørene vil ikke være med i videoene',2,'Middels','Jeg filmer, klipper og lager innholdet, så promotørene bare trenger å være med foran kamera. Det går på rundgang, og bare de som har lyst, blir med.'],
-  ['Annonsetretthet',2,'Middels','10 til 20 % av budsjettet tester alltid nye ideer, så en ny vinner er klar før den gamle mister effekt.']
+  ['Falske kontoer som sier «du har vunnet»',3,'Høy','Vanlig i giveaways. Mufano sier i reglene og i siste luke at vinneren bare kontaktes fra hans egen konto, og at han aldri ber om penger, passord eller kortnummer.'],
+  ['Færre ser TikTok-videoene som sender folk videre',2,'Middels','Hver TikTok-video skal være gøy å se i seg selv, med Snapchat som et kort neste steg på slutten. Lenken i bio og den festede videoen gjør jobben når videoene når færre.'],
+  ['Følgerne faller av etter jul',2,'Middels','En fast rytme med stories og Spotlight fra 24. desember, og en måling 15. januar som viser om kalenderen ga faste følgere.'],
+  ['En luke blir ikke klar i tide',1,'Lav','Lukene filmes to til fire om gangen, og luke 1 til 4 er ferdige før start.']
 ];
 document.getElementById('risks').innerHTML = RISKS.map((r,i) => `<div class="risk reveal" style="--d:${i*.06}s"><b>${r[0]}</b><span class="lvl"><i>${[1,2,3].map(n=>`<span class="${n<=r[1]?'on':''}"></span>`).join('')}</i>${r[2]}</span><p>${r[3]}</p></div>`).join('');
 
