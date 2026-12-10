@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mufano julekalender | Innholdsstrategi</title>
-<meta name="claude:search" content="En mørk, rød og julete strategiside for en julekalender-giveaway på sosiale medier. Siden viser utgangspunkt, mål, profil, innholdsplan, annonseideer, måling og risiko i seksjoner med kort og telefonskisser. Ligner en kampanjeplan eller et kundecase fra et byrå.">
+<meta name="claude:search" content="En mørk, rød og julete strategiside for en julekalender-giveaway på sosiale medier. Siden viser utgangspunkt, mål, profil, premier, innholdsplan og måling i seksjoner med kort og telefonskisser. Ligner en kampanjeplan eller et kundecase fra et byrå.">
 <meta name="description" content="Innholdsstrategi for Mufano sin julekalender-giveaway 12. til 22. desember: Fra TikTok til Snapchat. Utarbeidet av Daniel Ramslien.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0a0a0a">
@@ -395,16 +395,6 @@ ul.dots li b{color:var(--text);font-weight:600}
 @media (max-width:860px){.rhythm{grid-template-columns:1fr}}
 
 /* Risk */
-.risks{display:grid;gap:10px}
-.risk{display:grid;grid-template-columns:minmax(0,1.1fr) 150px minmax(0,1.5fr);gap:18px;align-items:center;padding:18px 34px;border:1px solid var(--line);border-radius:999px;background:var(--bg-card);transition:border-color .25s,transform .3s var(--ease)}
-.risk:hover{border-color:var(--pink-line);transform:translateX(4px)}
-.risk b{font-family:var(--font-display);font-weight:600;font-size:16px;line-height:1.25}
-.risk p{margin:0;font-size:14.5px;color:var(--soft)}
-.lvl{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:600;color:var(--muted)}
-.lvl i{display:flex;gap:3px}
-.lvl i span{width:16px;height:6px;border-radius:3px;background:var(--line-strong)}
-.lvl i span.on{background:var(--pink)}
-@media (max-width:760px){.risk{grid-template-columns:1fr;gap:8px;border-radius:28px;padding:18px 22px}}
 
 /* Author */
 .author{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
@@ -627,9 +617,8 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 .to-top svg{width:18px;height:18px}
 @media (max-width:640px){.to-top{height:50px}}
 /* Lesbarhet: Liten tekst i Inter, ikke kursiv serif */
-.h-md,.risk b,.prio5 b,.swap .old,.swap .new,.chain-step h3{font-family:var(--font-body)!important;font-style:normal;font-weight:700;letter-spacing:-.01em}
+.h-md,.prio5 b,.swap .old,.swap .new,.chain-step h3{font-family:var(--font-body)!important;font-style:normal;font-weight:700;letter-spacing:-.01em}
 .h-md{font-size:clamp(18px,1.5vw,21px);line-height:1.3}
-.risk b{font-size:16px}
 .prio5 b{font-size:18px}
 .swap .old,.swap .new{font-size:clamp(16px,1.5vw,19px)}
 /* USP-er for promotører */
@@ -1035,6 +1024,29 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
 .hero-visual::before{content:"";position:absolute;left:50%;top:-7%;width:15%;height:9%;transform:translateX(-50%);border-radius:6px 6px 3px 3px;background:linear-gradient(90deg,#8a6a1f,#f3d27a 35%,#c99a2e 60%,#7a5a14);box-shadow:0 2px 6px rgba(0,0,0,.4);z-index:2}
 .hero-visual::after{content:"";position:absolute;left:50%;top:-16%;width:9%;height:11%;transform:translateX(-50%);border:3px solid #d9b45a;border-bottom:none;border-radius:50% 50% 0 0;z-index:1}
 @media (prefers-reduced-motion:reduce){.snow{animation:none}}
+
+/* Premiene */
+.prizes{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2fr);gap:clamp(14px,1.6vw,22px);align-items:stretch}
+.prize-main{display:flex;flex-direction:column;gap:14px}
+.prize-main .prize-img{background:#ecebe8;border-radius:22px;display:grid;place-items:center;padding:18px 10px}
+.prize-main .prize-img img{width:min(100%,230px);height:auto}
+.prize-main .big{font-family:var(--font-display);font-weight:600;font-size:clamp(30px,3vw,42px);line-height:1;color:var(--pink)}
+.prize-days{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:1fr;gap:10px}
+.pday.main{grid-column:span 2}
+@media (max-width:600px){.prize-days{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pday{display:flex;flex-direction:column;gap:6px;background:var(--bg-card);border:1px solid var(--line);border-radius:22px;padding:16px;transition:border-color .3s,transform .35s var(--ease)}
+.pday:hover{border-color:var(--pink-line);transform:translateY(-2px)}
+.pday .pd{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--pink-lt)}
+.pday b{font-size:15px;line-height:1.3}
+.pday small{font-size:12.5px;color:var(--muted);line-height:1.4}
+.pday.off{opacity:.6}
+.pday.main{border-color:var(--pink);background:linear-gradient(160deg,#2a0b0e,var(--bg-card) 70%)}
+@media (max-width:860px){.prizes{grid-template-columns:1fr}.prize-main .prize-img img{width:180px}}
+.reel{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(18px,3vw,44px);align-items:center;margin-bottom:clamp(28px,3vw,44px)}
+.reel video{width:100%;height:auto;aspect-ratio:9/16;border-radius:28px;border:1px solid var(--line);background:#000;object-fit:cover}
+@media (max-width:700px){.reel{grid-template-columns:1fr}.reel video{max-width:300px;margin:0 auto}}
+.measure.budget{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:600px){.measure.budget{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1050,6 +1062,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <a href="#mal">Mål</a>
       <a href="#malgruppe">Målgruppe</a>
       <a href="#profil">Profil</a>
+      <a href="#premier">Premier</a>
       <a href="#innhold">Innhold</a>
       <a href="#giveaway">Giveaway</a>
       <a href="#grep">Prioritering</a>
@@ -1071,7 +1084,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <h1 class="hero-title" id="hero-tittel">
           <span class="w" style="--i:0">Fra</span> <span class="w" style="--i:1">TikTok</span><br><span class="w" style="--i:2">til</span> <span class="w" style="--i:3"><em>Snapchat.</em></span>
         </h1>
-        <p class="lead reveal" style="--d:.5s">Julekalender-giveaway fra 12. til 22. desember, med en Soundboks-høyttaler som premie. Målet er å flytte følgere fra TikTok (100 000+) over til Snapchat, så kontoen kan bli verifisert, tjene penger og få sponsoravtaler.</p>
+        <p class="lead reveal" style="--d:.5s">Julekalender-giveaway fra 12. til 22. desember, med premier hver dag og en Soundboks-høyttaler som hovedpremie. Målet er å flytte følgere fra TikTok (100 000+) over til Snapchat, så kontoen kan bli verifisert, tjene penger og få sponsoravtaler.</p>
         <div class="hero-meta reveal" style="--d:.6s">
           <div><b>Til</b>Mufano</div>
           <div><b>Fra</b>Daniel Ramslien</div>
@@ -1109,12 +1122,12 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <div class="sub reveal"><h3>Tone og stil</h3></div>
     <div class="voice-grid">
       <article class="card voice reveal"><span class="k">Tone of voice</span><h3 class="h-md">Mufano, bare med julestemning</h3><p>Samme humor og energi som på TikTok, så følgerne kjenner ham igjen. Kalenderen skal føles som en gave fra ham, ikke som en konkurranse fra et firma.</p>
-        <div class="dodont"><div><b class="do">Slik</b><ul><li>Rett i kamera, på norsk og i du-form</li><li>Kort og morsomt, med ett tydelig kodeord</li><li>«Skriv kodeordet i kommentarene og tagg vennene dine»</li></ul></div><div><b class="dont">Ikke slik</b><ul><li>Lange regler i selve storyen</li><li>Mas om å tagge flest mulig</li><li>Love mer enn det som deles ut</li></ul></div></div></article>
+        <div class="dodont"><div><b class="do">Slik</b><ul><li>Rett i kamera, på norsk og i du-form</li><li>Kort og morsomt, med dagens premie tydelig i bildet</li><li>«Kommenter på dagens premie og tagg vennene dine»</li></ul></div><div><b class="dont">Ikke slik</b><ul><li>Lange regler i selve storyen</li><li>Mas om å tagge flest mulig</li><li>Love mer enn det som deles ut</li></ul></div></div></article>
       <article class="card voice reveal" style="--d:.06s"><span class="k">Visuell stil</span><h3 class="h-md">Gjenkjennelig hver dag</h3><ul class="dots">
         <li>Samme åpning hver dag: «Luke 4 er åpen!» med lukenummeret stort på skjermen</li>
-        <li>Kodeordet i samme gule tekstboks, så det er lett å finne</li>
+        <li>Dagens premie i samme gule tekstboks, så alle ser hva de kan vinne</li>
         <li>Filmet på mobil i 9:16, som resten av innholdet hans</li>
-        <li>Soundboksen i bildet i hver luke, så alle husker hva de kan vinne</li></ul></article>
+        <li>Soundboksen skymtes i hver luke, så alle husker hovedpremien 22. desember</li></ul></article>
     </div>
   </div>
 </section>
@@ -1155,7 +1168,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <article class="prof old reveal">
         <span class="prof-label">TikTok</span>
         <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">Mufano</div><div class="prof-stats">100 000+ følgere</div></div></div>
-        <p class="prof-bio">Julekalender på Snapchat 12.–22.12 🎁 Vinn en Soundboks 👇</p>
+        <p class="prof-bio">Premie hver dag på Snapchat til 22.12 🎁 Vinn en Soundboks 👇</p>
         <span class="prof-link">👻 Legg meg til på Snapchat</span>
         <div class="prof-thumbs"><img src="assets/img/mufano-tt-1.webp" alt="Miniatyrbilde fra Mufano sin TikTok: I studio" loading="lazy"><img src="assets/img/mufano-tt-2.webp" alt="Miniatyrbilde fra Mufano sin TikTok" loading="lazy"><img src="assets/img/mufano-tt-3.webp" alt="Miniatyrbilde fra Mufano sin TikTok" loading="lazy"></div>
         <p class="prof-miss">Lenken i bio går rett til Snapchat</p><br>
@@ -1164,7 +1177,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <article class="prof new reveal" style="--d:.08s">
         <span class="prof-label">Snapchat</span>
         <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">Mufano</div><div class="prof-stats">Offentlig profil</div></div></div>
-        <p class="prof-bio">Ny luke på Spotlight hver dag kl. 18 fra 12. til 22. desember 🎄 Kommenter kodeordet, så er du med.</p>
+        <p class="prof-bio">Ny premie hver dag kl. 18 fra 12. til 22. desember 🎄 Kommenter og tagg venner, så er du med.</p>
         <span class="prof-link">➕ Legg til</span>
         <div class="prof-pins">
           <div class="pin pin-raw" style="--img:url(assets/img/mufano-studio.jpg)"><span class="pin-t" style="top:7%">Slik er du med</span></div>
@@ -1178,16 +1191,48 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <div class="sub reveal"><h3>To forslag til bio på TikTok</h3></div>
     <p class="pins-lead reveal">Begge holder seg under TikToks grense på 80 tegn, og lenken går rett til Snapchat-profilen.</p>
     <div class="bios">
-      <div class="bio-opt reveal">«Julekalender på Snapchat 12.–22.12 🎁 Vinn en Soundboks 👇»</div>
+      <div class="bio-opt reveal">«Premie hver dag på Snapchat til 22.12 🎁 Vinn en Soundboks 👇»</div>
       <div class="bio-opt reveal" style="--d:.06s">«Ny luke hver dag på Snap fram til jul 🎄 Legg meg til 👇»</div>
     </div>
 
     <div class="sub reveal"><h3>Tre fremhevede stories på Snapchat</h3></div>
     <p class="pins-lead reveal">De lagres på profilen, så de som legger til Mufano midt i kalenderen, skjønner alt på første besøk.</p>
     <div class="principles">
-      <article class="card reveal"><span class="k">Fremhevet 1</span><h3 class="h-md">«Slik er du med»</h3><p>Kommenter kodeordet på dagens luke før midnatt. Kommentaren gir ett lodd, og hver venn du tagger gir ett til, opptil fem. Flere dager gir flere lodd.</p></article>
-      <article class="card reveal" style="--d:.06s"><span class="k">Fremhevet 2</span><h3 class="h-md">«Premien»</h3><p>Mufano viser fram Soundboksen og tester den. Den skal være i bildet i alle lukene.</p></article>
-      <article class="card reveal" style="--d:.12s"><span class="k">Fremhevet 3</span><h3 class="h-md">«Reglene»</h3><p>Kort og tydelig: Periode, premie, hvem som kan være med, når vinneren kåres i storyen og hvordan vinneren kontaktes.</p></article>
+      <article class="card reveal"><span class="k">Fremhevet 1</span><h3 class="h-md">«Slik er du med»</h3><p>Følg Mufano, kommenter på dagens premie i storyen før midnatt og tagg venner. Hver kommentar gir ett lodd, maks fem per dag. Alle lodd er med i trekningen av Soundboksen.</p></article>
+      <article class="card reveal" style="--d:.06s"><span class="k">Fremhevet 2</span><h3 class="h-md">«Premiene»</h3><p>Alle premiene samlet: Caps, hettegensere og Soundboksen. Vinnerne legges til her etter hver trekning.</p></article>
+      <article class="card reveal" style="--d:.12s"><span class="k">Fremhevet 3</span><h3 class="h-md">«Reglene»</h3><p>Kort og tydelig: Periode, premier, hvem som kan være med, når vinnerne trekkes i storyen og hvordan de kontaktes.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PREMIER -->
+<section class="section" id="premier" aria-labelledby="premier-tittel">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal"><span class="dot"></span><span class="label">Premier</span></div>
+        <h2 class="display h-xl reveal" id="premier-tittel">Ny premie hver dag, Soundboks til slutt</h2>
+      </div>
+      <p class="lead reveal">Ti trekninger på elleve dager. Caps og hettegensere holder folk interessert hver dag, og Soundboksen 22. desember er grunnen til å bli med fra start.</p>
+    </div>
+    <div class="prizes">
+      <article class="card prize-main reveal"><span class="k">Hovedpremie 22. desember</span>
+        <div class="prize-img"><img src="assets/img/soundboks-skraa.webp" width="388" height="480" alt="Soundboks-høyttaler i svart, sett skrått forfra" loading="lazy"></div>
+        <span class="big">1 Soundboks</span>
+        <p>Trekkes i storyen 22. desember blant alle lodd fra hele kalenderen. Mufano sender den til vinneren, hvor som helst i Norge.</p></article>
+      <div class="prize-days">
+      <div class="pday reveal" style="--d:0.00s"><span class="pd">Lør 12.12</span><b>Caps til 4</b><small>Oslo S-juletreet</small></div>
+      <div class="pday reveal" style="--d:0.05s"><span class="pd">Søn 13.12</span><b>Caps til 4</b><small>Santa Lucia</small></div>
+      <div class="pday reveal" style="--d:0.10s"><span class="pd">Man 14.12</span><b>Caps til 4</b><small>Mufano i nissedrakt</small></div>
+      <div class="pday reveal" style="--d:0.15s"><span class="pd">Tir 15.12</span><b>Genser og caps til 4</b><small>Jul i Vinterland</small></div>
+      <div class="pday reveal" style="--d:0.00s"><span class="pd">Ons 16.12</span><b>10 caps til et idrettslag</b><small>Hele laget vinner</small></div>
+      <div class="pday reveal" style="--d:0.05s"><span class="pd">Tor 17.12</span><b>Genser og isbjørn</b><small>Nio Café</small></div>
+      <div class="pday reveal" style="--d:0.10s"><span class="pd">Fre 18.12</span><b>10 caps til en vennegjeng</b><small>Synge julesang</small></div>
+      <div class="pday reveal" style="--d:0.15s"><span class="pd">Lør 19.12</span><b>Hettegenser</b><small>Nisselue</small></div>
+      <div class="pday reveal" style="--d:0.00s"><span class="pd">Søn 20.12</span><b>Hettegenser</b><small>Elkjøp og Soundboks</small></div>
+      <div class="pday off reveal" style="--d:0.05s"><span class="pd">Man 21.12</span><b>Ingen trekning</b><small>Nedtelling til finalen</small></div>
+      <div class="pday main reveal" style="--d:0.10s"><span class="pd">Tir 22.12</span><b>Soundboks</b><small>Finalen</small></div>
+      </div>
     </div>
   </div>
 </section>
@@ -1200,84 +1245,95 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Innhold</span></div>
         <h2 class="display h-xl reveal" id="innhold-tittel">Elleve luker, én grunn til å åpne Snapchat hver dag</h2>
       </div>
-      <p class="lead reveal">Lukene skal være gøy å se, også for dem som ikke vinner. Kodeordet er bare med i luken på Spotlight, så TikTok sender folk dit for å finne det.</p>
+      <p class="lead reveal">Lukene skal være gøy å se, også for dem som ikke vinner. Hver luke viser dagens premie, og selve konkurransen finnes bare på Snapchat.</p>
     </div>
     <div class="stats reveal">
       <div class="stat"><span class="stat-num" data-count="11">11</span><span class="stat-label">luker fra 12. til 22. desember</span></div>
       <div class="stat"><span class="stat-num">Kl. 18</span><span class="stat-label">åpnes hver luke på Spotlight</span></div>
-      <div class="stat"><span class="stat-num" data-count="1">1</span><span class="stat-label">Soundboks-høyttaler i premie</span></div>
-      <div class="stat"><span class="stat-num">23.12</span><span class="stat-label">kåres vinneren i storyen</span></div>
+      <div class="stat"><span class="stat-num" data-count="10">10</span><span class="stat-label">trekninger med lykkehjulet</span></div>
+      <div class="stat"><span class="stat-num">22.12</span><span class="stat-label">trekkes Soundboksen i storyen</span></div>
     </div>
 
     <div class="sub reveal"><h3>Slik er man med</h3></div>
     <div class="hv reveal">
-      <div class="hv-step"><span>1</span><b>Legg til Mufano</b><p>Fra lenken i TikTok-bioen eller Snapcoden i TikTok-videoene.</p></div>
-      <div class="hv-step"><span>2</span><b>Se dagens luke</b><p>Ny video på Spotlight hver dag kl. 18. Kodeordet står i den gule tekstboksen.</p></div>
-      <div class="hv-step"><span>3</span><b>Kommenter og tagg</b><p>Skriv kodeordet i kommentarene før midnatt, og tagg opptil fem venner. Kommentaren gir ett lodd, og hver venn ett til. Maks seks lodd per luke.</p></div>
+      <div class="hv-step"><span>1</span><b>Følg Mufano</b><p>Fra lenken i TikTok-bioen eller Snapcoden i TikTok-videoene.</p></div>
+      <div class="hv-step"><span>2</span><b>Se dagens premie</b><p>Ny luke hver dag kl. 18. Dagens premie står i den gule tekstboksen.</p></div>
+      <div class="hv-step"><span>3</span><b>Kommenter og tagg</b><p>Kommenter på dagens premie i storyen før midnatt, og tagg venner. Hver kommentar gir ett lodd, maks fem per person per dag.</p></div>
     </div>
-    <p class="obj-note reveal">Det er gratis å være med, og ingen må kjøpe noe. Kodeordet alene gir ett lodd, så taggingen er frivillig. Taket på fem tagger gjør at ingen kan samle hundrevis av lodd med falske kontoer. Vinneren kåres i storyen 23. desember.</p>
+    <p class="obj-note reveal">Det er gratis å være med, og ingen må kjøpe noe. Taket på fem lodd gjør at ingen kan samle hundrevis av lodd med falske kontoer. Dagens vinner trekkes med lykkehjulet i storyen dagen etter, og Soundboksen trekkes 22. desember blant alle lodd fra hele kalenderen.</p>
 
     <div class="sub reveal"><h3>Tre typer luker</h3></div>
     <p class="pins-lead reveal">Alle lukene hører til én av tre typer, og de samme typene blir fremhevede stories etter jul. Da har profilen allerede innhold når kalenderen er over.</p>
     <div class="pillars">
       <article class="pillar reveal"><span class="pl-n">1</span><h3 class="h-md">Julekalender</h3><dl>
-        <dt>Formål</dt><dd>Forklare giveawayen, vise premien og minne om trekningen.</dd>
-        <dt>Luker</dt><dd class="pl-ideas"><a href="#ide-1">Luke 1</a><a href="#ide-6">Luke 6</a><a href="#ide-11">Luke 11</a></dd></dl></article>
-      <article class="pillar reveal" style="--d:.06s"><span class="pl-n">2</span><h3 class="h-md">Bak kulissene</h3><dl>
-        <dt>Formål</dt><dd>Vise det som ikke kommer på TikTok, så Snapchat føles som et eget sted å følge ham.</dd>
-        <dt>Luker</dt><dd class="pl-ideas"><a href="#ide-2">Luke 2</a><a href="#ide-5">Luke 5</a><a href="#ide-8">Luke 8</a><a href="#ide-10">Luke 10</a></dd></dl></article>
+        <dt>Formål</dt><dd>Starte kalenderen, vise premiene og bygge opp til Soundboksen.</dd>
+        <dt>Luker</dt><dd class="pl-ideas"><a href="#ide-1">Luke 1</a><a href="#ide-10">Luke 10</a><a href="#ide-11">Luke 11</a></dd></dl></article>
+      <article class="pillar reveal" style="--d:.06s"><span class="pl-n">2</span><h3 class="h-md">Ute i byen</h3><dl>
+        <dt>Formål</dt><dd>Kjente julesteder i Oslo, så hver luke føles som en tur i byen med Mufano.</dd>
+        <dt>Luker</dt><dd class="pl-ideas"><a href="#ide-3">Luke 3</a><a href="#ide-4">Luke 4</a><a href="#ide-6">Luke 6</a><a href="#ide-9">Luke 9</a></dd></dl></article>
       <article class="pillar reveal" style="--d:.12s"><span class="pl-n">3</span><h3 class="h-md">Med følgerne</h3><dl>
-        <dt>Formål</dt><dd>La følgerne være med å bestemme, så de kommenterer og kommer tilbake.</dd>
-        <dt>Luker</dt><dd class="pl-ideas"><a href="#ide-3">Luke 3</a><a href="#ide-4">Luke 4</a><a href="#ide-7">Luke 7</a><a href="#ide-9">Luke 9</a></dd></dl></article>
+        <dt>Formål</dt><dd>Lag, venner og tradisjoner, så folk kommenterer og tagger hverandre.</dd>
+        <dt>Luker</dt><dd class="pl-ideas"><a href="#ide-2">Luke 2</a><a href="#ide-5">Luke 5</a><a href="#ide-7">Luke 7</a><a href="#ide-8">Luke 8</a></dd></dl></article>
     </div>
 
     <div class="sub reveal"><h3>Lukene: Spotlight-videoen og TikTok-videoen</h3></div>
-    <p class="pins-lead reveal">Ferdige oppskrifter Mufano kan filme rett fra. Hver luke har en video på Spotlight med kodeordet, og en kort video på TikTok som sier at luken er åpen. Rekkefølgen kan byttes om.</p>
+    <p class="pins-lead reveal">Ferdige oppskrifter Mufano kan filme rett fra. Hver luke har en video på Spotlight og i storyen med dagens premie, og en kort video på TikTok som sender folk dit. Rekkefølgen kan byttes om.</p>
     <div class="ib-grid collapsed" id="ib-grid">
-      <article class="ib reveal" id="ide-1"><div class="ib-top"><span class="ib-n">Luke 1</span><span class="k">Julekalender</span><span class="ib-tag v">12. des.</span></div><h3 class="h-md">Kalenderen er åpnet</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Jeg gir bort en Soundboks. Men bare på Snapchat»</dd>
-        <dt>Snapchat</dt><dd>Mufano viser fram Soundboksen, forklarer hvordan man er med og gir det første kodeordet.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Julekalender på Snap fra i dag til 22. desember 🎁 Ny luke hver dag kl. 18. Legg meg til via lenken i bio.</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-2"><div class="ib-top"><span class="ib-n">Luke 2</span><span class="k">Bak kulissene</span><span class="ib-tag d">13. des.</span></div><h3 class="h-md">I studio</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Dette får dere aldri se på TikTok»</dd>
-        <dt>Snapchat</dt><dd>En økt i studio, filmet underveis. Kodeordet er et ord fra teksten han spiller inn.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Luke 2 er åpen på Snap 🎙️ Kodeordet står bare der.</dd></dl></article>
-      <article class="ib reveal" id="ide-3"><div class="ib-top"><span class="ib-n">Luke 3</span><span class="k">Med følgerne</span><span class="ib-tag h">14. des.</span></div><h3 class="h-md">Gjett julesangen</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Hvis du gjetter denne, er du med i trekningen»</dd>
-        <dt>Snapchat</dt><dd>Mufano synger en kjent julesang på sin egen måte. Navnet på sangen er dagens kodeord.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Klarer du å gjette sangen? 🎄 Svaret skriver du i kommentarene på Snap.</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-4"><div class="ib-top"><span class="ib-n">Luke 4</span><span class="k">Med følgerne</span><span class="ib-tag h">15. des.</span></div><h3 class="h-md">Dere spør, jeg svarer</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Jeg svarer på alt dere har skrevet i kommentarene»</dd>
-        <dt>Snapchat</dt><dd>Svar på spørsmål følgerne har skrevet i kommentarene de første dagene. Viser at det faktisk er Mufano som leser dem.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Dere sendte over 1 000 spørsmål 😅 Svarene ligger på Snap.</dd></dl></article>
-      <article class="ib reveal" id="ide-5"><div class="ib-top"><span class="ib-n">Luke 5</span><span class="k">Bak kulissene</span><span class="ib-tag d">16. des.</span></div><h3 class="h-md">En dag med Mufano</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Bli med meg en hel dag i desember»</dd>
-        <dt>Snapchat</dt><dd>Raske klipp gjennom dagen, fra morgen til kveld. Kodeordet dukker opp et sted underveis.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Hele dagen min ligger på Snap i dag ☃️ Finn kodeordet.</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-6"><div class="ib-top"><span class="ib-n">Luke 6</span><span class="k">Julekalender</span><span class="ib-tag v">17. des.</span></div><h3 class="h-md">Halvveis</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Seks luker igjen. Har du alle lodd så langt?»</dd>
-        <dt>Snapchat</dt><dd>Mufano tester Soundboksen høyt et sted folk ikke venter det, og minner om at det ikke er for sent å bli med.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Det er ikke for sent å bli med 🔊 Fem luker igjen på Snap.</dd></dl></article>
-      <article class="ib reveal" id="ide-7"><div class="ib-top"><span class="ib-n">Luke 7</span><span class="k">Med følgerne</span><span class="ib-tag h">18. des.</span></div><h3 class="h-md">Dere bestemmer</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Det dere stemmer på, gjør jeg i morgen»</dd>
-        <dt>Snapchat</dt><dd>Tre ting han kan gjøre, og følgerne stemmer i kommentarene. Det som får flest stemmer, blir neste dags luke.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Dere bestemmer hva jeg gjør i morgen 😬 Stem på Snap.</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-8"><div class="ib-top"><span class="ib-n">Luke 8</span><span class="k">Bak kulissene</span><span class="ib-tag d">19. des.</span></div><h3 class="h-md">Det ble ikke med</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Klippene som aldri kom ut på TikTok»</dd>
-        <dt>Snapchat</dt><dd>Bloopers og mislykkede opptak fra året. Morsomt, og bare her.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Det jeg aldri turte å legge ut 😂 Bare på Snap i dag.</dd></dl></article>
-      <article class="ib reveal" id="ide-9"><div class="ib-top"><span class="ib-n">Luke 9</span><span class="k">Med følgerne</span><span class="ib-tag h">20. des.</span></div><h3 class="h-md">Følgerne vant</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Dere stemte, så nå må jeg gjøre det»</dd>
-        <dt>Snapchat</dt><dd>Mufano gjør det følgerne stemte på i luke 7.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Jeg angrer allerede 💀 Se resultatet på Snap.</dd></dl></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-10"><div class="ib-top"><span class="ib-n">Luke 10</span><span class="k">Bak kulissene</span><span class="ib-tag d">21. des.</span></div><h3 class="h-md">Noe nytt, først her</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Dere er de første som får høre dette»</dd>
-        <dt>Snapchat</dt><dd>En kort snutt av noe han jobber med, om det finnes. Hvis ikke: Årets beste øyeblikk, valgt av ham selv.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Snapchat får det først 👀 Luke 10 er åpen.</dd></dl></article>
-      <article class="ib reveal" id="ide-11"><div class="ib-top"><span class="ib-n">Luke 11</span><span class="k">Julekalender</span><span class="ib-tag v">22. des.</span></div><h3 class="h-md">Siste luke</h3><dl>
-        <dt>Hook</dt><dd class="ib-hook">«Siste sjanse. I morgen kårer jeg vinneren»</dd>
-        <dt>Snapchat</dt><dd>Siste kodeord, takk til alle som var med og tidspunktet for trekningen. Neste dag kåres vinneren i storyen, så man må legge til Mufano for å se det.</dd>
-        <dt>TikTok</dt><dd class="ib-cap">Siste luke er åpen 🎁 Vinneren kåres i storyen min på Snap i morgen.</dd></dl></article>
+      <article class="ib reveal" id="ide-1"><div class="ib-top"><span class="ib-n">Luke 1</span><span class="k">Julekalender</span><span class="ib-tag v">12. des.</span></div><h3 class="h-md">Oslo S-juletreet</h3><dl>
+        <dt>Premie</dt><dd>4 caps</dd>
+        <dt>Hook</dt><dd class="ib-hook">«10 dager med giveaways starter nå»</dd>
+        <dt>Snapchat</dt><dd>Mufano foran juletreet på Oslo S viser alle premiene, med Soundboksen til slutt, og forklarer hvordan man er med.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">10 dager med giveaways på Snap 🎁 I dag: 4 caps. Legg meg til via lenken i bio.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-2"><div class="ib-top"><span class="ib-n">Luke 2</span><span class="k">Med følgerne</span><span class="ib-tag h">13. des.</span></div><h3 class="h-md">Santa Lucia</h3><dl>
+        <dt>Premie</dt><dd>4 caps</dd>
+        <dt>Hook</dt><dd class="ib-hook">«Lucia kom med caps i år»</dd>
+        <dt>Snapchat</dt><dd>Lucia-tog med lys og sang, men alle har Mufano-caps på hodet.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Lucia-dagen på Snap 🕯️ 4 caps i dag. Kommenter og tagg venner.</dd></dl></article>
+      <article class="ib reveal" id="ide-3"><div class="ib-top"><span class="ib-n">Luke 3</span><span class="k">Ute i byen</span><span class="ib-tag d">14. des.</span></div><h3 class="h-md">Mufano i nissedrakt</h3><dl>
+        <dt>Premie</dt><dd>4 caps</dd>
+        <dt>Hook</dt><dd class="ib-hook">«Nissen deler ut caps i dag»</dd>
+        <dt>Snapchat</dt><dd>Mufano i nissedrakt deler ut caps til folk på gata, og minner om dagens trekning.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Nissen er på Snap i dag 🎅 4 caps står på spill.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-4"><div class="ib-top"><span class="ib-n">Luke 4</span><span class="k">Ute i byen</span><span class="ib-tag d">15. des.</span></div><h3 class="h-md">Jul i Vinterland</h3><dl>
+        <dt>Premie</dt><dd>Genser og caps til 4</dd>
+        <dt>Hook</dt><dd class="ib-hook">«Vinn genser og caps før du går på skøyter»</dd>
+        <dt>Snapchat</dt><dd>Mufano i genser og caps på skøyter eller i karusellen i Jul i Vinterland.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Genser og caps til 4 av dere ⛸️ Luke 4 er åpen på Snap.</dd></dl></article>
+      <article class="ib reveal" id="ide-5"><div class="ib-top"><span class="ib-n">Luke 5</span><span class="k">Med følgerne</span><span class="ib-tag h">16. des.</span></div><h3 class="h-md">Hele laget vinner</h3><dl>
+        <dt>Premie</dt><dd>10 caps til et idrettslag</dd>
+        <dt>Hook</dt><dd class="ib-hook">«Tagg laget ditt. Alle får caps»</dd>
+        <dt>Snapchat</dt><dd>På en fotballbane eller i en hall: Mufano utfordrer lagene til å tagge lagkameratene sine.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Hele laget kan vinne ⚽ 10 caps til ett lag. Tagg laget ditt på Snap.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-6"><div class="ib-top"><span class="ib-n">Luke 6</span><span class="k">Ute i byen</span><span class="ib-tag d">17. des.</span></div><h3 class="h-md">Nio Café</h3><dl>
+        <dt>Premie</dt><dd>Genser og isbjørn</dd>
+        <dt>Hook</dt><dd class="ib-hook">«Den koseligste premien så langt»</dd>
+        <dt>Snapchat</dt><dd>Mufano pakker ut genseren over en kopp kakao på Nio Café.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Kakao og ny premie ☕ Luke 6 er åpen på Snap.</dd></dl></article>
+      <article class="ib reveal" id="ide-7"><div class="ib-top"><span class="ib-n">Luke 7</span><span class="k">Med følgerne</span><span class="ib-tag h">18. des.</span></div><h3 class="h-md">Synge julesang</h3><dl>
+        <dt>Premie</dt><dd>10 caps til en vennegjeng</dd>
+        <dt>Hook</dt><dd class="ib-hook">«Syng med gjengen din, så kan alle vinne»</dd>
+        <dt>Snapchat</dt><dd>Mufano synger en kjent julesang sammen med en gjeng i caps. Følgerne tagger gjengen sin.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Vennegjeng? 10 caps til dere 🎶 Tagg gjengen på Snap.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-8"><div class="ib-top"><span class="ib-n">Luke 8</span><span class="k">Med følgerne</span><span class="ib-tag h">19. des.</span></div><h3 class="h-md">Nisselue</h3><dl>
+        <dt>Premie</dt><dd>Hettegenser</dd>
+        <dt>Hook</dt><dd class="ib-hook">«Nisseluen er byttet ut»</dd>
+        <dt>Snapchat</dt><dd>Mufano tar av nisseluen og setter på seg capsen. Dagens premie er en hettegenser.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Hettegenser i dag 🎄 Kommenter på Snap før midnatt.</dd></dl></article>
+      <article class="ib reveal" id="ide-9"><div class="ib-top"><span class="ib-n">Luke 9</span><span class="k">Ute i byen</span><span class="ib-tag d">20. des.</span></div><h3 class="h-md">Elkjøp og Soundboks</h3><dl>
+        <dt>Premie</dt><dd>Hettegenser</dd>
+        <dt>Hook</dt><dd class="ib-hook">«Om to dager gir jeg bort denne»</dd>
+        <dt>Snapchat</dt><dd>Mufano finner Soundboksen i butikken og tester den. Dagens premie er en hettegenser.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">To dager igjen til Soundboksen 🔊 Hettegenser i dag på Snap.</dd></dl></article>
+      <article class="ib reveal" style="--d:.06s" id="ide-10"><div class="ib-top"><span class="ib-n">Luke 10</span><span class="k">Julekalender</span><span class="ib-tag v">21. des.</span></div><h3 class="h-md">Nedtelling</h3><dl>
+        <dt>Premie</dt><dd>Ingen trekning</dd>
+        <dt>Hook</dt><dd class="ib-hook">«I morgen trekker jeg Soundboksen»</dd>
+        <dt>Snapchat</dt><dd>Vinnerne så langt og en påminnelse om at alle lodd er med i finalen.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">I morgen er det Soundboks-trekning 👀 Alle lodd teller.</dd></dl></article>
+      <article class="ib reveal" id="ide-11"><div class="ib-top"><span class="ib-n">Luke 11</span><span class="k">Julekalender</span><span class="ib-tag v">22. des.</span></div><h3 class="h-md">Soundboksen</h3><dl>
+        <dt>Premie</dt><dd>Soundboks</dd>
+        <dt>Hook</dt><dd class="ib-hook">«Én av dere får denne i kveld»</dd>
+        <dt>Snapchat</dt><dd>Soundboksen på full guffe, takk til alle som var med og trekningen live i storyen.</dd>
+        <dt>TikTok</dt><dd class="ib-cap">Finalen er i kveld 🎁 Soundboksen trekkes i storyen min på Snap.</dd></dl></article>
     </div>
     <div class="ib-more-wrap"><button type="button" class="ib-more" id="ib-more" aria-expanded="false" aria-controls="ib-grid">Se 7 til</button></div>
 
@@ -1285,10 +1341,10 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <div class="cal-sheet reveal">
       <p class="cal-sheet-t">Kalenderen føres i et delt regneark, så det er lett å se hva som er filmet, og hvordan hver luke gikk.</p>
       <div class="cal-table" role="table" aria-label="Eksempel på kalenderen i regnearket">
-        <div class="cal-row cal-head" role="row"><span role="columnheader">Dato</span><span role="columnheader">Luke</span><span role="columnheader">Kodeord</span><span role="columnheader">TikTok-video</span><span role="columnheader">Status</span><span role="columnheader">Neste dag</span></div>
-        <div class="cal-row" role="row"><span role="cell">Lør 12.12</span><span role="cell">Luke 1: Kalenderen er åpnet</span><span role="cell">Holdes hemmelig</span><span role="cell">«Jeg gir bort en Soundboks»</span><span role="cell"><i class="st pub">Publisert</i></span><span role="cell">Visninger, kommentarer og nye følgere</span></div>
-        <div class="cal-row" role="row"><span role="cell">Søn 13.12</span><span role="cell">Luke 2: I studio</span><span role="cell">Holdes hemmelig</span><span role="cell">«Dette får dere aldri se»</span><span role="cell"><i class="st cut">Klippet</i></span><span role="cell">Fylles inn</span></div>
-        <div class="cal-row" role="row"><span role="cell">Man 14.12</span><span role="cell">Luke 3: Gjett julesangen</span><span role="cell">Holdes hemmelig</span><span role="cell">«Hvis du gjetter denne»</span><span role="cell"><i class="st idea">Idé</i></span><span role="cell">Fylles inn</span></div>
+        <div class="cal-row cal-head" role="row"><span role="columnheader">Dato</span><span role="columnheader">Luke</span><span role="columnheader">Premie</span><span role="columnheader">TikTok-video</span><span role="columnheader">Status</span><span role="columnheader">Neste dag</span></div>
+        <div class="cal-row" role="row"><span role="cell">Lør 12.12</span><span role="cell">Luke 1: Oslo S-juletreet</span><span role="cell">4 caps</span><span role="cell">«10 dager med giveaways»</span><span role="cell"><i class="st pub">Publisert</i></span><span role="cell">Visninger, kommentarer og nye følgere</span></div>
+        <div class="cal-row" role="row"><span role="cell">Søn 13.12</span><span role="cell">Luke 2: Santa Lucia</span><span role="cell">4 caps</span><span role="cell">«Lucia kom med caps»</span><span role="cell"><i class="st cut">Klippet</i></span><span role="cell">Fylles inn</span></div>
+        <div class="cal-row" role="row"><span role="cell">Man 14.12</span><span role="cell">Luke 3: Mufano i nissedrakt</span><span role="cell">4 caps</span><span role="cell">«Nissen deler ut caps»</span><span role="cell"><i class="st idea">Idé</i></span><span role="cell">Fylles inn</span></div>
       </div>
     </div>
   </div>
@@ -1302,7 +1358,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Giveaway</span></div>
         <h2 class="display h-xl reveal" id="giveaway-tittel">TikTok viser veien, Snapchat har luken</h2>
       </div>
-      <p class="lead reveal">Hver dag kommer det en kort TikTok-video som sier at dagens luke er åpen. Selve luken og kodeordet finnes bare på Spotlight, og vinneren kåres i storyen.</p>
+      <p class="lead reveal">Hver dag kommer det en kort TikTok-video som viser dagens premie. Selve konkurransen finnes bare på Snapchat, og vinneren trekkes i storyen dagen etter.</p>
     </div>
 
     <div class="setup" style="margin-bottom:clamp(8px,1vw,14px)">
@@ -1310,53 +1366,63 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <article class="card reveal" style="--d:.08s"><span class="k">Snapchat</span><h3 class="h-md">Målet</h3><p>Lukene publiseres på Spotlight, der de når folk som ikke følger ham fra før. Vinneren kåres i storyen, så det lønner seg å legge ham til.</p></article>
     </div>
 
+    <div class="sub reveal"><h3>Første video er klar</h3></div>
+    <div class="reel reveal">
+      <video src="assets/video/giveaway-snapchat.mp4" poster="assets/img/giveaway-snapchat-poster.jpg" controls playsinline preload="none" width="720" height="1280" aria-label="TikTok-video: Giveaway på Snapchat"></video>
+      <div>
+        <h3 class="h-md">Giveaway på Snapchat</h3>
+        <p class="pins-lead" style="margin-top:10px">Samme video går ut på TikTok og på Spotlight. Tittelen ligger innenfor TikToks trygge sone, så den ikke dekkes av knappene eller teksten nederst. Snøen og julerammen gjør den lett å kjenne igjen i feeden.</p>
+        <ul class="script"><li><b>Slik</b>Mufano forteller rett i kamera, med tittelen over hodet hele veien.</li><li><b>Målet</b>At folk følger Mufano på Snapchat før første trekning.</li></ul>
+      </div>
+    </div>
+
     <div class="sub reveal"><h3>Slik ser TikTok-videoene ut</h3></div>
-    <p class="pins-lead reveal">Fem eksempler på korte videoer som sender folk til Snapchat. Hver av dem skal være gøy å se, også uten å bli med.</p>
+    <p class="pins-lead reveal">Fem eksempler til på korte videoer som sender folk til Snapchat. Hver av dem skal være gøy å se, også uten å bli med.</p>
     <div class="phones">
       <article class="ad ad-1 reveal">
         <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-studio.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 1</span>
-          <p class="hook" style="top:18%;--h:4.6em"><span>Jeg gir bort en Soundboks. Men bare på Snapchat</span></p>
+          <p class="hook" style="top:18%;--h:4.6em"><span>Jeg gir bort noe hver dag. Men bare på Snapchat</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Julekalender på Snap 🎁</div>
+          <div class="meta"><b>@mufano</b>10 dager med giveaways 🎁</div>
           <div class="cta">Legg meg til på Snap</div></div>
-        <h3 class="h-md">Kalenderen er åpnet</h3>
-        <ul class="script"><li><b>Slik</b>Mufano viser fram Soundboksen rett i kamera.</li><li><b>Målet</b>At flest mulig legger ham til den første dagen.</li></ul>
+        <h3 class="h-md">Oslo S-juletreet</h3>
+        <ul class="script"><li><b>Slik</b>Mufano viser fram alle premiene foran juletreet.</li><li><b>Målet</b>At flest mulig følger ham den første dagen.</li></ul>
       </article>
       <article class="ad ad-2 reveal" style="--d:.06s">
-        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-3.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 2</span>
-          <p class="hook" style="top:22%"><span>Dette får dere aldri se på TikTok</span></p>
+        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-3.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 5</span>
+          <p class="hook" style="top:22%"><span>Tagg laget ditt. Alle får caps</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Luke 2 er åpen 🎙️</div>
+          <div class="meta"><b>@mufano</b>10 caps til ett lag ⚽</div>
           <div class="cta">Legg meg til på Snap</div></div>
-        <h3 class="h-md">I studio</h3>
-        <ul class="script"><li><b>Slik</b>Noen sekunder fra studio, resten ligger på Snapchat.</li><li><b>Målet</b>Vise at Snapchat har noe TikTok ikke har.</li></ul>
+        <h3 class="h-md">Hele laget vinner</h3>
+        <ul class="script"><li><b>Slik</b>Fra en fotballbane, med en utfordring til alle lag.</li><li><b>Målet</b>Få hele lag til å tagge hverandre.</li></ul>
       </article>
       <article class="ad ad-3 reveal" style="--d:.12s">
-        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-11.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 3</span>
-          <p class="hook" style="top:22%"><span>Hvis du gjetter denne, er du med i trekningen</span></p>
+        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-11.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 7</span>
+          <p class="hook" style="top:22%"><span>Syng med gjengen din, så kan alle vinne</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Svaret skriver du på Snap 🎄</div>
+          <div class="meta"><b>@mufano</b>10 caps til en gjeng 🎶</div>
           <div class="cta">Legg meg til på Snap</div></div>
-        <h3 class="h-md">Gjett julesangen</h3>
+        <h3 class="h-md">Synge julesang</h3>
         <ul class="script"><li><b>Slik</b>Første linje av sangen på TikTok, hele på Snapchat.</li><li><b>Målet</b>Få folk til å kommentere, ikke bare se.</li></ul>
       </article>
       <article class="ad ad-4 reveal" style="--d:.18s">
-        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-18.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 6</span>
-          <p class="hook" style="top:22%"><span>Det er ikke for sent å bli med</span></p>
+        <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-18.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 9</span>
+          <p class="hook" style="top:22%"><span>Om to dager gir jeg bort denne</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Fem luker igjen 🔊</div>
+          <div class="meta"><b>@mufano</b>To dager igjen 🔊</div>
           <div class="cta">Legg meg til på Snap</div></div>
-        <h3 class="h-md">Halvveis</h3>
-        <ul class="script"><li><b>Slik</b>Soundboksen testes høyt et sted folk ikke venter det.</li><li><b>Målet</b>Hente inn dem som ikke ble med de første dagene.</li></ul>
+        <h3 class="h-md">Elkjøp og Soundboks</h3>
+        <ul class="script"><li><b>Slik</b>Soundboksen testes høyt i butikken.</li><li><b>Målet</b>Hente inn dem som ikke har blitt med ennå.</li></ul>
       </article>
       <article class="ad ad-5 reveal" style="--d:.24s">
         <div class="phone" aria-hidden="true"><div class="bg"></div><img class="shot" src="assets/img/mufano-klipp-5.jpg" alt="" loading="lazy"><div class="shade"></div><div class="top"><span>Følger</span><b>For deg</b></div><span class="tag">Luke 11</span>
-          <p class="hook" style="top:17%;--h:5.2em"><span>Siste sjanse. I morgen trekker jeg vinneren</span></p>
+          <p class="hook" style="top:17%;--h:5.2em"><span>Én av dere får Soundboksen i kveld</span></p>
           <div class="rail"><i></i><i></i><i></i><i></i></div>
-          <div class="meta"><b>@mufano</b>Vinneren kåres på Snap 🎁</div>
+          <div class="meta"><b>@mufano</b>Finalen på Snap 🎁</div>
           <div class="cta">Legg meg til på Snap</div></div>
-        <h3 class="h-md">Siste luke</h3>
-        <ul class="script"><li><b>Slik</b>Kort påminnelse med tidspunktet for trekningen.</li><li><b>Målet</b>Siste dytt før kalenderen er over.</li></ul>
+        <h3 class="h-md">Finalen</h3>
+        <ul class="script"><li><b>Slik</b>Kort påminnelse med tidspunktet for trekningen.</li><li><b>Målet</b>Siste dytt før Soundboksen trekkes.</li></ul>
       </article>
     </div>
 
@@ -1374,59 +1440,58 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <div class="tm-row">
         <div class="tm-head"><span class="tm-step">Steg 2</span><b>Åpner hver dag</b><small>12. til 22. desember</small></div>
         <div class="tm-bar r2">
-          <span style="--i:0" class="win">Kl. 18</span><span style="--i:1">Kodeord</span><span style="--i:2">Kommentar</span><span style="--i:3">Tagger</span><span style="--i:4">Igjen i morgen</span>
+          <span style="--i:0" class="win">Kl. 18</span><span style="--i:1">Dagens premie</span><span style="--i:2">Kommentar</span><span style="--i:3">Tagger</span><span style="--i:4">Igjen i morgen</span>
         </div>
         <p class="tm-note">Samme tid hver dag gjør det til en vane. Flere dager og flere taggede venner gir flere lodd, så det lønner seg å komme tilbake.</p>
       </div>
       <div class="tm-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></div>
       <div class="tm-row">
-        <div class="tm-head"><span class="tm-step">Steg 3</span><b>Blir værende</b><small>Etter 23. desember</small></div>
+        <div class="tm-head"><span class="tm-step">Steg 3</span><b>Blir værende</b><small>Etter 22. desember</small></div>
         <div class="tm-bar r3"><span style="--i:0">Vinner i storyen</span><span style="--i:1">Fast rytme</span><span style="--i:2" class="win">25+ innlegg i mnd.</span></div>
         <p class="tm-note">Etter trekningen fortsetter Mufano med stories og Spotlight jevnlig. Det holder på følgerne og er samme krav som Snapchat stiller for inntektsprogrammet.</p>
       </div>
     </div>
 
     <div class="sub reveal"><h3>Hva det koster</h3></div>
-    <p class="pins-lead reveal">Kalenderen drives av følgerne Mufano allerede har på TikTok, så den trenger ingen annonser.</p>
+    <p class="pins-lead reveal">Kalenderen drives av følgerne Mufano allerede har på TikTok.</p>
     <div class="measure budget">
-      <article class="card mcard reveal"><span class="big">1 Soundboks</span><h3 class="h-md">Premien</h3><p>Én premie som passer følgerne: Musikk, fest og noe alle har lyst på. Vinneren får den sendt etter trekningen.</p></article>
-      <article class="card mcard reveal" style="--d:.06s"><span class="big">0 kr</span><h3 class="h-md">Annonser</h3><p>Alt er organisk. Hvis en TikTok-video tar av, kan den gjerne få litt budsjett, men det trengs ikke for å lykkes.</p></article>
-      <article class="card mcard reveal" style="--d:.12s"><span class="big">11 + 11</span><h3 class="h-md">Innhold</h3><p>Elleve videoer på Spotlight og elleve korte videoer på TikTok. De kan filmes to til tre om gangen, så det holder med fire opptaksdager.</p></article>
+      <article class="card mcard reveal"><span class="big">10 trekninger</span><h3 class="h-md">Premiene</h3><p>Caps og hettegensere de første dagene, og en Soundboks som hovedpremie 22. desember. Mufano sender premiene til vinnerne i Norge.</p></article>
+      <article class="card mcard reveal" style="--d:.06s"><span class="big">11 + 10</span><h3 class="h-md">Innhold</h3><p>Elleve luker på Spotlight og TikTok, og ti trekningsvideoer med lykkehjulet i storyen. Lukene kan filmes to til tre om gangen, så det holder med fire opptaksdager.</p></article>
     </div>
 
     <div class="forms">
-      <div class="ifm reveal" role="img" aria-label="Skisse av hvordan man er med: Kommenter dagens kodeord på Mufano sin luke på Spotlight, tagg venner og få lodd.">
+      <div class="ifm reveal" role="img" aria-label="Skisse av hvordan man er med: Kommenter på dagens premie i Mufano sin story, tagg venner og få lodd.">
         <div class="ifm-screen">
           <div class="ifm-hero" style="background-image:url(assets/img/mufano-start.jpg)"></div>
           <div class="ifm-logo"><span>MUFANO</span><span>JUL 2026</span></div>
           <div class="ifm-name">Mufano</div>
-          <div class="ifm-sub">Luke 4 er åpen 🎄</div>
+          <div class="ifm-sub">Dagens premie: Genser og caps 🎄</div>
           <div class="ifm-body">
-            <div class="ifm-q">Kommenter dagens kodeord før midnatt og tagg opptil fem venner.</div>
-            <div class="ifm-field" id="ifm-f1"><label>Kommentar</label><span class="filled" data-val="Soundboks">Soundboks</span></div>
+            <div class="ifm-q">Kommenter på dagens premie før midnatt og tagg vennene dine.</div>
+            <div class="ifm-field" id="ifm-f1"><label>Kommentar</label><span class="filled" data-val="Vil ha genseren! 🎁">Vil ha genseren! 🎁</span></div>
             <div class="ifm-field" id="ifm-f2"><label>Tagger</label><span class="filled" data-val="@kari @per">@kari @per</span></div>
-            <div class="ifm-field" id="ifm-f3"><label>Lodd i dag</label><span data-val="3 av 6">Telles</span></div>
+            <div class="ifm-field" id="ifm-f3"><label>Lodd i dag</label><span data-val="1 av 5">Telles</span></div>
             <div class="ifm-priv">Reglene</div>
           </div>
           <div class="ifm-btn" id="ifm-btn">Kommenter</div>
-          <div class="ifm-done" id="ifm-done" aria-hidden="true"><span class="ifm-check">✓</span><b>Du er med!</b><p>Vinneren kåres i storyen 23. desember.</p></div>
+          <div class="ifm-done" id="ifm-done" aria-hidden="true"><span class="ifm-check">✓</span><b>Du er med!</b><p>Vinneren trekkes i storyen i morgen.</p></div>
           <span class="ifm-tap" id="ifm-tap" aria-hidden="true"></span>
         </div>
       </div>
       <div class="forms-cards">
         <div class="sub reveal" style="margin:0"><h3>Reglene</h3></div>
-      <article class="card reveal"><span class="k">Enkelt å være med</span><h3 class="h-md">Kodeord og tagger gir lodd</h3><p>Kommentaren med kodeordet gir ett lodd, og hver tagget venn ett til, opptil fem per luke. Én kommentar per person per luke, og bare ekte kontoer teller. Gratis og uten kjøp. Snapchat sponser eller arrangerer ikke giveawayen. Hvis premien er sponset, merkes alt innholdet som reklame.</p></article>
-      <article class="card reveal" style="--d:.08s"><span class="k">Trygt for alle</span><h3 class="h-md">Vinneren kontaktes bare fra Mufano</h3><p>Vinneren trekkes og legges ut i storyen 23. desember, dagen etter siste luke. Mufano svarer på vinnerens kommentar fra sin egen konto, og vinneren må svare der innen kl. 23.59 samme dag for å få premien. Ellers trekkes en ny vinner. Er vinneren under 18, må en foresatt godkjenne.</p></article>
+      <article class="card reveal"><span class="k">Enkelt å være med</span><h3 class="h-md">Kommentarer og tagger gir lodd</h3><p>Følg Mufano, kommenter på dagens premie i storyen og tagg venner. Hver kommentar gir ett lodd, maks fem per person per dag, og bare ekte kontoer teller. Dagens premie trekkes blant kommentarene fra samme dag. Alle lodd fra hele kalenderen er med i trekningen av Soundboksen. Gratis og uten kjøp. Snapchat sponser eller arrangerer ikke giveawayen. Hvis premiene er sponset, merkes alt innholdet som reklame.</p></article>
+      <article class="card reveal" style="--d:.08s"><span class="k">Trygt for alle</span><h3 class="h-md">Vinneren kontaktes bare fra Mufano</h3><p>Dagens vinner trekkes med lykkehjulet og legges ut i storyen dagen etter. Soundboksen trekkes 22. desember. Mufano svarer på vinnerens kommentar fra sin egen konto, og vinneren må svare der innen kl. 23.59 samme dag for å få premien. Ellers trekkes en ny vinner. Premiene sendes til adresser i Norge. Er vinneren under 18, må en foresatt godkjenne.</p></article>
       </div>
     </div>
 
     <div class="sub reveal"><h3>Brukerreisen: Fra TikTok til fast følger</h3></div>
     <div class="funnel reveal">
-      <div class="fstep"><span class="k">Steg 1</span><b>Ser TikTok-videoen</b><p>Får vite at luken er åpen.</p></div>
-      <div class="fstep"><span class="k">Steg 2</span><b>Legger til Mufano</b><p>Ett trykk på Snapcoden eller lenken.</p></div>
-      <div class="fstep"><span class="k">Steg 3</span><b>Kommenterer og tagger</b><p>Og får opptil seks lodd.</p></div>
-      <div class="fstep"><span class="k">Steg 4</span><b>Kommer tilbake</b><p>Hver dag kl. 18, til og med 22. desember.</p></div>
-      <div class="fstep"><span class="k">Målet</span><b>Fast følger på Snapchat</b><p>Ser storyen der vinneren kåres, og blir.</p></div>
+      <div class="fstep"><span class="k">Steg 1</span><b>Ser TikTok-videoen</b><p>Får vite hva dagens premie er.</p></div>
+      <div class="fstep"><span class="k">Steg 2</span><b>Følger Mufano</b><p>Ett trykk på Snapcoden eller lenken.</p></div>
+      <div class="fstep"><span class="k">Steg 3</span><b>Kommenterer og tagger</b><p>Ett lodd per kommentar, opptil fem om dagen.</p></div>
+      <div class="fstep"><span class="k">Steg 4</span><b>Kommer tilbake</b><p>Ny premie hver dag kl. 18, til og med 22. desember.</p></div>
+      <div class="fstep"><span class="k">Målet</span><b>Fast følger på Snapchat</b><p>Ser trekningene i storyen, og blir.</p></div>
     </div>
   </div>
 </section>
@@ -1462,7 +1527,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <p class="lead reveal">Tallene hentes fra Snapchat Insights og TikTok Analytics hver dag, så neste luke kan justeres etter hva som fungerte.</p>
     </div>
     <div class="measure">
-      <article class="card mcard reveal"><span class="big">Følgere</span><h3 class="h-md">Nye følgere på Snapchat</h3><p>Antall følgere 11. desember, sammenlignet med 23. desember. Det viktigste tallet i kampanjen.</p></article>
+      <article class="card mcard reveal"><span class="big">Følgere</span><h3 class="h-md">Nye følgere på Snapchat</h3><p>Antall følgere 11. desember, sammenlignet med 22. desember. Det viktigste tallet i kampanjen.</p></article>
       <article class="card mcard reveal" style="--d:.06s"><span class="big">Visninger</span><h3 class="h-md">Visninger per luke</h3><p>Hvor mange som ser hver luke på Spotlight, og om tallet stiger eller faller utover i kalenderen.</p></article>
       <article class="card mcard reveal" style="--d:.12s"><span class="big">Kommentarer</span><h3 class="h-md">Kommentarer og tagger</h3><p>Hvor mange som er med hver dag, og hvor mange venner de tagger. Viser hvilke luker som spredte seg.</p></article>
       <article class="card mcard reveal"><span class="big">Klikk</span><h3 class="h-md">Fra TikTok til Snapchat</h3><p>Profilbesøk og klikk på lenken i TikTok-bioen. Viser hvilke TikTok-videoer som sendte flest videre.</p></article>
@@ -1490,19 +1555,19 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 1</b>Luke 1 til 4</span></span>
         <span class="pl-ad" role="cell" data-d="Følges opp">Antall følgere på Snapchat noteres, så vi har et startpunkt.</span></div>
       <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>12.–15.12</b>Kalenderen åpner</span>
-        <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-1"><b>Luke 1</b>Kalenderen er åpnet</a></span>
-        <span role="cell" data-d="TikTok"><a class="pl-c" href="#ide-3"><b>Luke 3</b>Gjett julesangen</a></span>
+        <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-1"><b>Luke 1</b>Oslo S-juletreet</a></span>
+        <span role="cell" data-d="TikTok"><a class="pl-c" href="#ide-4"><b>Luke 4</b>Jul i Vinterland</a></span>
         <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 2</b>Luke 5 til 8</span></span>
         <span class="pl-ad" role="cell" data-d="Følges opp">Hvilke TikTok-videoer sendte flest til Snapchat? Mer av det de neste dagene.</span></div>
       <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>16.–19.12</b>Halvveis</span>
-        <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-6"><b>Luke 6</b>Halvveis</a></span>
-        <span role="cell" data-d="TikTok"><a class="pl-c" href="#ide-7"><b>Luke 7</b>Dere bestemmer</a></span>
+        <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-5"><b>Luke 5</b>Hele laget vinner</a></span>
+        <span role="cell" data-d="TikTok"><a class="pl-c" href="#ide-7"><b>Luke 7</b>Synge julesang</a></span>
         <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 3</b>Luke 9 til 11</span></span>
-        <span class="pl-ad" role="cell" data-d="Følges opp">Luke 6 henter inn dem som ikke har blitt med ennå.</span></div>
-      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>20.–23.12</b>Innspurt</span>
-        <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-11"><b>Luke 11</b>Siste luke</a></span>
-        <span role="cell" data-d="TikTok"><a class="pl-c" href="#ide-11"><b>23.12</b>Vinneren kåres i storyen</a></span>
-        <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 4</b>Trekningen</span></span>
+        <span class="pl-ad" role="cell" data-d="Følges opp">Lag og vennegjenger tagger hverandre og sprer kalenderen.</span></div>
+      <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>20. til 22.12</b>Innspurt</span>
+        <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-11"><b>Luke 11</b>Soundboksen</a></span>
+        <span role="cell" data-d="TikTok"><a class="pl-c" href="#ide-9"><b>Luke 9</b>Om to dager</a></span>
+        <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 4</b>Trekningene</span></span>
         <span class="pl-ad" role="cell" data-d="Følges opp">Vinneren kontaktes i kommentarfeltet og må svare innen kl. 23.59 samme dag, ellers trekkes en ny. Antall følgere noteres igjen.</span></div>
     </div>
 
@@ -1510,9 +1575,9 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <article class="card reveal"><span class="k">Publisering</span><h3 class="h-md">Hver dag i elleve dager</h3><ul class="dots">
         <li><b>Kl. 18 på Snapchat,</b> med TikTok-videoen rett etterpå.</li>
         <li><b>Fire opptaksdager,</b> med to til fire luker hver gang. Da står det aldri på én dag.</li>
-        <li><b>Lukene legges på Spotlight,</b> og vinneren kåres i storyen.</li></ul></article>
-      <article class="card reveal" style="--d:.06s"><span class="k">Kodeordene</span><h3 class="h-md">Slik holdes trekningen rettferdig</h3><ul class="dots">
-        <li><b>Ett nytt kodeord hver dag,</b> og bare kommentarer samme dag teller.</li>
+        <li><b>Lukene legges på Spotlight og i storyen,</b> og trekningen vises i storyen dagen etter.</li></ul></article>
+      <article class="card reveal" style="--d:.06s"><span class="k">Trekningen</span><h3 class="h-md">Slik holdes trekningen rettferdig</h3><ul class="dots">
+        <li><b>Bare kommentarer samme dag</b> teller for dagens premie. Alle lodd er med i trekningen av Soundboksen.</li>
         <li><b>Kommentarene telles hver kveld:</b> Skjermopptak av kommentarfeltet, og brukernavn, lukenummer og tagger føres i regnearket.</li>
         <li><b>Trekningen</b> gjøres med et lykkehjul der hvert lodd har sin egen linje, filmet og vist i storyen.</li></ul></article>
       <article class="card reveal"><span class="k">Etter jul</span><h3 class="h-md">Slik blir følgerne værende</h3><ul class="dots">
@@ -1524,24 +1589,9 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
           <div><span>Nye følgere på Snapchat</span><b>Settes 11.12</b><small>når startpunktet er kjent</small></div>
           <div><span>Luker publisert i tide</span><b>11 av 11</b><small>kl. 18 hver dag</small></div>
           <div><span>Innlegg i desember</span><b>Over 25</b><small>krav for inntektsprogrammet</small></div>
-          <div><span>Følgere 15. januar</span><b>Minst like mange</b><small>som 23. desember</small></div>
+          <div><span>Følgere 15. januar</span><b>Minst like mange</b><small>som 22. desember</small></div>
         </div></article>
     </div>
-
-  </div>
-</section>
-
-<!-- RISIKO -->
-<section class="section" id="risiko" aria-labelledby="risiko-tittel">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="eyebrow reveal"><span class="dot"></span><span class="label">Risiko og retningslinjer</span></div>
-        <h2 class="display h-xl reveal" id="risiko-tittel">Hva kan gå galt</h2>
-      </div>
-      <p class="lead reveal">Og hvordan det håndteres før det blir et problem.</p>
-    </div>
-    <div class="risks" id="risks"></div>
 
   </div>
 </section>
@@ -1577,11 +1627,11 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <ol class="why">
       <li class="reveal"><span>1</span><div><b>Følgere er viktigere enn deltakere</b><p>Målet er følgere som blir værende, ikke flest mulig svar. Derfor måles følgertallet også tre uker etter trekningen.</p></div></li>
       <li class="reveal" style="--d:.05s"><span>2</span><div><b>En daglig grunn gir en vane</b><p>Ny luke til samme tid hver dag i elleve dager. Flere dager gir flere lodd, så det lønner seg å komme tilbake.</p></div></li>
-      <li class="reveal" style="--d:.1s"><span>3</span><div><b>Det må finnes noe bare der</b><p>Kodeordet og hele luken er bare på Snapchat. Har TikTok alt, har ingen grunn til å bytte app.</p></div></li>
-      <li class="reveal"><span>4</span><div><b>Lett å være med, lønnsomt å dele</b><p>Kodeordet alene er nok. Tagging av venner gir ekstra lodd og sprer kalenderen, med et tak på fem, så ingen kan samle hundrevis av lodd.</p></div></li>
-      <li class="reveal" style="--d:.05s"><span>5</span><div><b>Premien må passe følgerne</b><p>En Soundboks handler om musikk og fest, som Mufano selv. Den tiltrekker folk som liker ham, ikke bare folk som jakter premier.</p></div></li>
+      <li class="reveal" style="--d:.1s"><span>3</span><div><b>Det må finnes noe bare der</b><p>Konkurransen og trekningene er bare på Snapchat. Har TikTok alt, har ingen grunn til å bytte app.</p></div></li>
+      <li class="reveal"><span>4</span><div><b>Lett å være med, lønnsomt å dele</b><p>Én kommentar er nok. Flere kommentarer med taggede venner gir flere lodd og sprer kalenderen, med et tak på fem, så ingen kan samle hundrevis av lodd.</p></div></li>
+      <li class="reveal" style="--d:.05s"><span>5</span><div><b>Premiene må passe følgerne</b><p>Caps, hettegensere og en Soundboks handler om stil, musikk og fest, som Mufano selv. De tiltrekker folk som liker ham, ikke bare folk som jakter premier.</p></div></li>
       <li class="reveal" style="--d:.1s"><span>6</span><div><b>Ekte Mufano bygger tillit</b><p>Lukene er filmet av ham, med samme humor som på TikTok. Følgerne kjenner ham igjen, og er med fordi de liker å følge ham.</p></div></li>
-      <li class="reveal"><span>7</span><div><b>Bruk publikummet du har</b><p>100 000+ følgere på TikTok er en motor som ikke koster noe. Kalenderen trenger ingen annonser for å nå folk.</p></div></li>
+      <li class="reveal"><span>7</span><div><b>Bruk publikummet du har</b><p>100 000+ følgere på TikTok er en motor som ikke koster noe.</p></div></li>
       <li class="reveal" style="--d:.05s"><span>8</span><div><b>Riktige tall gir riktige beslutninger</b><p>Hver luke måles dagen etter, så neste luke kan justeres. Følgere, visninger og kommentarer sammenlignes med startpunktet.</p></div></li>
       <li class="reveal" style="--d:.1s"><span>9</span><div><b>Det har fungert før</b><p>Da vi lanserte låten til Mufano, fikk fire TikTok-videoer over 863 000 organiske visninger og 9,1 % engasjement, over dobbelt så høyt som snittet.</p></div></li>
     </ol>
@@ -1607,16 +1657,6 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
 
 <script>
 
-/* Risiko */
-const RISKS = [
-  ['Falske kontoer som sier «du har vunnet»',3,'Høy','Vanlig i giveaways. Mufano sier i reglene og i siste luke at vinneren bare kontaktes i kommentarfeltet fra hans egen konto, aldri på chat fra en annen konto, og at han aldri ber om penger, passord eller kortnummer.'],
-  ['Færre ser TikTok-videoene som sender folk videre',2,'Middels','Hver TikTok-video skal være gøy å se i seg selv, med Snapchat som et kort neste steg på slutten. Lenken i bio og den festede videoen gjør jobben når videoene når færre.'],
-  ['Følgerne faller av etter jul',2,'Middels','En fast rytme med stories og Spotlight fra 24. desember, og en måling 15. januar som viser om kalenderen ga faste følgere.'],
-  ['Taggene varsler ikke vennene',2,'Middels','Det er ikke bekreftet at en tagg i en Spotlight-kommentar varsler den som blir tagget. Det testes med to kontoer før 12. desember, sammen med om kommentarene må godkjennes. Varsler den ikke, gir venner som selv kommenterer og skriver hvem som sendte dem, ekstra lodd i stedet.'],
-  ['For mange kommentarer å telle',2,'Middels','Skjermopptak av kommentarfeltet hver kveld, scrollet sakte. Navnene leses av og føres i regnearket samme kveld, med ett lodd per linje.'],
-  ['En luke blir ikke klar i tide',1,'Lav','Lukene filmes to til fire om gangen, og luke 1 til 4 er ferdige før start.']
-];
-document.getElementById('risks').innerHTML = RISKS.map((r,i) => `<div class="risk reveal" style="--d:${i*.06}s"><b>${r[0]}</b><span class="lvl"><i>${[1,2,3].map(n=>`<span class="${n<=r[1]?'on':''}"></span>`).join('')}</i>${r[2]}</span><p>${r[3]}</p></div>`).join('');
 
 /* Telle opp */
 const fmt = n => n.toLocaleString('nb-NO').replace(/ /g,' ');
@@ -1855,7 +1895,7 @@ document.addEventListener('click', () => requestAnimationFrame(railUpdate));
   const nav = document.getElementById('main-nav'); if (!nav) return;
   const SHORT = {};
   [...nav.querySelectorAll('a')].forEach(a => { SHORT[a.getAttribute('href').slice(1)] = a.textContent.trim(); });
-  const EXTRA = {risiko: 'Risiko', meg: 'Hvem står bak', hvorfor: 'Hvorfor det funker'};
+  const EXTRA = {meg: 'Hvem står bak', hvorfor: 'Hvorfor det funker'};
   Object.assign(SHORT, EXTRA);
   Object.keys(EXTRA).forEach(id => { if (!document.getElementById(id)) return; const a = document.createElement('a'); a.href = '#' + id; a.className = 'nav-mob'; a.textContent = EXTRA[id]; nav.appendChild(a); });
   document.querySelectorAll('.sec-acc').forEach(root => {
