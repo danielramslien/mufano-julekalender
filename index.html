@@ -1044,6 +1044,40 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
 @media (max-width:860px){.prizes{grid-template-columns:1fr}.prize-main .prize-img img{width:180px}}
 .measure.budget{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media (max-width:600px){.measure.budget{grid-template-columns:1fr}}
+
+/* Månedskalender for desember */
+.dk{border:1px solid var(--line);border-radius:28px;padding:clamp(14px,1.8vw,22px);background:var(--bg-raised);margin-bottom:clamp(28px,3vw,44px)}
+.dk-legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:13px;color:var(--muted);margin-bottom:16px}
+.dk-legend i{margin-left:6px}.dk-legend i:first-child{margin-left:0}
+.dk-head,.dk-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.dk-head span{font-size:12px;font-weight:700;color:var(--muted);padding:0 8px 6px}
+.dk-cell{min-height:118px;display:flex;flex-direction:column;gap:6px;padding:9px;border-radius:14px;background:var(--bg-card);border:1px solid var(--line)}
+.dk-pad{background:none;border:0}
+.dk-empty{opacity:.45}
+.dk-d{font-size:13px;font-weight:700;color:var(--soft)}
+.dk-wd{display:none}
+.dk-luke{border-color:var(--pink-line)}
+.dk-main{background:linear-gradient(160deg,#2a0b0e,var(--bg-card) 75%);border-color:var(--pink)}
+.dk-t{text-decoration:none;font-size:12.5px;line-height:1.3;color:var(--soft)}
+.dk-t b{display:block;color:var(--text)}
+.dk-t:hover b{color:var(--pink-lt)}
+.dk-chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto}
+.dk i{font-style:normal;font-size:11px;font-weight:700;line-height:1;padding:5px 7px;border-radius:999px;white-space:nowrap}
+.dk-sp{background:var(--pink);color:#fff}
+.dk-tt{background:rgba(37,244,238,.12);color:var(--cyan);border:1px solid rgba(37,244,238,.4)}
+.dk-st{background:rgba(255,255,255,.08);color:var(--soft);border:1px solid var(--line-strong)}
+.dk-note{font-size:11.5px;line-height:1.35;color:var(--muted)}
+@media (max-width:860px){.dk-cell{min-height:96px;padding:7px}.dk-t{font-size:11.5px}.dk i{font-size:10px;padding:4px 6px}}
+@media (max-width:700px){
+  .dk-head,.dk-pad,.dk-empty{display:none}
+  .dk-grid{grid-template-columns:1fr}
+  .dk-cell{min-height:0;display:grid;grid-template-columns:62px minmax(0,1fr);gap:4px 10px;align-items:start}
+  .dk-cell > :not(.dk-d){grid-column:2}
+  .dk-d{grid-row:1 / span 3}
+  .dk-wd{display:inline}
+  .dk-chips{margin-top:2px}
+  .dk-cell.dk-empty,.dk-cell.dk-pad{display:none}
+}
 </style>
 </head>
 <body>
@@ -1327,6 +1361,47 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <dt>TikTok</dt><dd class="ib-cap">Siste luke er åpen 🎁 Soundboks-vinneren kunngjøres på Snap 23. desember.</dd></dl></article>
     </div>
     <div class="ib-more-wrap"><button type="button" class="ib-more" id="ib-more" aria-expanded="false" aria-controls="ib-grid">Se 6 til</button></div>
+
+    <div class="sub reveal"><h3>Desember i kalenderen</h3></div>
+    <p class="pins-lead reveal">Tre videoer å lage: Luken på Spotlight og TikTok-videoen samme dag kl. 18, og trekningen i storyen dagen etter. Klikk på en luke for å se oppskriften.</p>
+    <div class="dk reveal" role="region" aria-label="Kalender for desember 2026">
+      <div class="dk-legend"><i class="dk-sp">Spotlight</i> Luken med dagens premie <i class="dk-tt">TikTok</i> Sender folk til Snapchat <i class="dk-st">Story</i> Trekning med lykkehjulet</div>
+      <div class="dk-head" aria-hidden="true"><span>Man</span><span>Tir</span><span>Ons</span><span>Tor</span><span>Fre</span><span>Lør</span><span>Søn</span></div>
+      <div class="dk-grid">
+        <div class="dk-cell dk-pad" aria-hidden="true"></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Tir </span>1.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Ons </span>2.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Tor </span>3.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Fre </span>4.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Lør </span>5.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Søn </span>6.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Man </span>7.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Tir </span>8.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Ons </span>9.</span></div>
+        <div class="dk-cell dk-has-note"><span class="dk-d"><span class="dk-wd">Tor </span>10.</span><small class="dk-note">Klar til start: Profil, bio og opptak 1</small></div>
+        <div class="dk-cell dk-has-note"><span class="dk-d"><span class="dk-wd">Fre </span>11.</span><small class="dk-note">Startpunkt: Følgertallet noteres</small></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Lør </span>12.</span><a class="dk-t" href="#ide-1"><b>Luke 1</b>Oslo S-juletreet</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Søn </span>13.</span><a class="dk-t" href="#ide-2"><b>Luke 2</b>Santa Lucia</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 1</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Man </span>14.</span><a class="dk-t" href="#ide-3"><b>Luke 3</b>Mufano i nissedrakt</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 2</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Tir </span>15.</span><a class="dk-t" href="#ide-4"><b>Luke 4</b>Jul i Vinterland</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 3</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Ons </span>16.</span><a class="dk-t" href="#ide-5"><b>Luke 5</b>Hele laget vinner</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 4</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Tor </span>17.</span><a class="dk-t" href="#ide-6"><b>Luke 6</b>Nio Café</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 5</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Fre </span>18.</span><a class="dk-t" href="#ide-7"><b>Luke 7</b>Synge julesang</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 6</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Lør </span>19.</span><a class="dk-t" href="#ide-8"><b>Luke 8</b>Nisselue</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 7</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Søn </span>20.</span><a class="dk-t" href="#ide-9"><b>Luke 9</b>Elkjøp og Soundboks</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 8</i></span></div>
+        <div class="dk-cell dk-draw"><span class="dk-d"><span class="dk-wd">Man </span>21.</span><span class="dk-chips"><i class="dk-st">Trekning luke 9</i></span></div>
+        <div class="dk-cell dk-luke dk-main"><span class="dk-d"><span class="dk-wd">Tir </span>22.</span><a class="dk-t" href="#ide-10"><b>Luke 10</b>Soundboksen</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i></span></div>
+        <div class="dk-cell dk-draw"><span class="dk-d"><span class="dk-wd">Ons </span>23.</span><span class="dk-chips"><i class="dk-st">Kunngjøring luke 10</i></span></div>
+        <div class="dk-cell dk-has-note"><span class="dk-d"><span class="dk-wd">Tor </span>24.</span><small class="dk-note">Fast rytme på Snapchat starter</small></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Fre </span>25.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Lør </span>26.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Søn </span>27.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Man </span>28.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Tir </span>29.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Ons </span>30.</span></div>
+        <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Tor </span>31.</span></div>
+      </div>
+    </div>
 
     <div class="sub reveal"><h3>Kalenderen i regnearket</h3></div>
     <div class="cal-sheet reveal">
