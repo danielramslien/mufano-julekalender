@@ -1583,23 +1583,6 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
   </div>
 </section>
 
-<!-- OM MEG -->
-<section class="section" id="meg" aria-labelledby="meg-tittel">
-  <div class="wrap author">
-    <div class="me-cut reveal"><div class="me-glow" aria-hidden="true"></div><img src="assets/img/daniel.webp" width="933" height="1400" alt="Daniel Ramslien" loading="lazy"></div>
-    <div>
-      <div class="eyebrow reveal"><span class="dot"></span><span class="label">Hvem står bak</span></div>
-      <h2 class="display h-xl reveal" id="meg-tittel"><span class="t-desk">Daniel Ramslien</span><span class="t-mob">Hvem står bak</span></h2>
-      <p class="lead reveal" style="margin-top:20px">Digital markedsfører. Jeg har jobbet med Mufano før, og strategien bygger på det som fungerte da: Ekte innhold, en sterk åpning og tett oppfølging av tallene.</p>
-      <div class="creds reveal" style="--d:.1s;margin-top:32px">
-        <div><b data-count="863000" data-suffix="+">863 000+</b><span>organiske visninger på fire TikTok-videoer for Mufano sin låtlansering</span></div>
-        <div><b>9,1 %</b><span>engasjement, over dobbelt så høyt som snittet</span></div>
-        <div><b>0 → 20</b><span>faste kunder for et musikkstudio via sosiale medier</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- HVORFOR DET FUNKER -->
 <section class="section" id="hvorfor" aria-labelledby="hvorfor-tittel">
   <div class="wrap">
@@ -1882,7 +1865,7 @@ document.addEventListener('click', () => requestAnimationFrame(railUpdate));
   const nav = document.getElementById('main-nav'); if (!nav) return;
   const SHORT = {};
   [...nav.querySelectorAll('a')].forEach(a => { SHORT[a.getAttribute('href').slice(1)] = a.textContent.trim(); });
-  const EXTRA = {meg: 'Hvem står bak', hvorfor: 'Hvorfor det funker'};
+  const EXTRA = {hvorfor: 'Hvorfor det funker'};
   Object.assign(SHORT, EXTRA);
   Object.keys(EXTRA).forEach(id => { if (!document.getElementById(id)) return; const a = document.createElement('a'); a.href = '#' + id; a.className = 'nav-mob'; a.textContent = EXTRA[id]; nav.appendChild(a); });
   document.querySelectorAll('.sec-acc').forEach(root => {
