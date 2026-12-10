@@ -448,7 +448,7 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 @media (max-width:640px){.aud{grid-template-columns:1fr}}
 
 /* Profil før og etter */
-.profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+.profiles{display:grid;grid-template-columns:minmax(0,1fr);max-width:640px;gap:clamp(14px,1.6vw,22px)}
 .prof{border-radius:40px;border:1px solid var(--line);background:var(--bg-raised);padding:clamp(20px,2.4vw,30px)}
 .prof.new{border-color:var(--pink-line);background:radial-gradient(circle at 0% 0%,rgba(236,0,24,.16),rgba(236,0,24,0) 50%),var(--bg-raised)}
 .prof-label{display:inline-block;font-family:var(--font-display);font-weight:600;font-size:14px;padding:5px 14px;border-radius:999px;margin-bottom:20px;background:#2a2a2a;color:var(--soft)}
@@ -473,7 +473,7 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 .prof-lists{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
 .prof-lists span{font-size:12.5px;font-weight:600;padding:4px 11px;border-radius:999px;border:1px solid var(--line-strong);color:var(--soft)}
 .prof-lists span::before{content:"▶ ";color:var(--pink);font-size:10px}
-.bios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:clamp(14px,1.6vw,22px)}
+.bios{display:grid;grid-template-columns:minmax(0,1fr);max-width:640px;gap:12px;margin-top:clamp(14px,1.6vw,22px)}
 .bio-opt{padding:18px 22px;border-radius:999px;border:1px dashed var(--pink-line);font-family:var(--font-display);font-weight:600;font-size:clamp(15px,1.4vw,18px);text-align:center}
 @media (max-width:860px){.profiles,.bios{grid-template-columns:1fr}.bio-opt{border-radius:28px}}
 
@@ -1040,6 +1040,21 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
 .pday b{font-size:15px;line-height:1.3}
 .pday small{font-size:12.5px;color:var(--muted);line-height:1.4}
 .pday.off{opacity:.6}
+.prods{margin-top:clamp(28px,3vw,44px)}
+.prods-h{font-size:clamp(18px,1.6vw,22px);font-weight:600;margin:0 0 14px}
+.prods-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.prod{margin:0;display:flex;flex-direction:column;gap:10px;background:var(--bg-card);border:1px solid var(--line);border-radius:22px;padding:10px 10px 14px}
+.prod-img{background:#ecebe8;border-radius:16px;aspect-ratio:1;display:grid;place-items:center;padding:12px}
+.prod-img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.prod figcaption{display:flex;flex-direction:column;gap:2px;padding:0 4px}
+.prod b{font-size:13.5px;line-height:1.3}
+.prod small{font-size:12.5px;color:var(--muted)}
+@media (max-width:1100px){.prods-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:600px){.prods-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pthumbs,.dk-thumbs{display:flex;gap:4px;flex-wrap:wrap}
+.pthumbs img,.dk-thumbs img{background:#ecebe8;border-radius:10px;object-fit:contain;padding:3px}
+.pthumbs img{width:40px;height:40px}
+.dk-thumbs img{width:28px;height:28px;border-radius:8px;padding:2px}
 .pday.main{border-color:var(--pink);background:linear-gradient(160deg,#2a0b0e,var(--bg-card) 70%)}
 @media (max-width:860px){.prizes{grid-template-columns:1fr}.prize-main .prize-img img{width:180px}}
 .measure.budget{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -1192,20 +1207,11 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <div class="sec-head">
       <div>
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Profil</span></div>
-        <h2 class="display h-xl reveal" id="profil-tittel">To profiler som peker samme vei</h2>
+        <h2 class="display h-xl reveal" id="profil-tittel">Profilen på Snapchat</h2>
       </div>
     </div>
     <div class="profiles">
-      <article class="prof old reveal">
-        <span class="prof-label">TikTok</span>
-        <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">Mufano</div><div class="prof-stats">100 000+ følgere</div></div></div>
-        <p class="prof-bio">Premie hver dag på Snapchat til 22.12 🎁 Vinn en Soundboks 👇</p>
-        <span class="prof-link">👻 Legg meg til på Snapchat</span>
-        <div class="prof-thumbs"><img src="assets/img/mufano-tt-1.webp" alt="Miniatyrbilde fra Mufano sin TikTok: I studio" loading="lazy"><img src="assets/img/mufano-tt-2.webp" alt="Miniatyrbilde fra Mufano sin TikTok" loading="lazy"><img src="assets/img/mufano-tt-3.webp" alt="Miniatyrbilde fra Mufano sin TikTok" loading="lazy"></div>
-        <p class="prof-miss">Lenken i bio går rett til Snapchat</p><br>
-        <p class="prof-miss">Festet video forklarer kalenderen</p>
-      </article>
-      <article class="prof new reveal" style="--d:.08s">
+      <article class="prof new reveal">
         <span class="prof-label">Snapchat</span>
         <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">Mufano</div><div class="prof-stats">Offentlig profil</div></div></div>
         <p class="prof-bio">Ny premie hver dag kl. 18 fra 12. til 22. desember 🎄 Skriv brukernavnet ditt i kommentarene på Spotlight, så er du med.</p>
@@ -1219,11 +1225,10 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       </article>
     </div>
 
-    <div class="sub reveal"><h3>Bio på TikTok: To varianter å velge mellom</h3></div>
-    <p class="pins-lead reveal">Begge holder seg under TikToks grense på 80 tegn, og lenken går rett til Snapchat-profilen.</p>
+    <div class="sub reveal"><h3>Bio på TikTok</h3></div>
+    <p class="pins-lead reveal">Den holder seg under TikToks grense på 80 tegn, og lenken går rett til Snapchat-profilen.</p>
     <div class="bios">
       <div class="bio-opt reveal">«Premie hver dag på Snapchat til 22.12 🎁 Vinn en Soundboks 👇»</div>
-      <div class="bio-opt reveal" style="--d:.06s">«Ny luke hver dag på Snap fram til jul 🎄 Legg meg til 👇»</div>
     </div>
 
     <div class="sub reveal"><h3>Tre fremhevede stories på Snapchat</h3></div>
@@ -1252,16 +1257,28 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <span class="big">1 Soundboks</span>
         <p>Siste luke er 22. desember. Vinneren trekkes blant alle lodd fra hele kalenderen og kunngjøres i storyen 23. desember. Mufano sender Soundboksen til vinneren, hvor som helst i Norge.</p></article>
       <div class="prize-days">
-      <div class="pday reveal" style="--d:0.00s"><span class="pd">Lør 12.12</span><b>Caps til 4</b><small>Oslo S-juletreet</small></div>
-      <div class="pday reveal" style="--d:0.05s"><span class="pd">Søn 13.12</span><b>Caps til 4</b><small>Santa Lucia</small></div>
-      <div class="pday reveal" style="--d:0.10s"><span class="pd">Man 14.12</span><b>Caps til 4</b><small>Mufano i nissedrakt</small></div>
-      <div class="pday reveal" style="--d:0.15s"><span class="pd">Tir 15.12</span><b>Genser og caps til 4</b><small>Jul i Vinterland</small></div>
-      <div class="pday reveal" style="--d:0.00s"><span class="pd">Ons 16.12</span><b>10 caps til et idrettslag</b><small>Hele laget vinner</small></div>
-      <div class="pday reveal" style="--d:0.05s"><span class="pd">Tor 17.12</span><b>Genser og isbjørn</b><small>Nio Café</small></div>
-      <div class="pday reveal" style="--d:0.10s"><span class="pd">Fre 18.12</span><b>10 caps til en vennegjeng</b><small>Synge julesang</small></div>
-      <div class="pday reveal" style="--d:0.15s"><span class="pd">Lør 19.12</span><b>Hettegenser</b><small>Nisselue</small></div>
-      <div class="pday reveal" style="--d:0.00s"><span class="pd">Søn 20.12</span><b>Hettegenser</b><small>Elkjøp og Soundboks</small></div>
-      <div class="pday main reveal" style="--d:0.10s"><span class="pd">Tir 22.12</span><b>Soundboks</b><small>Siste luke, vinneren kunngjøres 23.12</small></div>
+      <div class="pday reveal" style="--d:0.00s"><span class="pd">Lør 12.12</span><span class="pthumbs"><img src="assets/img/mini/caps-rosa.webp" alt="Rosa caps" width="48" height="48" loading="lazy"></span><b>Caps til 4</b><small>Oslo S-juletreet</small></div>
+      <div class="pday reveal" style="--d:0.05s"><span class="pd">Søn 13.12</span><span class="pthumbs"><img src="assets/img/mini/caps-svart.webp" alt="Svart caps" width="48" height="48" loading="lazy"></span><b>Caps til 4</b><small>Santa Lucia</small></div>
+      <div class="pday reveal" style="--d:0.10s"><span class="pd">Man 14.12</span><span class="pthumbs"><img src="assets/img/mini/caps-hvit.webp" alt="Hvit caps" width="48" height="48" loading="lazy"></span><b>Caps til 4</b><small>Mufano i nissedrakt</small></div>
+      <div class="pday reveal" style="--d:0.15s"><span class="pd">Tir 15.12</span><span class="pthumbs"><img src="assets/img/mini/genser-gra.webp" alt="Grå genser" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-svart.webp" alt="Svart caps" width="48" height="48" loading="lazy"></span><b>Genser og caps til 4</b><small>Jul i Vinterland</small></div>
+      <div class="pday reveal" style="--d:0.00s"><span class="pd">Ons 16.12</span><span class="pthumbs"><img src="assets/img/mini/caps-rosa.webp" alt="Rosa caps" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-svart.webp" alt="Svart caps" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-hvit.webp" alt="Hvit caps" width="48" height="48" loading="lazy"></span><b>10 caps til et idrettslag</b><small>Hele laget vinner</small></div>
+      <div class="pday reveal" style="--d:0.05s"><span class="pd">Tor 17.12</span><span class="pthumbs"><img src="assets/img/mini/genser-svart.webp" alt="Svart genser" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-hvit.webp" alt="Hvit caps" width="48" height="48" loading="lazy"></span><b>Genser og Isebjørn-caps</b><small>Nio Café</small></div>
+      <div class="pday reveal" style="--d:0.10s"><span class="pd">Fre 18.12</span><span class="pthumbs"><img src="assets/img/mini/caps-svart.webp" alt="Svart caps" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-rosa.webp" alt="Rosa caps" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-hvit.webp" alt="Hvit caps" width="48" height="48" loading="lazy"></span><b>10 caps til en vennegjeng</b><small>Synge julesang</small></div>
+      <div class="pday reveal" style="--d:0.15s"><span class="pd">Lør 19.12</span><span class="pthumbs"><img src="assets/img/mini/hoodie-brun.webp" alt="Brun hettegenser" width="48" height="48" loading="lazy"></span><b>Hettegenser</b><small>Nisselue</small></div>
+      <div class="pday reveal" style="--d:0.00s"><span class="pd">Søn 20.12</span><span class="pthumbs"><img src="assets/img/mini/hoodie-brun.webp" alt="Brun hettegenser" width="48" height="48" loading="lazy"></span><b>Hettegenser</b><small>Elkjøp og Soundboks</small></div>
+      <div class="pday main reveal" style="--d:0.10s"><span class="pd">Tir 22.12</span><span class="pthumbs"><img src="assets/img/mini/soundboks-skraa.webp" alt="Soundboks" width="48" height="48" loading="lazy"></span><b>Soundboks</b><small>Siste luke, vinneren kunngjøres 23.12</small></div>
+      </div>
+    </div>
+    <div class="prods">
+      <h3 class="prods-h reveal">Slik ser premiene ut</h3>
+      <div class="prods-grid">
+      <figure class="prod reveal" style="--d:0.00s"><div class="prod-img"><img src="assets/img/caps-rosa.webp" width="333" height="309" alt="Rosa trucker-caps med Isebjørn-merke" loading="lazy"></div><figcaption><b>Caps</b><small>Isebjørn, rosa</small></figcaption></figure>
+      <figure class="prod reveal" style="--d:0.05s"><div class="prod-img"><img src="assets/img/caps-svart.webp" width="328" height="297" alt="Svart trucker-caps med Isebjørn-merke" loading="lazy"></div><figcaption><b>Caps</b><small>Isebjørn, svart</small></figcaption></figure>
+      <figure class="prod reveal" style="--d:0.10s"><div class="prod-img"><img src="assets/img/caps-hvit.webp" width="328" height="297" alt="Hvit trucker-caps med Isebjørn-merke" loading="lazy"></div><figcaption><b>Caps</b><small>Isebjørn, hvit</small></figcaption></figure>
+      <figure class="prod reveal" style="--d:0.15s"><div class="prod-img"><img src="assets/img/genser-svart.webp" width="362" height="351" alt="Svart genser med teksten helt utrolig, helt sykt" loading="lazy"></div><figcaption><b>Genser</b><small>Helt utrolig, svart</small></figcaption></figure>
+      <figure class="prod reveal" style="--d:0.00s"><div class="prod-img"><img src="assets/img/genser-gra.webp" width="361" height="359" alt="Grå genser med teksten helt utrolig, helt sykt" loading="lazy"></div><figcaption><b>Genser</b><small>Helt utrolig, grå</small></figcaption></figure>
+      <figure class="prod reveal" style="--d:0.05s"><div class="prod-img"><img src="assets/img/genser-bla.webp" width="343" height="366" alt="Marineblå genser med teksten helt utrolig, helt sykt" loading="lazy"></div><figcaption><b>Genser</b><small>Helt utrolig, marineblå</small></figcaption></figure>
+      <figure class="prod reveal" style="--d:0.10s"><div class="prod-img"><img src="assets/img/hoodie-brun.webp" width="298" height="395" alt="Brun hettegenser med teksten helt utrolig, helt sykt" loading="lazy"></div><figcaption><b>Hettegenser</b><small>Helt utrolig, brun</small></figcaption></figure>
       </div>
     </div>
   </div>
@@ -1335,7 +1352,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <dt>Snapchat</dt><dd>På en fotballbane eller i en hall: Kommenter brukernavnet ditt og navnet på laget. Vinner du, får hele laget caps.</dd>
         <dt>TikTok</dt><dd class="ib-cap">Hele laget kan vinne ⚽ 10 caps til ett lag. Skriv brukernavnet ditt og laget på Snap.</dd></dl></article>
       <article class="ib reveal" style="--d:.06s" id="ide-6"><div class="ib-top"><span class="ib-n">Luke 6</span><span class="k">Ute i byen</span><span class="ib-tag d">17. des.</span></div><h3 class="h-md">Nio Café</h3><dl>
-        <dt>Premie</dt><dd>Genser og isbjørn</dd>
+        <dt>Premie</dt><dd>Genser og Isebjørn-caps</dd>
         <dt>Hook</dt><dd class="ib-hook">«Den koseligste premien så langt»</dd>
         <dt>Snapchat</dt><dd>Mufano pakker ut genseren over en kopp kakao på Nio Café.</dd>
         <dt>TikTok</dt><dd class="ib-cap">Kakao og ny premie ☕ Luke 6 er åpen på Snap.</dd></dl></article>
@@ -1380,17 +1397,17 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Ons </span>9.</span></div>
         <div class="dk-cell dk-has-note"><span class="dk-d"><span class="dk-wd">Tor </span>10.</span><small class="dk-note">Klar til start: Profil, bio og opptak 1</small></div>
         <div class="dk-cell dk-has-note"><span class="dk-d"><span class="dk-wd">Fre </span>11.</span><small class="dk-note">Startpunkt: Følgertallet noteres</small></div>
-        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Lør </span>12.</span><a class="dk-t" href="#ide-1"><b>Luke 1</b>Oslo S-juletreet</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i></span></div>
-        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Søn </span>13.</span><a class="dk-t" href="#ide-2"><b>Luke 2</b>Santa Lucia</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 1</i></span></div>
-        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Man </span>14.</span><a class="dk-t" href="#ide-3"><b>Luke 3</b>Mufano i nissedrakt</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 2</i></span></div>
-        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Tir </span>15.</span><a class="dk-t" href="#ide-4"><b>Luke 4</b>Jul i Vinterland</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 3</i></span></div>
-        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Ons </span>16.</span><a class="dk-t" href="#ide-5"><b>Luke 5</b>Hele laget vinner</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 4</i></span></div>
-        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Tor </span>17.</span><a class="dk-t" href="#ide-6"><b>Luke 6</b>Nio Café</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 5</i></span></div>
-        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Fre </span>18.</span><a class="dk-t" href="#ide-7"><b>Luke 7</b>Synge julesang</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 6</i></span></div>
-        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Lør </span>19.</span><a class="dk-t" href="#ide-8"><b>Luke 8</b>Nisselue</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 7</i></span></div>
-        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Søn </span>20.</span><a class="dk-t" href="#ide-9"><b>Luke 9</b>Elkjøp og Soundboks</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 8</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Lør </span>12.</span><span class="dk-thumbs"><img src="assets/img/mini/caps-rosa.webp" alt="Rosa caps" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-1"><b>Luke 1</b>Oslo S-juletreet</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Søn </span>13.</span><span class="dk-thumbs"><img src="assets/img/mini/caps-svart.webp" alt="Svart caps" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-2"><b>Luke 2</b>Santa Lucia</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 1</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Man </span>14.</span><span class="dk-thumbs"><img src="assets/img/mini/caps-hvit.webp" alt="Hvit caps" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-3"><b>Luke 3</b>Mufano i nissedrakt</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 2</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Tir </span>15.</span><span class="dk-thumbs"><img src="assets/img/mini/genser-gra.webp" alt="Grå genser" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-svart.webp" alt="Svart caps" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-4"><b>Luke 4</b>Jul i Vinterland</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 3</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Ons </span>16.</span><span class="dk-thumbs"><img src="assets/img/mini/caps-rosa.webp" alt="Rosa caps" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-svart.webp" alt="Svart caps" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-hvit.webp" alt="Hvit caps" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-5"><b>Luke 5</b>Hele laget vinner</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 4</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Tor </span>17.</span><span class="dk-thumbs"><img src="assets/img/mini/genser-svart.webp" alt="Svart genser" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-hvit.webp" alt="Hvit caps" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-6"><b>Luke 6</b>Nio Café</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 5</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Fre </span>18.</span><span class="dk-thumbs"><img src="assets/img/mini/caps-svart.webp" alt="Svart caps" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-rosa.webp" alt="Rosa caps" width="48" height="48" loading="lazy"><img src="assets/img/mini/caps-hvit.webp" alt="Hvit caps" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-7"><b>Luke 7</b>Synge julesang</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 6</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Lør </span>19.</span><span class="dk-thumbs"><img src="assets/img/mini/hoodie-brun.webp" alt="Brun hettegenser" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-8"><b>Luke 8</b>Nisselue</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 7</i></span></div>
+        <div class="dk-cell dk-luke"><span class="dk-d"><span class="dk-wd">Søn </span>20.</span><span class="dk-thumbs"><img src="assets/img/mini/hoodie-brun.webp" alt="Brun hettegenser" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-9"><b>Luke 9</b>Elkjøp og Soundboks</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i><i class="dk-st">Trekning luke 8</i></span></div>
         <div class="dk-cell dk-draw"><span class="dk-d"><span class="dk-wd">Man </span>21.</span><span class="dk-chips"><i class="dk-st">Trekning luke 9</i></span></div>
-        <div class="dk-cell dk-luke dk-main"><span class="dk-d"><span class="dk-wd">Tir </span>22.</span><a class="dk-t" href="#ide-10"><b>Luke 10</b>Soundboksen</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i></span></div>
+        <div class="dk-cell dk-luke dk-main"><span class="dk-d"><span class="dk-wd">Tir </span>22.</span><span class="dk-thumbs"><img src="assets/img/mini/soundboks-skraa.webp" alt="Soundboks" width="48" height="48" loading="lazy"></span><a class="dk-t" href="#ide-10"><b>Luke 10</b>Soundboksen</a><span class="dk-chips"><i class="dk-sp">Spotlight</i><i class="dk-tt">TikTok</i></span></div>
         <div class="dk-cell dk-draw"><span class="dk-d"><span class="dk-wd">Ons </span>23.</span><span class="dk-chips"><i class="dk-st">Kunngjøring luke 10</i></span></div>
         <div class="dk-cell dk-has-note"><span class="dk-d"><span class="dk-wd">Tor </span>24.</span><small class="dk-note">Fast rytme på Snapchat starter</small></div>
         <div class="dk-cell dk-empty"><span class="dk-d"><span class="dk-wd">Fre </span>25.</span></div>
