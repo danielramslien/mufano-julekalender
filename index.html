@@ -1583,31 +1583,6 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
   </div>
 </section>
 
-<!-- HVORFOR DET FUNKER -->
-<section class="section" id="hvorfor" aria-labelledby="hvorfor-tittel">
-  <div class="wrap">
-    <div class="sec-head">
-      <div>
-        <div class="eyebrow reveal"><span class="dot"></span><span class="label">Argumentene</span></div>
-        <h2 class="display h-xl reveal" id="hvorfor-tittel">Hvorfor jeg vet at tiltakene funker</h2>
-      </div>
-      <p class="lead reveal">Begrunnelsen for tiltakene, samlet på ett sted. Hvert tiltak i strategien bygger på et av disse prinsippene.</p>
-    </div>
-    <p class="oneliner vps reveal" style="margin:0 auto clamp(24px,3vw,40px)">Gi folk en grunn til å komme, og <span class="accent">en grunn til å bli.</span></p>
-    <ol class="why">
-      <li class="reveal"><span>1</span><div><b>Følgere er viktigere enn deltakere</b><p>Målet er følgere som blir værende, ikke flest mulig svar. Derfor måles følgertallet også tre uker etter trekningen.</p></div></li>
-      <li class="reveal" style="--d:.05s"><span>2</span><div><b>En daglig grunn gir en vane</b><p>Ny luke til samme tid hver dag i elleve dager. Flere dager gir flere lodd, så det lønner seg å komme tilbake.</p></div></li>
-      <li class="reveal" style="--d:.1s"><span>3</span><div><b>Det må finnes noe bare der</b><p>Konkurransen og trekningene er bare på Snapchat. Har TikTok alt, har ingen grunn til å bytte app.</p></div></li>
-      <li class="reveal"><span>4</span><div><b>Lett å være med, lønnsomt å dele</b><p>Én kommentar er nok. Flere kommentarer med taggede venner gir flere lodd og sprer kalenderen, med et tak på fem, så ingen kan samle hundrevis av lodd.</p></div></li>
-      <li class="reveal" style="--d:.05s"><span>5</span><div><b>Premiene må passe følgerne</b><p>Caps, hettegensere og en Soundboks handler om stil, musikk og fest, som Mufano selv. De tiltrekker folk som liker ham, ikke bare folk som jakter premier.</p></div></li>
-      <li class="reveal" style="--d:.1s"><span>6</span><div><b>Ekte Mufano bygger tillit</b><p>Lukene er filmet av ham, med samme humor som på TikTok. Følgerne kjenner ham igjen, og er med fordi de liker å følge ham.</p></div></li>
-      <li class="reveal"><span>7</span><div><b>Bruk publikummet du har</b><p>100 000+ følgere på TikTok er en motor som ikke koster noe.</p></div></li>
-      <li class="reveal" style="--d:.05s"><span>8</span><div><b>Riktige tall gir riktige beslutninger</b><p>Hver luke måles dagen etter, så neste luke kan justeres. Følgere, visninger og kommentarer sammenlignes med startpunktet.</p></div></li>
-      <li class="reveal" style="--d:.1s"><span>9</span><div><b>Det har fungert før</b><p>Da vi lanserte låten til Mufano, fikk fire TikTok-videoer over 863 000 organiske visninger og 9,1 % engasjement, over dobbelt så høyt som snittet.</p></div></li>
-    </ol>
-  </div>
-</section>
-
 <!-- KONTAKT -->
 <section class="contact" id="kontakt" aria-labelledby="kontakt-tittel">
   <div class="wrap">
@@ -1865,7 +1840,7 @@ document.addEventListener('click', () => requestAnimationFrame(railUpdate));
   const nav = document.getElementById('main-nav'); if (!nav) return;
   const SHORT = {};
   [...nav.querySelectorAll('a')].forEach(a => { SHORT[a.getAttribute('href').slice(1)] = a.textContent.trim(); });
-  const EXTRA = {hvorfor: 'Hvorfor det funker'};
+  const EXTRA = {};
   Object.assign(SHORT, EXTRA);
   Object.keys(EXTRA).forEach(id => { if (!document.getElementById(id)) return; const a = document.createElement('a'); a.href = '#' + id; a.className = 'nav-mob'; a.textContent = EXTRA[id]; nav.appendChild(a); });
   document.querySelectorAll('.sec-acc').forEach(root => {
