@@ -511,6 +511,7 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 @media (max-width:600px){.measure{grid-template-columns:1fr}}
 .mcard .big{display:block;font-family:var(--font-display);font-weight:600;font-size:clamp(30px,3vw,42px);line-height:1;color:var(--pink);margin-bottom:12px}
 .mcard .big small{display:block;margin-top:6px;font-size:.42em;color:var(--muted)}
+.lev-pris{border-color:var(--pink);background:linear-gradient(160deg,#2a0b0e,var(--bg-card) 70%)}
 .loop{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 .loop div{position:relative;padding:16px 18px;border-radius:999px;background:var(--bg-card);border:1px solid var(--line);text-align:center;font-family:var(--font-display);font-weight:600;font-size:15px}
 .loop div:last-child{background:var(--pink);border-color:var(--pink);color:#fff}
@@ -1113,6 +1114,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <a href="#giveaway">Giveaway</a>
       <a href="#maling">Måling</a>
       <a href="#start">Kom i gang</a>
+      <a href="#leveranse">Leveranse</a>
     </nav>
     <a class="hdr-cta" href="#kontakt">Ta kontakt</a>
   </div>
@@ -1548,6 +1550,24 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <li><b>Søk om Snap Star</b> når følgertallet og engasjementet har vokst.</li></ul></article>
     </div>
 
+  </div>
+</section>
+
+<!-- LEVERANSE -->
+<section class="section" id="leveranse" aria-labelledby="leveranse-tittel">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <div class="eyebrow reveal"><span class="dot"></span><span class="label">Leveranse</span></div>
+        <h2 class="display h-xl reveal" id="leveranse-tittel">Dette leverer Daniel</h2>
+      </div>
+      <p class="lead reveal">Alt innholdet til kalenderen, ferdig klippet og klart til å legges ut.</p>
+    </div>
+    <div class="measure">
+      <article class="card mcard reveal"><span class="big">10 videoer</span><h3 class="h-md">Luker til Spotlight og TikTok</h3><p>Én video per luke, fra 12. til 22. desember. Den samme videoen legges ut på Spotlight og TikTok.</p></article>
+      <article class="card mcard reveal" style="--d:.06s"><span class="big">10 videoer</span><h3 class="h-md">Dagens trekning</h3><p>Én video av hver trekning med lykkehjulet, til storyen dagen etter. Den siste viser Soundboks-vinneren 23. desember.</p></article>
+      <article class="card mcard lev-pris reveal" style="--d:.12s"><span class="big">3 500 kr</span><h3 class="h-md">Pris for alt</h3><p>Gjelder alle 20 videoene.</p></article>
+    </div>
   </div>
 </section>
 
