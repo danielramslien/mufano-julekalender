@@ -112,9 +112,9 @@ ul.dots li b{color:var(--text);font-weight:600}
 .orb{position:absolute;inset:0;border-radius:50%;isolation:isolate;background:radial-gradient(circle at 34% 29%,#ffd6da 0%,#ff9fa9 11%,#ff4f61 28%,#f0162c 50%,#d40015 68%,#a80011 86%,#6b000b 100%);box-shadow:0 0 80px 8px rgba(236,0,24,.32),inset -26px -34px 70px rgba(70,0,7,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.06em;font-family:var(--font-display);font-weight:600;color:#fff;font-size:clamp(26px,4.2vw,50px);line-height:.9;letter-spacing:-.01em}
 .orb::before{content:"";position:absolute;inset:-42%;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgba(236,0,24,.22) 0%,rgba(236,0,24,.08) 38%,rgba(236,0,24,0) 66%);pointer-events:none}
 .orb span:last-child{transform:rotate(180deg)}
-.orb-face{position:absolute;inset:8%;border-radius:50%;overflow:hidden;box-shadow:0 0 0 3px rgba(255,214,218,.55),inset 0 0 30px rgba(70,0,7,.5)}
-.orb-face img{width:100%;height:100%;object-fit:cover;display:block}
-.orb-face::after{content:"";position:absolute;inset:0;border-radius:50%;background:radial-gradient(ellipse 38% 26% at 32% 22%,rgba(255,255,255,.55),rgba(255,255,255,0) 70%),radial-gradient(circle at 50% 50%,rgba(0,0,0,0) 58%,rgba(70,0,7,.45) 100%);pointer-events:none}
+.orb-face{position:absolute;inset:9% 10% 11%;z-index:1}
+.orb-face img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 10px 18px rgba(60,0,6,.55))}
+.orb::after{content:"";position:absolute;inset:0;border-radius:50%;z-index:2;background:radial-gradient(ellipse 30% 20% at 30% 20%,rgba(255,255,255,.5),rgba(255,255,255,0) 70%);pointer-events:none}
 .float-chip{position:absolute;z-index:2;display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:24px;background:rgba(18,18,18,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--line-strong);box-shadow:0 14px 40px rgba(0,0,0,.5);font-size:13px;line-height:1.25;white-space:nowrap;animation:chip 6s ease-in-out infinite}
 .float-chip b{display:block;font-family:var(--font-display);font-size:17px;color:var(--pink-lt)}
 .float-chip .ico{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#000;flex:none}
