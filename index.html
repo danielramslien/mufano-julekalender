@@ -1140,6 +1140,10 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
 .ib-manus ol{margin:10px 0 0;padding-left:18px;display:grid;gap:8px}
 .ib-manus li{font-size:14px;line-height:1.5;color:var(--soft)}
 .ib-manus li b{color:var(--text)}
+.lev-me{display:flex;align-items:center;gap:clamp(16px,2vw,28px)}
+.lev-me .lead{margin:0}
+.lev-av{flex:none;width:clamp(96px,10vw,140px);aspect-ratio:1;border-radius:50%;background:var(--pink);overflow:hidden;box-shadow:0 0 40px rgba(236,0,24,.35)}
+.lev-av img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
 </style>
 </head>
 <body>
@@ -1609,7 +1613,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Leveranse</span></div>
         <h2 class="display h-xl reveal" id="leveranse-tittel">Dette leverer Daniel</h2>
       </div>
-      <p class="lead reveal">Alt innholdet til kalenderen, ferdig klippet og klart til å legges ut.</p>
+      <div class="lev-me reveal"><p class="lead">Alt innholdet til kalenderen, ferdig klippet og klart til å legges ut.</p><div class="lev-av"><img src="assets/img/daniel-hode.webp" width="400" height="400" alt="Daniel Ramslien"></div></div>
     </div>
     <div class="measure">
       <article class="card mcard reveal"><span class="big">10 videoer</span><h3 class="h-md">Luker til Spotlight og TikTok</h3><p>Én video per luke, fra 12. til 22. desember. Den samme videoen legges ut på Spotlight og TikTok.</p></article>
