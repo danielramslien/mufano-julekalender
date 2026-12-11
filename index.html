@@ -1140,12 +1140,14 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
 .ib-manus ol{margin:10px 0 0;padding-left:18px;display:grid;gap:8px}
 .ib-manus li{font-size:14px;line-height:1.5;color:var(--soft)}
 .ib-manus li b{color:var(--text)}
-.lev-me{display:flex;align-items:center;gap:clamp(16px,2vw,28px)}
-.lev-me .lead{margin:0}
-.lev-av{flex:none;width:clamp(110px,12vw,170px);aspect-ratio:1}
-.lev-av img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
 .lev-was{display:block;font-size:15px;font-weight:600;color:var(--muted);margin-bottom:6px;opacity:.6}
 .lev-was s{text-decoration-thickness:2px;text-decoration-color:var(--pink)}
+.lev-pris{overflow:visible}
+.lev-pris::after{display:none}
+.lev-av{position:absolute;right:24px;bottom:calc(100% - 1px);width:clamp(130px,11vw,170px);height:auto;pointer-events:none}
+.lev-grid{margin-top:clamp(120px,11vw,160px)}
+@media (max-width:980px){.lev-grid{margin-top:0}}
+@media (max-width:980px){.lev-pris{margin-top:150px}}
 </style>
 </head>
 <body>
@@ -1615,17 +1617,17 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Leveranse</span></div>
         <h2 class="display h-xl reveal" id="leveranse-tittel">Dette leverer Daniel</h2>
       </div>
-      <div class="lev-me reveal"><p class="lead">Alt innholdet til kalenderen, ferdig klippet og klart til å legges ut.</p><div class="lev-av"><img src="assets/img/daniel-hode.webp" width="480" height="480" alt="Daniel Ramslien"></div></div>
+      <p class="lead reveal">Alt innholdet til kalenderen, ferdig klippet og klart til å legges ut.</p>
     </div>
-    <div class="measure">
+    <div class="measure lev-grid">
       <article class="card mcard reveal"><span class="big">10 videoer</span><h3 class="h-md">Luker til Spotlight og TikTok</h3><p>Én video per luke, fra 12. til 22. desember. Den samme videoen legges ut på Spotlight og TikTok.</p></article>
       <article class="card mcard reveal" style="--d:.06s"><span class="big">10 videoer</span><h3 class="h-md">Dagens trekning</h3><p>Én video av hver trekning med lykkehjulet, til storyen dagen etter. Den siste viser Soundboks-vinneren 23. desember.</p></article>
-      <article class="card mcard lev-pris reveal" style="--d:.12s"><span class="lev-was">Vanlig pris for andre kunder <s>12 000 kr</s></span><span class="big">4 000 kr</span><h3 class="h-md">Pris for alt</h3><p>Eks. mva. Gjelder alle 20 videoene. Mufano sparer 8 000 kr.</p></article>
+      <article class="card mcard lev-pris reveal" style="--d:.12s"><img class="lev-av" src="assets/img/daniel-hode.webp" width="480" height="480" alt="Daniel Ramslien"><span class="lev-was">Vanlig pris for andre kunder <s>12 000 kr</s></span><span class="big">4 000 kr</span><h3 class="h-md">Pris for alt</h3><p>Eks. mva. Gjelder alle 20 videoene. Mufano sparer 8 000 kr.</p></article>
     </div>
     <div class="sub reveal"><h3>Tidsbruk</h3></div>
     <div class="measure budget">
-      <article class="card mcard reveal"><span class="big">15 til 18 timer</span><h3 class="h-md">Innspilling og klipping</h3><p>5 til 8 timer innspilling, der Daniel og Mufano filmer alt innholdet til lukene sammen før 18. desember. Deretter 10 timer klipping, der Daniel gjør alle videoene ferdige.</p></article>
-      <article class="card mcard reveal" style="--d:.06s"><span class="big">30 min til 1 time</span><h3 class="h-md">Hver kveld</h3><p>Daniel oppdaterer regnearket med loddene og lager trekningsstoryen med lykkehjulet.</p></article>
+      <article class="card mcard reveal"><span class="big">15 til 18 timer</span><h3 class="h-md">Totalt</h3><p>Alt arbeidet er med her: Innspilling, klipping og trekningene hver kveld. Daniel og Mufano filmer alt innholdet til lukene sammen før 18. desember.</p></article>
+      <article class="card mcard reveal" style="--d:.06s"><span class="big">30 min til 1 time</span><h3 class="h-md">Hver kveld</h3><p>Daniel oppdaterer regnearket med loddene og lager trekningsstoryen med lykkehjulet. Denne tiden er med i de 15 til 18 timene.</p></article>
     </div>
   </div>
 </section>
