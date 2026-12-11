@@ -714,6 +714,13 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 .ib dd.ib-hook{font-weight:700;color:var(--pink-lt);font-size:15.5px}
 .ib dd.ib-cap{padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.04);border:1px dashed rgba(255,255,255,.14);color:#e9e9e9}
 /* Humor eller verdi */
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+@media (max-width:760px){.opts{grid-template-columns:1fr}}
+.opt-steps{margin:12px 0 14px;padding-left:22px;display:grid;gap:6px;font-weight:600}
+.opt-pro,.opt-con{margin:0 0 6px;font-size:14.5px;line-height:1.5;color:var(--soft);padding-left:24px;position:relative}
+.opt-pro::before,.opt-con::before{position:absolute;left:0;top:0;font-weight:800}
+.opt-pro::before{content:"+";color:#5fd38a}
+.opt-con::before{content:"−";color:#ff8a8a}
 .hv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.4vw,18px)}
 .hv-step{padding:clamp(20px,2.2vw,26px);border-radius:24px;border:1px solid var(--line);background:var(--bg-card)}
 .hv-step span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--pink);color:#fff;font-weight:800;margin-bottom:12px}
@@ -1302,13 +1309,19 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <div class="stat"><span class="stat-num">23.12</span><span class="stat-label">kunngjøres Soundboks-vinneren i storyen</span></div>
     </div>
 
-    <div class="sub reveal"><h3>Slik er man med</h3></div>
-    <div class="hv reveal">
-      <div class="hv-step"><span>1</span><b>Følg Mufano på Snapchat</b><p>Fra lenken i TikTok-bioen eller Snapcoden i TikTok-videoene. Ny luke hver morgen, og den stenger kl. 21.</p></div>
-      <div class="hv-step"><span>2</span><b>Tagg en venn</b><p>Tagg en venn i kommentaren på dagens Spotlight-video. Dagens premie står i den gule tekstboksen.</p></div>
-      <div class="hv-step"><span>3</span><b>Kommenter brukernavnet ditt</b><p>Skriv Snapchat-brukernavnet ditt i samme kommentar før kl. 21, så vi kan kontakte deg hvis du blir trukket i storyen. Det gir ett lodd per dag.</p></div>
+    <div class="sub reveal"><h3>Slik er man med: To alternativer</h3></div>
+    <p class="pins-lead reveal">Den samme videoen legges ut på TikTok og Spotlight hver morgen, og i storyen. På TikTok bes folk tagge en venn eller to, så videoen når flere. Mufano velger hvordan folk melder seg på.</p>
+    <div class="opts">
+      <article class="card opt reveal"><span class="k">Alternativ 1</span><h3 class="h-md">Svar på storyen</h3>
+        <ol class="opt-steps"><li>Følg Mufano på Snapchat</li><li>Svar på dagens story før kl. 21</li></ol>
+        <p class="opt-pro">Mufano ser brukernavnet med en gang, og vinneren kontaktes rett i chatten.</p>
+        <p class="opt-con">Mange meldinger i innboksen. Skjermopptaket tas av story-svarene.</p></article>
+      <article class="card opt reveal" style="--d:.06s"><span class="k">Alternativ 2</span><h3 class="h-md">Kommenter på Spotlight</h3>
+        <ol class="opt-steps"><li>Følg Mufano på Snapchat</li><li>Kommenter brukernavnet ditt på dagens Spotlight-video før kl. 21</li></ol>
+        <p class="opt-pro">Mange kommentarer får videoen til å nå flere på Spotlight.</p>
+        <p class="opt-con">Mufano må godkjenne kommentarene, og det kan virke rart å skrive brukernavnet sitt.</p></article>
     </div>
-    <p class="obj-note reveal">Det er gratis å være med, og ingen må kjøpe noe. Ett lodd per brukernavn per dag gjør at ingen kan samle lodd med falske kontoer eller mange kommentarer. Dagens vinner trekkes med lykkehjulet i storyen dagen etter, og Soundboks-vinneren trekkes blant alle lodd fra hele kalenderen og kunngjøres 23. desember.</p>
+    <p class="obj-note reveal">Det er gratis å være med, og ingen må kjøpe noe. Ett lodd per brukernavn per dag gjør at ingen kan samle lodd med falske kontoer eller mange svar. Dagens vinner trekkes med lykkehjulet i storyen dagen etter, og Soundboks-vinneren trekkes blant alle lodd fra hele kalenderen og kunngjøres 23. desember.</p>
 
     <div class="sub reveal"><h3>Tre typer luker</h3></div>
     <p class="pins-lead reveal">Alle lukene hører til én av tre typer, og de samme typene blir fremhevede stories etter jul. Da har profilen allerede innhold når kalenderen er over.</p>
