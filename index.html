@@ -1145,8 +1145,9 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
 .lev-pris{overflow:visible}
 .lev-pris::after{display:none}
 .lev-av{position:absolute;right:24px;bottom:calc(100% - 1px);width:clamp(130px,11vw,170px);height:auto;pointer-events:none}
-.lev-grid{margin-top:clamp(120px,11vw,160px)}
+.lev-grid{grid-template-columns:repeat(2,1fr);margin-top:clamp(120px,11vw,160px)}
 @media (max-width:980px){.lev-grid{margin-top:0}}
+@media (max-width:600px){.lev-grid{grid-template-columns:1fr}}
 @media (max-width:980px){.lev-pris{margin-top:150px}}
 </style>
 </head>
@@ -1620,9 +1621,10 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <p class="lead reveal">Daniel filmer, klipper og har kontroll på trekningene. Mufano blir filmet og tar et sakte skjermopptak av story-svarene hver kveld.</p>
     </div>
     <div class="measure lev-grid">
-      <article class="card mcard reveal"><span class="big">10 videoer</span><h3 class="h-md">Luker til Spotlight og TikTok</h3><p>Én video per luke, fra 12. til 22. desember. Den samme videoen legges ut på Spotlight og TikTok kl. 10.</p></article>
-      <article class="card mcard reveal" style="--d:.06s"><span class="big">10 videoer</span><h3 class="h-md">Dagens trekning</h3><p>Én video av hver trekning med lykkehjulet, til storyen dagen etter. Den siste viser Soundboks-vinneren 23. desember.</p></article>
-      <article class="card mcard lev-pris reveal" style="--d:.12s"><img class="lev-av" src="assets/img/daniel-hode.webp" width="480" height="480" alt="Daniel Ramslien"><span class="lev-was">Vanlig pris for andre kunder <s>12 000 kr</s></span><span class="big">4 000 kr</span><h3 class="h-md">Pris for alt</h3><p>Eks. mva. Gjelder alle 20 videoene. Mufano sparer 8 000 kr.</p></article>
+      <article class="card mcard reveal"><span class="big">20 videoer</span><h3 class="h-md">10 luker og 10 trekninger</h3><ul class="dots">
+        <li>10 luker til Spotlight og TikTok, én per dag fra 12. til 22. desember. Legges ut kl. 10.</li>
+        <li>10 trekningsvideoer med lykkehjulet, til storyen dagen etter. Den siste viser Soundboks-vinneren 23. desember.</li></ul></article>
+      <article class="card mcard lev-pris reveal" style="--d:.06s"><img class="lev-av" src="assets/img/daniel-hode.webp" width="480" height="480" alt="Daniel Ramslien"><span class="lev-was">Vanlig pris for andre kunder <s>12 000 kr</s></span><span class="big">4 000 kr</span><h3 class="h-md">Pris for alt</h3><p>Eks. mva. Gjelder alle 20 videoene. Mufano sparer 8 000 kr.</p></article>
     </div>
     <div class="sub reveal"><h3>Hvem gjør hva</h3></div>
     <div class="measure budget">
