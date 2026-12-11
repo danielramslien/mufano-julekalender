@@ -732,6 +732,9 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 /* Humor eller verdi */
 .opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
 @media (max-width:760px){.opts{grid-template-columns:1fr}}
+.opts3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:980px){.opts3{grid-template-columns:1fr}}
+.opt-rec{border-color:var(--pink)}
 .opt-steps{margin:12px 0 14px;padding-left:22px;display:grid;gap:6px;font-weight:600}
 .opt-pro,.opt-con{margin:0 0 6px;font-size:14.5px;line-height:1.5;color:var(--soft);padding-left:24px;position:relative}
 .opt-pro::before,.opt-con::before{position:absolute;left:0;top:0;font-weight:800}
@@ -1357,15 +1360,21 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <div class="hv-step"><span>3</span><b>Svar på dagens luke i storyen</b><p>Luken åpner kl. 10. Svar på Snap-storyen før kl. 21 samme dag for å bli med i trekningen. Et emoji holder. Det gir ett lodd per dag.</p></div>
     </div>
 
-    <div class="sub reveal"><h3>Hvorfor svar på storyen, og ikke kommentarer</h3></div>
-    <div class="opts">
-      <article class="card opt reveal"><span class="k">Kommentarer på Spotlight</span><h3 class="h-md">Vanskelig å trekke fra</h3>
-        <p class="opt-con">Brukernavnet lagres ikke i kommentaren. Den viser bare visningsnavnet, så folk måtte skrevet brukernavnet sitt selv. Det virker rart, og mange skriver feil.</p>
+    <div class="sub reveal"><h3>Tre måter å trekke vinneren på</h3></div>
+    <div class="opts opts3">
+      <article class="card opt reveal"><span class="k">1. Kommentar på Spotlight</span><h3 class="h-md">Vanskelig å trekke fra</h3>
+        <p class="opt-pro">Enklest for folk, siden de slipper et ekstra steg.</p>
+        <p class="opt-con">Brukernavnet lagres ikke i kommentaren. Den viser bare visningsnavnet, så folk måtte skrevet brukernavnet sitt selv.</p>
         <p class="opt-con">Kommentarfeltet fylles fort med spam og kopier, og Mufano må godkjenne hver kommentar før andre ser den.</p></article>
-      <article class="card opt reveal" style="--d:.06s"><span class="k">Svar på storyen</span><h3 class="h-md">Enkelt å trekke fra</h3>
+      <article class="card opt opt-rec reveal" style="--d:.06s"><span class="k">2. Svar på storyen · Anbefalt</span><h3 class="h-md">Enkelt å trekke fra</h3>
         <p class="opt-pro">Svaret kommer som en melding til Mufano, med brukernavnet til den som svarte. Ingen trenger å skrive det selv.</p>
         <p class="opt-pro">Alle som har svart samme dag, er med i dagens trekning. Alle svar fra hele kalenderen er med i trekningen av Soundboksen.</p>
-        <p class="opt-pro">Vinneren kontaktes i den samme chatten. Da kan ingen andre late som de er Mufano.</p></article>
+        <p class="opt-pro">Vinneren kontaktes i den samme chatten. Da kan ingen andre late som de er Mufano.</p>
+        <p class="opt-con">Mufano må ta et sakte skjermopptak av svarene hver kveld.</p></article>
+      <article class="card opt reveal" style="--d:.12s"><span class="k">3. Google Skjema i Snap-bioen</span><h3 class="h-md">Enkel trekning, færre blir med</h3>
+        <p class="opt-pro">Alle brukernavn havner rett i et regneark, og trekningen blir enkel.</p>
+        <p class="opt-con">Folk må ut av Snapchat for å være med. Hvert ekstra steg gjør at færre blir med.</p>
+        <p class="opt-con">Brukernavn kan bli skrevet feil, og vi ser ikke om de faktisk følger Mufano.</p></article>
     </div>
     <article class="card reveal" style="margin-top:clamp(14px,1.6vw,22px)"><span class="k">Ingen automatisk trekning</span><h3 class="h-md">Snapchat har ingen giveaway-picker</h3><p>Instagram og TikTok har verktøy som henter kommentarene og trekker en vinner automatisk. Snapchat er en lukket plattform: Andre apper får ikke lese kommentarer eller svar på stories, heller ikke for bedriftskontoer. Derfor gjøres det for hånd. Mufano tar et sakte skjermopptak av story-svarene kl. 21, Daniel fører brukernavnene i regnearket, og vinneren trekkes med lykkehjulet.</p></article>
     <p class="obj-note reveal">Det er gratis å være med, og ingen må kjøpe noe. Ett lodd per brukernavn per dag gjør at ingen kan samle lodd med falske kontoer eller mange svar. Dagens vinner trekkes med lykkehjulet i storyen dagen etter, og Soundboks-vinneren trekkes blant alle lodd fra hele kalenderen og kunngjøres 23. desember.</p>
