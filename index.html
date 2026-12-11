@@ -448,11 +448,14 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 @media (max-width:640px){.aud{grid-template-columns:1fr}}
 
 /* Profil før og etter */
-.profiles{display:grid;grid-template-columns:minmax(0,1fr);max-width:640px;gap:clamp(14px,1.6vw,22px)}
+.profiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:clamp(14px,1.6vw,22px)}
 .prof{border-radius:40px;border:1px solid var(--line);background:var(--bg-raised);padding:clamp(20px,2.4vw,30px)}
 .prof.new{border-color:var(--pink-line);background:radial-gradient(circle at 0% 0%,rgba(236,0,24,.16),rgba(236,0,24,0) 50%),var(--bg-raised)}
 .prof-label{display:inline-block;font-family:var(--font-display);font-weight:600;font-size:14px;padding:5px 14px;border-radius:999px;margin-bottom:20px;background:#2a2a2a;color:var(--soft)}
 .prof.new .prof-label{background:var(--pink);color:#fff}
+.prof.tt .prof-label{background:#fff;color:#111}
+.prof.tt .prof-av{background:#111;border:2px solid var(--cyan)}
+.prof.tt .sp-n{background:#111;color:var(--cyan)}
 .prof-top{display:flex;gap:16px;align-items:center;margin-bottom:14px}
 .prof-av{flex:none;width:72px;height:72px;border-radius:50%;background:var(--pink);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:var(--font-display);font-weight:600;font-size:8.5px;line-height:1.05}
 .prof-av span:last-child{transform:rotate(180deg)}
@@ -1226,11 +1229,18 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <div class="sec-head">
       <div>
         <div class="eyebrow reveal"><span class="dot"></span><span class="label">Profil</span></div>
-        <h2 class="display h-xl reveal" id="profil-tittel">Profilen på Snapchat</h2>
+        <h2 class="display h-xl reveal" id="profil-tittel">To profiler som peker samme vei</h2>
       </div>
     </div>
     <div class="profiles">
-      <article class="prof new reveal">
+      <article class="prof tt reveal">
+        <span class="prof-label">TikTok</span>
+        <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">Mufano</div><div class="prof-stats">100 000+ følgere</div></div></div>
+        <p class="prof-bio">Premie hver dag på Snapchat til 22.12 🎁 Vinn en Soundboks 👇</p>
+        <span class="prof-link">👻 Legg meg til på Snapchat</span>
+        <div class="prof-sp"><span class="prof-sp-h">Videoer</span><div class="sp-grid" role="img" aria-label="Plassholdere for de ti TikTok-videoene, med dagens premie"><div class="sp-tile"><img src="assets/img/mini/caps-rosa.webp" alt="" loading="lazy"><span class="sp-n">Luke 1</span><span class="sp-p">Caps</span></div><div class="sp-tile"><img src="assets/img/mini/caps-svart.webp" alt="" loading="lazy"><span class="sp-n">Luke 2</span><span class="sp-p">Caps</span></div><div class="sp-tile"><img src="assets/img/mini/caps-hvit.webp" alt="" loading="lazy"><span class="sp-n">Luke 3</span><span class="sp-p">Caps</span></div><div class="sp-tile"><img src="assets/img/mini/genser-gra.webp" alt="" loading="lazy"><span class="sp-n">Luke 4</span><span class="sp-p">Genser</span></div><div class="sp-tile"><img src="assets/img/mini/caps-svart.webp" alt="" loading="lazy"><span class="sp-n">Luke 5</span><span class="sp-p">10 caps</span></div><div class="sp-tile"><img src="assets/img/mini/genser-svart.webp" alt="" loading="lazy"><span class="sp-n">Luke 6</span><span class="sp-p">Genser</span></div><div class="sp-tile"><img src="assets/img/mini/caps-rosa.webp" alt="" loading="lazy"><span class="sp-n">Luke 7</span><span class="sp-p">10 caps</span></div><div class="sp-tile"><img src="assets/img/mini/hoodie-brun.webp" alt="" loading="lazy"><span class="sp-n">Luke 8</span><span class="sp-p">Hettegenser</span></div><div class="sp-tile"><img src="assets/img/mini/hoodie-brun.webp" alt="" loading="lazy"><span class="sp-n">Luke 9</span><span class="sp-p">Hettegenser</span></div><div class="sp-tile"><img src="assets/img/mini/soundboks-skraa.webp" alt="" loading="lazy"><span class="sp-n">Luke 10</span><span class="sp-p">Soundboks</span></div></div><small class="prof-sp-note">Den samme videoen legges ut på TikTok og Spotlight. TikTok sender folk videre til Snapchat.</small></div>
+      </article>
+      <article class="prof new reveal" style="--d:.08s">
         <span class="prof-label">Snapchat</span>
         <div class="prof-top"><div class="prof-av" aria-hidden="true"><span>MUFANO</span><span>JUL 2026</span></div><div><div class="prof-name">Mufano</div><div class="prof-stats">Offentlig profil</div></div></div>
         <p class="prof-bio">Ny luke hver morgen fra 12. til 22. desember 🎄 Svar på storyen min før kl. 21, så er du med. Vinn en Soundboks 🎁</p>
