@@ -765,7 +765,7 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 .cal-row{display:grid;grid-template-columns:.8fr 1fr 2fr 1fr .8fr 1fr;gap:12px;padding:10px 4px;border-top:1px solid var(--line);align-items:center;color:var(--soft)}
 .cal-head{border-top:0;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .st{font-style:normal;font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px;white-space:nowrap}
-.st.pub{background:var(--pink);color:#fff}.st.cut{background:var(--pink-soft);color:var(--pink-lt)}.st.rec{background:rgba(255,255,255,.1);color:#fff}.st.idea{border:1px dashed rgba(255,255,255,.25);color:var(--soft)}
+.st.pub{background:var(--pink);color:#fff}.st.cut{background:var(--pink-soft);color:var(--pink-lt)}.st.rec{background:rgba(255,255,255,.1);color:#fff}.st.done,.ib-tag.fdone{background:rgba(60,200,120,.16);color:#6fe3a0;border:1px solid rgba(60,200,120,.4)}.st.idea{border:1px dashed rgba(255,255,255,.25);color:var(--soft)}
 @media(max-width:1000px){.cal{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:860px){.ib-grid,.hv{grid-template-columns:1fr}.cal{grid-template-columns:repeat(2,minmax(0,1fr))}.cal-day{min-height:0}.cal-row{grid-template-columns:1fr 1fr}.cal-head{display:none}.mix-bar{height:auto}.mix-bar i{padding:8px}}
 /* Telefoner: rosa tekstboks uten blur */
@@ -1419,7 +1419,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
             <p class="mn-opt">På skjermen: «Vinneren under 18 må ha foreldre til å godkjenne.»</p>
             <p class="mn-opt">I bildet: Viser premiene, Soundboksen til slutt. «I dag: 4 caps.»</p></div>
           <div class="mn-s"><b>Outro</b><p>«Lykke til. Vi ses. God jul.»</p></div></div></details></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-2"><div class="ib-top"><span class="ib-n">Luke 2</span><span class="k">Med følgerne</span><span class="ib-tag h">13. des.</span></div><h3 class="h-md">Santa Lucia</h3><dl>
+      <article class="ib reveal" style="--d:.06s" id="ide-2"><div class="ib-top"><span class="ib-n">Luke 2</span><span class="k">Med følgerne</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag h">13. des.</span></div><h3 class="h-md">Santa Lucia</h3><dl>
         <dt>Premie</dt><dd>4 caps, 2 på hver plattform</dd>
         <dt>Hook</dt><dd class="ib-hook">«Lucia kom med caps i år»</dd>
         <dt>Snapchat</dt><dd>Lucia-tog med lys og sang, men alle har Mufano-caps på hodet.</dd>
@@ -1593,7 +1593,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <div class="cal-table" role="table" aria-label="Eksempel på kalenderen i regnearket">
         <div class="cal-row cal-head" role="row"><span role="columnheader">Dato</span><span role="columnheader">Luke</span><span role="columnheader">Premie</span><span role="columnheader">TikTok-video</span><span role="columnheader">Status</span><span role="columnheader">Neste dag</span></div>
         <div class="cal-row" role="row"><span role="cell">Lør 12.12</span><span role="cell">Luke 1: Nio Café</span><span role="cell">4 caps</span><span role="cell">«10 dager med giveaways»</span><span role="cell"><i class="st pub">Publisert</i></span><span role="cell">Visninger, kommentarer og nye følgere</span></div>
-        <div class="cal-row" role="row"><span role="cell">Søn 13.12</span><span role="cell">Luke 2: Santa Lucia</span><span role="cell">4 caps</span><span role="cell">«Lucia kom med caps»</span><span role="cell"><i class="st cut">Klippet</i></span><span role="cell">Fylles inn</span></div>
+        <div class="cal-row" role="row"><span role="cell">Søn 13.12</span><span role="cell">Luke 2: Santa Lucia</span><span role="cell">4 caps</span><span role="cell">«Lucia kom med caps»</span><span role="cell"><i class="st done">✓ Filmet</i></span><span role="cell">Fylles inn</span></div>
         <div class="cal-row" role="row"><span role="cell">Man 14.12</span><span role="cell">Luke 3: Stortingets juletre</span><span role="cell">4 caps</span><span role="cell">«Under dette treet ligger det caps»</span><span role="cell"><i class="st idea">Idé</i></span><span role="cell">Fylles inn</span></div>
       </div>
     </div>
@@ -1696,7 +1696,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>10. til 11.12</b>Klar til start</span>
         <span role="cell" data-d="Snapchat"><span class="pl-c pin-c"><b>Offentlig profil</b>Bio og Snapcode</span></span>
         <span role="cell" data-d="TikTok"><span class="pl-c pin-c"><b>Bio og lenke</b>Lenke til Snapchat og festet video om kalenderen</span></span>
-        <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 1 i dag</b>Luke 1 til 3: Nio Café, Santa Lucia og Stortinget</span></span>
+        <span role="cell" data-d="Opptak"><span class="pl-c pin-c"><b>Opptak 1 i dag</b>Luke 1 til 3: Nio Café, Santa Lucia (✓ filmet) og Stortinget</span></span>
         <span class="pl-ad" role="cell" data-d="Følges opp">Antall følgere på Snapchat noteres, så vi har et startpunkt.</span></div>
       <div class="plan-row" role="row"><span class="pl-wk" role="cell"><b>12. til 15.12</b>Kalenderen åpner</span>
         <span role="cell" data-d="Snapchat"><a class="pl-c" href="#ide-1"><b>Luke 1</b>Nio Café</a></span>
