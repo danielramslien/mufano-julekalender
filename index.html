@@ -1360,7 +1360,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
       </div>
       <p class="lead reveal">Lukene skal være gøy å se, også for dem som ikke vinner. Hver luke viser dagens premie, og giveawayen går på både TikTok og Snapchat.</p>
     </div>
-    <div class="sub reveal"><h3>Lukene: Spotlight-videoen og TikTok-videoen</h3></div>
+    <div class="sub reveal" data-open><h3>Lukene / video-ideer</h3></div>
     <p class="pins-lead reveal">Ferdige oppskrifter Daniel filmer Mufano etter. Hver luke er én video med dagens premie, som legges ut på Spotlight og TikTok. Folk blir med ved å følge Mufano på Snap og TikTok, kommentere og tagge vennene sine. Hver luke har et manus etter samme oppskrift.</p>
     <div class="hooks reveal"><span>Hooks til introen</span><b>Drikke julebrus</b><b>Synge</b><b>Skrike</b><b>Gå jul rundt juletreet</b><b>Si noe morsomt</b></div>
     <div class="ib-grid collapsed" id="ib-grid">
@@ -2056,7 +2056,7 @@ addEventListener('scroll', railUpdate, {passive:true}); addEventListener('resize
     });
   }
   groups.forEach(sub => {
-    set(sub, false);
+    set(sub, sub.hasAttribute('data-open'));
     sub.addEventListener('click', () => { if (mq.matches) set(sub, !sub.classList.contains('open')); });
     sub.addEventListener('keydown', e => { if (mq.matches && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); set(sub, !sub.classList.contains('open')); } });
   });
