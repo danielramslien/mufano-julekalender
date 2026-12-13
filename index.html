@@ -2181,6 +2181,7 @@ document.addEventListener('click', () => requestAnimationFrame(railUpdate));
     if (!sub._items) return;
     const last = sub._items[sub._items.length - 1], b = make('sub-close', 'Lukk');
     last.after(b); sub._items.push(b); b._acc = sub;
+    const sr = last._secRoot; if (sr && sr._secItems) { b._secRoot = sr; sr._secItems.push(b); if (!sr.classList.contains('sec-open')) b.classList.add('sec-shut'); }
     if (!sub.classList.contains('open')) b.classList.add('acc-shut');
     b.addEventListener('click', () => { sub.click(); jumpTo(sub); });
   });
