@@ -767,7 +767,7 @@ footer{padding:40px 0 30px;text-align:center;font-size:13px;color:var(--faint)}
 .cal-head{border-top:0;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .st{font-style:normal;font-size:12px;font-weight:700;padding:4px 9px;border-radius:999px;white-space:nowrap}
 .ib-reserve{margin:22px 0 0;padding:18px 20px;border:1px dashed rgba(255,255,255,.22);border-radius:16px;color:var(--soft)}.ib-reserve>b{color:#fff;display:block;margin-bottom:8px}.ib-reserve ul{margin:0;padding-left:18px}.ib-reserve li{margin:4px 0}.ib-reserve li b{color:#fff}
-.ib-vid{margin:12px 0 14px;display:flex;flex-direction:column;align-items:flex-start;gap:8px}.ib-vid video{width:100%;max-width:260px;aspect-ratio:9/16;border-radius:14px;background:#000;display:block;object-fit:cover}.ib-dl{font-size:.85rem;color:var(--soft);text-decoration:underline}
+.ib-vid{margin:12px 0 14px}.ib-thumb{position:relative;display:block;width:120px;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#000;box-shadow:0 4px 14px rgba(0,0,0,.35);transition:transform .2s}.ib-thumb:hover,.ib-thumb:focus-visible{transform:scale(1.04)}.ib-thumb img{width:100%;height:100%;object-fit:cover;display:block}.ib-play{position:absolute;left:50%;top:50%;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;background:rgba(0,0,0,.6)}.ib-play::after{content:"";position:absolute;left:15px;top:11px;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent #fff}
 .st.pub{background:var(--pink);color:#fff}.st.cut{background:var(--pink-soft);color:var(--pink-lt)}.st.rec{background:rgba(255,255,255,.1);color:#fff}.st.done,.ib-tag.fdone{background:rgba(60,200,120,.16);color:#6fe3a0;border:1px solid rgba(60,200,120,.4)}.st.idea{border:1px dashed rgba(255,255,255,.25);color:var(--soft)}
 @media(max-width:1000px){.cal{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:860px){.ib-grid,.hv{grid-template-columns:1fr}.cal{grid-template-columns:repeat(2,minmax(0,1fr))}.cal-day{min-height:0}.cal-row{grid-template-columns:1fr 1fr}.cal-head{display:none}.mix-bar{height:auto}.mix-bar i{padding:8px}}
@@ -1366,7 +1366,7 @@ html::-webkit-scrollbar,body::-webkit-scrollbar{display:none;width:0;height:0}
     <p class="pins-lead reveal">Ferdige oppskrifter Daniel filmer Mufano etter. Hver luke er én video med dagens premie, som legges ut på Spotlight og TikTok. Folk blir med ved å følge Mufano på Snap og TikTok, kommentere og tagge vennene sine. Hver luke har et manus etter samme oppskrift.</p>
     <div class="hooks reveal"><span>Hooks til introen</span><b>Drikke julebrus</b><b>Synge</b><b>Skrike</b><b>Gå jul rundt juletreet</b><b>Si noe morsomt</b></div>
     <div class="ib-grid collapsed" id="ib-grid">
-      <article class="ib reveal" id="ide-1"><div class="ib-top"><span class="ib-n">Luke 1</span><span class="k">Julekalender</span><span class="ib-tag fdone">✓ Publisert</span><span class="ib-tag v">12. des.</span></div><h3 class="h-md">Nio Café</h3><div class="ib-vid"><video controls playsinline preload="none" poster="assets/video/luke1.webp" src="assets/video/luke1.mp4"></video><a class="ib-dl" href="assets/video/luke1.mp4" download>Last ned video</a></div><dl>
+      <article class="ib reveal" id="ide-1"><div class="ib-top"><span class="ib-n">Luke 1</span><span class="k">Julekalender</span><span class="ib-tag fdone">✓ Publisert</span><span class="ib-tag v">12. des.</span></div><h3 class="h-md">Nio Café</h3><div class="ib-vid"><a class="ib-thumb" href="assets/video/luke1.mp4" target="_blank" rel="noopener" aria-label="Se video for luke 1"><img src="assets/video/luke1.webp" alt="Cover for luke 1" loading="lazy"><span class="ib-play" aria-hidden="true"></span></a></div><dl>
         <dt>Premie</dt><dd>4 Isebjørn-caps: 3 på Snap og 1 på TikTok</dd>
         <dt>Hook</dt><dd class="ib-hook">«10 dager med giveaways starter nå»</dd>
         <dt>Snapchat</dt><dd>Mufano på Nio Café viser alle premiene over en kopp kakao, med Soundboksen til slutt, og forklarer hvordan man er med.</dd>
@@ -1393,7 +1393,7 @@ Hovedpremien er en Soundboks Rider, som trekkes 22. desember 🔊
             <p class="mn-opt">På skjermen: «Vinnere under 18 må ha godkjenning fra foresatte.»</p>
             <p class="mn-opt">I bildet: Viser premiene, Soundboksen til slutt. «I dag: 4 caps.»</p></div>
           <div class="mn-s"><b>Outro</b><p>«Lykke til, vi ses. God jul!»</p></div></div></details></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-2"><div class="ib-top"><span class="ib-n">Luke 2</span><span class="k">Med følgerne</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag h">13. des.</span></div><h3 class="h-md">Santa Lucia</h3><div class="ib-vid"><video controls playsinline preload="none" poster="assets/video/luke2.webp" src="assets/video/luke2.mp4"></video><a class="ib-dl" href="assets/video/luke2.mp4" download>Last ned video</a></div><dl>
+      <article class="ib reveal" style="--d:.06s" id="ide-2"><div class="ib-top"><span class="ib-n">Luke 2</span><span class="k">Med følgerne</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag h">13. des.</span></div><h3 class="h-md">Santa Lucia</h3><div class="ib-vid"><a class="ib-thumb" href="assets/video/luke2.mp4" target="_blank" rel="noopener" aria-label="Se video for luke 2"><img src="assets/video/luke2.webp" alt="Cover for luke 2" loading="lazy"><span class="ib-play" aria-hidden="true"></span></a></div><dl>
         <dt>Premie</dt><dd>Snap: 2 caps og crewneck. TikTok: 2 caps</dd>
         <dt>Hook</dt><dd class="ib-hook">«Lucia kom med caps i år»</dd>
         <dt>Snapchat</dt><dd>Mufano synger Santa Lucia med lys i hånden foran pariserhjulet, og viser 4 hvite Isebjørn-caps og en crewneck.</dd>
@@ -1420,7 +1420,7 @@ Hovedpremien er en Soundboks Rider, som trekkes 22. desember 🔊
             <p class="mn-opt">På skjermen: «Vinnere under 18 må ha godkjenning fra foresatte.»</p>
             <p class="mn-opt">I bildet: Mufano synger med. «4 caps og crewneck i dag.»</p></div>
           <div class="mn-s"><b>Outro</b><p>«Lykke til, vi ses. God jul!»</p></div></div></details></article>
-      <article class="ib reveal" id="ide-3"><div class="ib-top"><span class="ib-n">Luke 3</span><span class="k">Med følgerne</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag h">14. des.</span></div><h3 class="h-md">Isbjørn på Norway-butikken</h3><div class="ib-vid"><video controls playsinline preload="none" poster="assets/video/luke3.webp" src="assets/video/luke3.mp4"></video><a class="ib-dl" href="assets/video/luke3.mp4" download>Last ned video</a></div><dl>
+      <article class="ib reveal" id="ide-3"><div class="ib-top"><span class="ib-n">Luke 3</span><span class="k">Med følgerne</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag h">14. des.</span></div><h3 class="h-md">Isbjørn på Norway-butikken</h3><div class="ib-vid"><a class="ib-thumb" href="assets/video/luke3.mp4" target="_blank" rel="noopener" aria-label="Se video for luke 3"><img src="assets/video/luke3.webp" alt="Cover for luke 3" loading="lazy"><span class="ib-play" aria-hidden="true"></span></a></div><dl>
         <dt>Premie</dt><dd>Snap: 2 caps, svart og rosa. TikTok: Det samme</dd>
         <dt>Hook</dt><dd class="ib-hook">«Denne ønsker jeg til jul»</dd>
         <dt>Snapchat</dt><dd>Mufano i nissedrakt blant isbjørnene i Norway-butikken. Han viser 2 svarte og 2 rosa Isebjørn-caps, og avslutter med en Siuuu.</dd>
@@ -1447,7 +1447,7 @@ Hovedpremien er en Soundboks Rider, som trekkes 22. desember 🔊
             <p class="mn-opt">På skjermen: «Vinnere under 18 må ha godkjenning fra foresatte.»</p>
             <p class="mn-opt">I bildet: Står mellom isbjørnene og viser capsene. «To svarte og to rosa caps.»</p></div>
           <div class="mn-s"><b>Outro</b><p>«Lykke til, vi ses. God jul!»</p></div></div></details></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-4"><div class="ib-top"><span class="ib-n">Luke 4</span><span class="k">Ute i byen</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag d">15. des.</span></div><h3 class="h-md">Juletreet</h3><dl>
+      <article class="ib reveal" style="--d:.06s" id="ide-4"><div class="ib-top"><span class="ib-n">Luke 4</span><span class="k">Ute i byen</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag d">15. des.</span></div><h3 class="h-md">Juletreet</h3><div class="ib-vid"><a class="ib-thumb" href="assets/video/luke4.mp4" target="_blank" rel="noopener" aria-label="Se video for luke 4"><img src="assets/video/luke4.webp" alt="Cover for luke 4" loading="lazy"><span class="ib-play" aria-hidden="true"></span></a></div><dl>
         <dt>Premie</dt><dd>2 crewnecks, 1 til hver av 2 vinnere</dd>
         <dt>Hook</dt><dd class="ib-hook">«Under dette treet ligger det 2 crewnecks»</dd>
         <dt>Snapchat</dt><dd>Mufano foran et stort juletre i byen viser dagens 2 crewnecks.</dd>
@@ -1474,7 +1474,7 @@ Hovedpremien er en Soundboks Rider, som trekkes 22. desember 🔊
             <p class="mn-opt">På skjermen: «Vinnere under 18 må ha godkjenning fra foresatte.»</p>
             <p class="mn-opt">I bildet: Henter crewneckene under treet. «2 crewnecks i dag.»</p></div>
           <div class="mn-s"><b>Outro</b><p>«Lykke til, vi ses. God jul!»</p></div></div></details></article>
-      <article class="ib reveal" id="ide-5"><div class="ib-top"><span class="ib-n">Luke 5</span><span class="k">Ute i byen</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag d">16. des.</span></div><h3 class="h-md">Karusellen: Jul i Vinterland</h3><div class="ib-vid"><video controls playsinline preload="none" poster="assets/video/luke5.webp" src="assets/video/luke5.mp4"></video><a class="ib-dl" href="assets/video/luke5.mp4" download>Last ned video</a></div><dl>
+      <article class="ib reveal" id="ide-5"><div class="ib-top"><span class="ib-n">Luke 5</span><span class="k">Ute i byen</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag d">16. des.</span></div><h3 class="h-md">Karusellen: Jul i Vinterland</h3><div class="ib-vid"><a class="ib-thumb" href="assets/video/luke5.mp4" target="_blank" rel="noopener" aria-label="Se video for luke 5"><img src="assets/video/luke5.webp" alt="Cover for luke 5" loading="lazy"><span class="ib-play" aria-hidden="true"></span></a></div><dl>
         <dt>Premie</dt><dd>10 caps til én vinner: 3 svarte, 3 hvite og 4 rosa</dd>
         <dt>Hook</dt><dd class="ib-hook">«10 caps til én person. Ja, alle til deg»</dd>
         <dt>Snapchat</dt><dd>Mufano i karusellen i Jul i Vinterland med 10 caps i alle farger. Én vinner får alle sammen.</dd>
@@ -1501,7 +1501,7 @@ Hovedpremien er en Soundboks Rider, som trekkes 22. desember 🔊
             <p class="mn-opt">På skjermen: «Vinnere under 18 må ha godkjenning fra foresatte.»</p>
             <p class="mn-opt">I bildet: Stabler capsene på hodet i karusellen. «Alle 10 til én av dere.»</p></div>
           <div class="mn-s"><b>Outro</b><p>«Lykke til, vi ses. God jul!»</p></div></div></details></article>
-      <article class="ib reveal" style="--d:.06s" id="ide-6"><div class="ib-top"><span class="ib-n">Luke 6</span><span class="k">Ute i byen</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag d">17. des.</span></div><h3 class="h-md">Skøytebanen i Spikersuppa</h3><dl>
+      <article class="ib reveal" style="--d:.06s" id="ide-6"><div class="ib-top"><span class="ib-n">Luke 6</span><span class="k">Ute i byen</span><span class="ib-tag fdone">✓ Filmet</span><span class="ib-tag d">17. des.</span></div><h3 class="h-md">Skøytebanen i Spikersuppa</h3><div class="ib-vid"><a class="ib-thumb" href="assets/video/luke6.mp4" target="_blank" rel="noopener" aria-label="Se video for luke 6"><img src="assets/video/luke6.webp" alt="Cover for luke 6" loading="lazy"><span class="ib-play" aria-hidden="true"></span></a></div><dl>
         <dt>Premie</dt><dd>4 rosa caps til én vinner</dd>
         <dt>Hook</dt><dd class="ib-hook">«Jeg har aldri stått på skøyter før»</dd>
         <dt>Snapchat</dt><dd>Mufano prøver skøyter for første gang på skøytebanen i Spikersuppa. Han faller, reiser seg og holder opp dagens 4 rosa caps.</dd>
